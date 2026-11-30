@@ -5,6 +5,26 @@ Este é um site Jekyll. O acervo fica em `_blog`, `_media`, `_talks` e
 ilustrações. Mantenha `ia` entre as tags quando inteligência artificial for assunto central;
 essa tag alimenta a página `/ia` sem substituir as categorias existentes.
 
+## Agendamento de novos posts
+
+Quando o usuário pedir para publicar um novo post do blog:
+
+1. Consulte os próximos agendamentos do LinkedIn pelo Alun Creators e escolha a
+   primeira data disponível na agenda da conta, no fuso `America/Sao_Paulo`.
+   Use a cadência da conta e as orientações em `docs/social-posts.md` para definir
+   o horário. Confirme com o usuário o texto e a data que ainda não tiverem sido
+   aprovados, conforme o fluxo de agendamento do Alun Creators.
+2. Use a mesma data no front matter do artigo em `_blog`, seguindo a convenção
+   de horário do site. Valide o build e deixe a entrada no deploy que alimenta a
+   publicação agendada. Ao incluir a URL do blog no LinkedIn, considere o horário
+   da reconstrução diária descrito em `docs/site-maintenance.md`.
+3. Agende a versão do LinkedIn pelo Alun Creators. Abra o site do Substack no
+   Chrome e use o painel da Agente Zero para agendar o artigo completo, com a
+   capa do blog, para publicação no site e envio por e-mail e pelo app.
+4. Confira as datas e os horários salvos no LinkedIn e no Substack, e a data de
+   publicação no blog. Se houver dúvida após uma tentativa, consulte a agenda
+   antes de repetir a operação para evitar duplicatas.
+
 ## SEO, imagens e leitura em celular
 
 Ao adicionar ou atualizar uma página ou entrada do acervo:
