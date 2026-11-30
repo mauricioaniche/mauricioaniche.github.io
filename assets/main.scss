@@ -1513,6 +1513,32 @@ hr {
   gap: 16px 28px;
   margin-top: 28px;
 }
+.topic-newsletter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 65px;
+  padding: clamp(16px, 4vw, 40px);
+  border-radius: var(--radius);
+  background: #e9eedf;
+}
+.topic-newsletter-copy {
+  flex: 1 1 300px;
+}
+.topic-newsletter h2 {
+  margin-bottom: 12px;
+}
+.topic-newsletter p {
+  max-width: 46ch;
+}
+.topic-newsletter iframe {
+  width: min(100%, 400px);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--white);
+}
 .topic-section h2 {
   scroll-margin-top: 30px;
 }
