@@ -7,7 +7,8 @@ essa tag alimenta a página `/ia` sem substituir as categorias existentes.
 
 ## Agendamento de novos posts
 
-Quando o usuário pedir para publicar um novo post do blog:
+Ao escrever um novo post, prepare a publicação no blog, no Substack e
+em dois formatos no LinkedIn: post de texto e carrossel.
 
 1. Consulte os próximos agendamentos do LinkedIn pelo Alun Creators e escolha a
    primeira data disponível na agenda da conta, no fuso `America/Sao_Paulo`.
@@ -18,12 +19,20 @@ Quando o usuário pedir para publicar um novo post do blog:
    de horário do site. Valide o build e deixe a entrada no deploy que alimenta a
    publicação agendada. Ao incluir a URL do blog no LinkedIn, considere o horário
    da reconstrução diária descrito em `docs/site-maintenance.md`.
-3. Agende a versão do LinkedIn pelo Alun Creators. Abra o site do Substack no
-   Chrome e use o painel da Agente Zero para agendar o artigo completo, com a
-   capa do blog, para publicação no site e envio por e-mail e pelo app.
-4. Confira as datas e os horários salvos no LinkedIn e no Substack, e a data de
-   publicação no blog. Se houver dúvida após uma tentativa, consulte a agenda
-   antes de repetir a operação para evitar duplicatas.
+3. Agende o texto do LinkedIn pelo Alun Creators. Prepare os slides com o
+   projeto `../instagram-carrossel`, seguindo a revisão editorial do projeto.
+   Exporte os slides em ordem num PDF e agende-o como carrossel do LinkedIn
+   por meio de um post editorial com mídia no Alun Creators. Use a mesma data
+   para os dois formatos e a cadência da conta para definir os horários.
+4. Abra o site do Substack no Chrome e use o painel da Agente Zero para agendar
+   o artigo completo, com a capa do blog, para o mesmo dia. Inclua a publicação
+   no site e o envio por e-mail e pelo app.
+5. Quando o usuário também pedir o carrossel do Instagram, use
+   `../instagram-carrossel` para preparar os PNGs e a legenda. Agende o carrossel
+   pelo painel do Voapost na mesma data, respeitando a cadência do Instagram.
+6. Confira as datas e os horários de cada publicação na agenda de cada canal
+   e a data de publicação no blog. Se houver dúvida após uma tentativa,
+   consulte a agenda antes de repetir a operação para evitar duplicatas.
 
 ## SEO, imagens e leitura em celular
 
