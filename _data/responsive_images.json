@@ -3827,6 +3827,36 @@
       }
     ]
   },
+  "/assets/images/content/cartoon/blog-2027-01-14-vibe-coding-e-camadas-de-contexto.jpg": {
+    "width": 1200,
+    "height": 750,
+    "variants": [
+      {
+        "url": "/assets/images/responsive/bf6720a02f7ae218-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 21968
+      },
+      {
+        "url": "/assets/images/responsive/bf6720a02f7ae218-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 61318
+      },
+      {
+        "url": "/assets/images/responsive/bf6720a02f7ae218-960.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 111464
+      },
+      {
+        "url": "/assets/images/responsive/bf6720a02f7ae218-1200.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 151210
+      }
+    ]
+  },
   "/assets/images/content/cartoon/media-academia-industria-wise-dev.jpg": {
     "width": 1200,
     "height": 750,

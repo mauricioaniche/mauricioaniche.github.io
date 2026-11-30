@@ -161,6 +161,12 @@
     "bytes": 491778,
     "type": "image/png"
   },
+  "/assets/images/blog/versoes-camada-de-contexto.png": {
+    "width": 1536,
+    "height": 1024,
+    "bytes": 1662202,
+    "type": "image/png"
+  },
   "/assets/images/books/c.png": {
     "width": 341,
     "height": 480,
@@ -909,6 +915,12 @@
     "width": 1200,
     "height": 751,
     "bytes": 234566,
+    "type": "image/jpeg"
+  },
+  "/assets/images/content/cartoon/blog-2027-01-14-vibe-coding-e-camadas-de-contexto.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 399745,
     "type": "image/jpeg"
   },
   "/assets/images/content/cartoon/media-academia-industria-wise-dev.jpg": {
@@ -5553,6 +5565,30 @@
     "width": 960,
     "height": 600,
     "bytes": 79652,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/bf6720a02f7ae218-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 151210,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/bf6720a02f7ae218-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 21968,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/bf6720a02f7ae218-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 61318,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/bf6720a02f7ae218-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 111464,
     "type": "image/webp"
   },
   "/assets/images/responsive/c06d636ffcc47ca8-1200.webp": {

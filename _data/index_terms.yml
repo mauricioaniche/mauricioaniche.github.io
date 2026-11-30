@@ -27,7 +27,7 @@ topics:
   codex:
     kind: ferramentas
   contexto:
-    aliases: [contexto, context, instruções, engenharia de contexto, context engineering, AGENTS.md]
+    aliases: [contexto, context, instruções, engenharia de contexto, context engineering, camada de contexto, context layer, AGENTS.md]
   custos:
     aliases: [custos, custo, costs, finops, custo de IA, custos de IA, custo da IA, custos da IA, AI costs, retorno sobre investimento, ROI]
   educacao:
@@ -72,7 +72,7 @@ topics:
   produtividade:
     aliases: [produtividade, productivity]
   produto:
-    aliases: [produto, experiência do usuário, user experience, UX, UI]
+    aliases: [produto, experiência do usuário, user experience, interface do usuário, interface de usuário, user interface, UX, UI]
   qualidade:
     aliases: [qualidade, quality]
   refatoracao:
@@ -128,6 +128,18 @@ topics:
     aliases: [teste end-to-end, testes end-to-end, end-to-end testing, testes e2e, teste e2e, testes de ponta a ponta]
 
 entries:
+  - id: johnson-rod
+    label: Johnson, Rod
+    kind: pessoas
+    aliases: [Rod Johnson]
+  - id: spring-framework
+    label: Spring Framework
+    kind: ferramentas
+    aliases: [projeto Spring, criador do Spring]
+  - id: the-personal-software-platform
+    label: "The Personal Software Platform: Making User-Owned Applications Safe"
+    kind: obras
+    aliases: [The Personal Software Platform, A plataforma de software pessoal]
   - id: playwright
     label: Playwright
     kind: ferramentas
