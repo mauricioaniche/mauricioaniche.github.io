@@ -24,9 +24,11 @@ em dois formatos no LinkedIn: post de texto e carrossel.
    Exporte os slides em ordem num PDF e agende-o como carrossel do LinkedIn
    por meio de um post editorial com mídia no Alun Creators. Use a mesma data
    para os dois formatos e a cadência da conta para definir os horários.
-4. Abra o site do Substack no Chrome e use o painel da Agente Zero para agendar
-   o artigo completo, com a capa do blog, para o mesmo dia. Inclua a publicação
-   no site e o envio por e-mail e pelo app.
+4. Confira a data e o horário salvos para o post de texto no LinkedIn, no fuso
+   `America/Sao_Paulo`. Abra o site do Substack no Chrome e use o painel da
+   Agente Zero para agendar o artigo completo, com a capa do blog, para a mesma
+   data e o mesmo horário. Inclua a publicação no site e o envio por e-mail e
+   pelo app.
 5. Quando o usuário também pedir o carrossel do Instagram, use
    `../instagram-carrossel` para preparar os PNGs e a legenda. Agende o carrossel
    pelo painel do Voapost na mesma data, respeitando a cadência do Instagram.
