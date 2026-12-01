@@ -6,10 +6,10 @@ title: "Estudo de caso: migração do Spring Boot com IA na Alura — Hipsters.t
 source_name: Hipsters.tech
 language: português
 description: "Uma conversa sobre a migração do Spring Boot 2 para o 4 na Alura com agentes de IA, testes automatizados, revisão de código e validação humana."
-image: "/assets/images/content/cartoon/media-migracao-spring-boot-ia-hipsters-538.jpg"
+image: "/assets/images/content/editorial-3d/media-migracao-spring-boot-ia-hipsters-538.jpg"
 external_url: https://www.hipsters.tech/estudo-de-caso-migracao-do-spring-boot-com-ia-na-alura-hipsters-ponto-tech-538/
 external_action: Ouvir episódio
-image_alt: "Uma equipe e um robô trocam o motor de um pequeno trem numa oficina, com microfones na bancada."
+image_alt: "Uma mão com luva encaixa um módulo de cobre em uma máquina que mantém um fluxo verde aceso."
 ---
 
 Neste episódio do Hipsters.tech, conversamos sobre como usamos agentes de IA para migrar a plataforma da Alura do Spring Boot 2 para o 4.

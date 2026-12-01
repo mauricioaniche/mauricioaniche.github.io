@@ -1126,6 +1126,33 @@
       "asset": "/assets/images/content/editorial-3d/blog-2026-11-18-escrever-codigo-nao-e-resolver-a-engenharia-de-software.jpg",
       "prompt": "Use case: stylized-concept. An elegant stylized 3D cutaway, large valve and exposed thick pipes, looking up a compelling maintenance shaft. A generic adult engineer controls one big mint handwheel while an ordinary small coral piece connects into the larger continuous system. Huge scale contrast. Keep palette forest teal and warm pink. Every wall, panel or surface is entirely unmarked. Absolutely no screen, device display, code UI, data or striping in backgrounds. Engineering work is about operating the entire system after making one piece.\nHorizontal 8:5 drawn contemporary stylized 3D editorial illustration, visible sculptured volume, material texture, strong color and mature proportions, no photograph or diagram. One spatial scene, clear center safe for crops. Never show real or simulated text, letters, numbers, typographic strokes, signs, pseudocode, labels, logos, signatures or watermark anywhere.",
       "status": "complete"
+    },
+    {
+      "id": "media-engenharia-de-software-na-era-da-ia",
+      "path": "_media/engenharia-de-software-na-era-da-ia.md",
+      "scene": "Duas mãos ajustam o percurso de uma esfera âmbar entre barreiras de terracota e um arco iluminado.",
+      "alt": "Duas mãos ajustam o percurso de uma esfera âmbar entre barreiras de terracota e um arco iluminado.",
+      "asset": "/assets/images/content/editorial-3d/media-engenharia-de-software-na-era-da-ia.jpg",
+      "prompt": "Use case: stylized-concept. Generate one horizontal 8:5 contemporary technology editorial illustration. Article context: as coding agents accelerate implementation, engineers increasingly set objectives, define boundaries and verify each move. A beautifully sculpted oversized abstract strategy game, seen from an oblique top-down viewpoint, is in progress on a cobalt-blue slate table. Two generic adult hands reaching from opposing sides reposition thick terracotta rails and set a translucent jade checkpoint around one single amber playing piece. An aperture at the end of the route shows the destination clearly. The game is an original invented object, physically tactile with big expressive 3D shapes, and no conventional board grid, order markers or data lines. Strong sunlight from one side, hard blue and burnt orange contrast, small mint accents, subtle grain in matte stone and ceramic. One scene, keep the meaningful hands and central game piece comfortably within the central 80 percent. Modern mature stylization, no photograph, no diagram, no children, no robots, no screens. No writing whatsoever, including letters, digits, labels, symbols that resemble text, code, logos, signatures or watermarks. Every visible surface is blank.",
+      "status": "complete"
+    },
+    {
+      "id": "media-engenharia-agentica-alura-hipsters-517",
+      "path": "_media/engenharia-agentica-alura-hipsters-517.md",
+      "scene": "Três pessoas discutem um protótipo modular lilás em um estúdio com um microfone suspenso.",
+      "alt": "Três pessoas discutem um protótipo modular lilás em um estúdio com um microfone suspenso.",
+      "asset": "/assets/images/content/editorial-3d/media-engenharia-agentica-alura-hipsters-517.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 cover illustration for a podcast on agentic engineering and vibe coding adopted in a real team. Show generically imagined adult colleagues, never real guests, in a contemporary recording studio, in a low eye-level medium wide view. Three people in natural proportions and understated conversation lean toward a reconfigurable lavender prototype on a worktable. One adult clips a small ceramic extension in place, another demonstrates an alternative module, the third listens and gestures. Only one single subdued overhead broadcast microphone, naturally part of the composition, to signal a podcast. Show a spontaneous working conversation rather than a staged pose. An oval acoustic shell of ultramarine ribbed wood, indirect lilac and amber light, pale lime ceramic and textured warm-gray fabric. Framing places faces and prototype comfortably inside the central 80 percent. Contemporary mature stylized 3D editorial image, visible sculptural forms, not photographic or cartoon-like. One spatial scene, no robots, screens, open notebooks, clothing marks, lettering, numbers, pseudo-writing, signage, glyphs, code, logos, signatures or watermark.",
+      "status": "complete"
+    },
+    {
+      "id": "media-migracao-spring-boot-ia-hipsters-538",
+      "path": "_media/migracao-spring-boot-ia-hipsters-538.md",
+      "scene": "Uma mão com luva encaixa um módulo de cobre em uma máquina que mantém um fluxo verde aceso.",
+      "alt": "Uma mão com luva encaixa um módulo de cobre em uma máquina que mantém um fluxo verde aceso.",
+      "asset": "/assets/images/content/editorial-3d/media-migracao-spring-boot-ia-hipsters-538.jpg",
+      "prompt": "Use case: stylized-concept. Generate one horizontal 8:5 technology editorial cover about safely upgrading a running production platform with agent assistance, tests, code review and human validation. An oversized cutaway of a smooth mint-and-graphite machine fills a near-macro three-quarter frame. A technician's generic gloved adult hand steadies a clean copper replacement cassette at an open mirrored slot; a clearly separate transit of jade light remains visible through a channel that loops around the work zone, showing that the larger system is still operating. An empty dark graphite cassette already removed rests beside it. A single focused unmarked light sheds light on the alignment point. Sophisticated industrial 3D illustration with bevelled cast ceramic, ribbed anodized metal, warm copper, deep pine background, angled soft pale daylight, no fotorrealistic rendering or cartoon. One coherent material scene. Strong silhouette readable in a small card, important cassette and action centered. No screens, gauges, text, letters, numbers, code, writings, measurement marks, markings on gloves, labels, brands, logos, signatures or watermark.",
+      "status": "complete"
     }
   ]
 }

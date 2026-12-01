@@ -98,12 +98,15 @@ número para definir sua posição (menores primeiro). A seleção é manual;
 remova esse campo para retirar a entrada dos favoritos. Ela continua também
 na seção do seu tipo de conteúdo.
 
-## Ilustrações das entradas
+## Ilustrações do site
 
 O usuário aprovou em 01/12/2026 a **ilustração editorial 3D estilizada, moderna
-e tecnológica**. Cada entrada deve ter uma imagem própria, relacionada ao
-conteúdo. Isso vale para posts, podcasts, artigos externos, palestras e
-publicações científicas. Não reutilize uma capa em outra entrada.
+e tecnológica** como padrão para toda nova ilustração gerada para o site.
+Aplique o estilo às capas de posts, podcasts, artigos externos, palestras e
+publicações científicas, assim como às ilustrações de páginas, seções,
+banners, destaques e demais elementos visuais do site. Crie uma imagem
+própria para cada entrada ou elemento ilustrado, ligada ao seu conteúdo ou à
+sua função. Atualize imagens existentes somente quando solicitado.
 
 ### Referências aprovadas
 
@@ -126,9 +129,10 @@ As três primeiras referências aprovadas ficam em
 - Use cores vivas quando fizerem sentido. Varie o material, a luz e a paleta
   conforme o assunto. Explore cenas com pessoas, ambientes surreais e
   esculturas conceituais. A tecnologia pode aparecer nos materiais e na ação.
-- Uma cena concreta que comunique a ideia central do texto. Leia o título e o
-  conteúdo antes de escolher a metáfora. Varie cenários, enquadramentos,
-  personagens, objetos e paletas entre entradas próximas.
+- Uma cena concreta que comunique a ideia central do texto ou a função do
+  elemento. Leia o conteúdo e veja onde a imagem será usada antes de escolher
+  a metáfora. Varie cenários, enquadramentos, personagens, objetos e paletas
+  entre imagens próximas.
 - Robôs só quando fizerem sentido para o assunto. Podcasts podem incluir uma
   conversa com microfones e elementos do tema. Não use a mesma dupla de
   microfones como única diferença entre episódios.
@@ -141,18 +145,19 @@ As três primeiras referências aprovadas ficam em
   placas, telas, tipografia decorativa, logotipos, assinaturas e marcas-d'água.
   Se aparecerem caracteres ou pseudotexto, descarte ou corrija a imagem antes
   de publicar.
-- Composição horizontal em proporção 8:5. Rostos e objetos importantes devem
-  ficar na região central, com margens para o corte dos cards. A cena precisa
-  continuar legível como miniatura.
+- Para capas, use composição horizontal em proporção 8:5. Rostos e objetos
+  importantes devem ficar na região central, com margens para o corte dos
+  cards. A cena precisa continuar legível como miniatura. Nos demais
+  elementos, adapte a proporção e o enquadramento ao espaço no layout.
 
 ### Geração e integração
 
 1. Use a skill `imagegen` e o gerador de imagens integrado, conforme as
-   capacidades disponíveis. Gere uma imagem por entrada. Não substitua a
-   geração por um SVG ou por um desenho feito em código. Prefira configurações
-   econômicas se a ferramenta oferecer esse controle, sem mudar de modelo ou
-   exigir uma chave de API desnecessariamente.
-2. Use o modelo de prompt abaixo e uma cena diferente para cada entrada.
+   capacidades disponíveis. Gere uma imagem por entrada ou elemento
+   ilustrado. Não substitua a geração por um SVG ou por um desenho feito em
+   código. Prefira configurações econômicas se a ferramenta oferecer esse
+   controle, sem mudar de modelo ou exigir uma chave de API desnecessariamente.
+2. Use o modelo de prompt abaixo e uma cena diferente para cada imagem.
    Consulte `assets/images/content/editorial-3d/prompts.json` para evitar
    repetições. O manifesto do estilo anterior fica em
    `assets/images/content/cartoon/prompts.json`.
@@ -160,9 +165,10 @@ As três primeiras referências aprovadas ficam em
    estilo, anatomia, enquadramento, ausência de texto e legibilidade no card.
    Para lotes grandes, revise também galerias de miniaturas para detectar
    repetições. Corrija problemas relevantes encontrados nessa revisão.
-4. Preserve o original gerado. Salve uma cópia otimizada para web em
-   `assets/images/content/editorial-3d/<colecao>-<slug>.jpg`. Nunca deixe a imagem
-   referenciada pelo site apenas no diretório pessoal do gerador.
+4. Preserve o original gerado. Para capas, salve uma cópia otimizada para web
+   em `assets/images/content/editorial-3d/<colecao>-<slug>.jpg`. Para outras
+   ilustrações, use um nome associado ao elemento. Mantenha no repositório a
+   cópia referenciada pelo site.
 5. Para imagens opacas, use JPEG com aproximadamente 1200 px de largura e
    qualidade 80–85. No macOS, uma conversão possível é:
 
@@ -171,14 +177,17 @@ As três primeiras referências aprovadas ficam em
      original.png --out assets/images/content/editorial-3d/colecao-slug.jpg
    ```
 
-6. Atualize `image` e `image_alt` no front matter. A descrição alternativa deve
-   descrever a cena de forma breve em português. Não altere imagens internas
-   de gráficos científicos, slides ou diagramas originais ao trocar a capa.
+6. Nas entradas do acervo, atualize `image` e `image_alt` no front matter. Nos
+   demais elementos, integre a imagem pelo componente correspondente. Escreva
+   uma descrição alternativa breve em português quando a imagem for
+   informativa e mantenha `alt` vazio quando ela for decorativa. Preserve
+   gráficos científicos, slides e diagramas originais ao trocar a capa.
 7. Registre o prompt e o arquivo final no manifesto, preservando as entradas
    anteriores. Não regenere imagens já aprovadas sem necessidade.
-8. Gere o site e confira o card e a página de detalhe em desktop e celular.
-   Verifique que o arquivo existe, carrega corretamente e é exclusivo daquela
-   entrada. Confirme que não houve alteração em datas, links ou textos.
+8. Gere o site e confira a imagem em desktop e celular onde ela aparece,
+   inclusive no card e na página de detalhe quando for uma capa. Verifique que
+   o arquivo existe, carrega corretamente e é exclusivo daquela entrada ou
+   elemento. Confirme que não houve alteração em datas, links ou textos.
 9. Quando trocar a capa de um artigo que já existe na Agente Zero, use a mesma
    imagem no Substack. Confira a capa do artigo e do card e preserve o corpo,
    o status do post e o horário de publicação. Para posts publicados, salve
@@ -188,16 +197,16 @@ As três primeiras referências aprovadas ficam em
 
 ```text
 Use case: stylized-concept.
-Asset type: landscape editorial cover for a software engineering website.
-Article context: [one idea from the article, for context only].
-Scene: [one concrete action or metaphor specific to this article].
+Asset type: [editorial cover or other illustration for a software engineering website].
+Content or placement context: [one idea or purpose, for context only].
+Scene: [one concrete action or metaphor specific to this use].
 Style: contemporary, technology-oriented 3D editorial illustration, visibly
 stylized and non-photorealistic, with sculpted forms, tactile materials,
 dimensional lighting and subtle texture. Any adult figures have natural
 proportions and understated expressions. No childlike cartoon or diagram.
 Materials, light, palette and viewpoint: [choose a distinct combination].
-Composition: horizontal 8:5; readable at thumbnail size; keep important faces
-and objects inside the central 85 percent; generous cropping margins.
+Composition: [horizontal 8:5 for covers, otherwise the placement's aspect
+ratio]; readable at the displayed size; generous cropping margins.
 One complete scene, no collage or panels. Never render any writing, real or
 simulated: no letters, digits, titles, pseudo-text, code, labels, logos,
 signatures or watermarks, including on screens, paper and props.

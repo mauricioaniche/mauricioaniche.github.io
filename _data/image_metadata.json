@@ -2231,6 +2231,24 @@
     "bytes": 138525,
     "type": "image/jpeg"
   },
+  "/assets/images/content/editorial-3d/media-engenharia-agentica-alura-hipsters-517.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 143953,
+    "type": "image/jpeg"
+  },
+  "/assets/images/content/editorial-3d/media-engenharia-de-software-na-era-da-ia.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 139715,
+    "type": "image/jpeg"
+  },
+  "/assets/images/content/editorial-3d/media-migracao-spring-boot-ia-hipsters-538.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 133449,
+    "type": "image/jpeg"
+  },
   "/assets/images/foto-1-2026.jpg": {
     "width": 2000,
     "height": 3000,
@@ -2325,6 +2343,30 @@
     "width": 960,
     "height": 600,
     "bytes": 46142,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/00c05c76f5b6a7d6-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 100748,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/00c05c76f5b6a7d6-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 13140,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/00c05c76f5b6a7d6-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 37608,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/00c05c76f5b6a7d6-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 72088,
     "type": "image/webp"
   },
   "/assets/images/responsive/01b071e06e8c4f89-1200.webp": {
@@ -3803,30 +3845,6 @@
     "bytes": 63706,
     "type": "image/webp"
   },
-  "/assets/images/responsive/4a5233b111ac3c0c-1200.webp": {
-    "width": 1200,
-    "height": 750,
-    "bytes": 173492,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/4a5233b111ac3c0c-320.webp": {
-    "width": 320,
-    "height": 200,
-    "bytes": 24718,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/4a5233b111ac3c0c-640.webp": {
-    "width": 640,
-    "height": 400,
-    "bytes": 72124,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/4a5233b111ac3c0c-960.webp": {
-    "width": 960,
-    "height": 600,
-    "bytes": 127464,
-    "type": "image/webp"
-  },
   "/assets/images/responsive/4a8bf2c8aeca1954-1200.webp": {
     "width": 1200,
     "height": 750,
@@ -4895,6 +4913,30 @@
     "bytes": 71304,
     "type": "image/webp"
   },
+  "/assets/images/responsive/7d3feb9f4fed5006-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 105114,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/7d3feb9f4fed5006-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 14490,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/7d3feb9f4fed5006-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 42000,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/7d3feb9f4fed5006-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 75932,
+    "type": "image/webp"
+  },
   "/assets/images/responsive/7f22b47e45cd05e8-1200.webp": {
     "width": 1200,
     "height": 750,
@@ -5237,6 +5279,30 @@
     "bytes": 101092,
     "type": "image/webp"
   },
+  "/assets/images/responsive/92c5e2510c76fcc8-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 94622,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/92c5e2510c76fcc8-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 12806,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/92c5e2510c76fcc8-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 36516,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/92c5e2510c76fcc8-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 65786,
+    "type": "image/webp"
+  },
   "/assets/images/responsive/92e13bef5e1ded96-1200.webp": {
     "width": 1200,
     "height": 750,
@@ -5355,30 +5421,6 @@
     "width": 960,
     "height": 600,
     "bytes": 82300,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/968f8ab6f6ee9877-1200.webp": {
-    "width": 1200,
-    "height": 750,
-    "bytes": 140664,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/968f8ab6f6ee9877-320.webp": {
-    "width": 320,
-    "height": 200,
-    "bytes": 22392,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/968f8ab6f6ee9877-640.webp": {
-    "width": 640,
-    "height": 400,
-    "bytes": 62378,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/968f8ab6f6ee9877-960.webp": {
-    "width": 960,
-    "height": 600,
-    "bytes": 105974,
     "type": "image/webp"
   },
   "/assets/images/responsive/96cccf913cb1f480-1200.webp": {
@@ -7575,30 +7617,6 @@
     "width": 960,
     "height": 600,
     "bytes": 58008,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/fded8b4390640629-1200.webp": {
-    "width": 1200,
-    "height": 750,
-    "bytes": 179112,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/fded8b4390640629-320.webp": {
-    "width": 320,
-    "height": 200,
-    "bytes": 24666,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/fded8b4390640629-640.webp": {
-    "width": 640,
-    "height": 400,
-    "bytes": 74430,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/fded8b4390640629-960.webp": {
-    "width": 960,
-    "height": 600,
-    "bytes": 132058,
     "type": "image/webp"
   },
   "/assets/images/responsive/ff820bc3f75a5d95-1200.webp": {
