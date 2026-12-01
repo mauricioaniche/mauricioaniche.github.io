@@ -1,4 +1,5 @@
 ---
+longform: true
 home_featured: 4
 ia_favorite: 1
 tags: [ia, testes, avaliacoes, agentes, observabilidade, determinismo, testes-end-to-end]

@@ -1,4 +1,5 @@
 ---
+longform: true
 tags: [ia, agentes, revisao-de-codigo, qualidade, testes, seguranca, codigo-aberto, pesquisa, divida-tecnica, manutencao, refatoracao]
 title: "Agentes de IA no código aberto: uma síntese do MSR 2026"
 layout: post

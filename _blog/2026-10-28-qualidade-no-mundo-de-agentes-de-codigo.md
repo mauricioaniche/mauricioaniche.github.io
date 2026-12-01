@@ -1,4 +1,5 @@
 ---
+longform: true
 home_featured: -1
 ia_favorite: 0
 title: "Qualidade de software no mundo de agentes de código"
