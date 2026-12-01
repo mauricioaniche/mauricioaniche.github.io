@@ -3,8 +3,8 @@ tags: [ia, agentes, seguranca, fundamentos, guardrails]
 title: "Martin Odersky e o futuro das linguagens na era dos agentes"
 layout: "post"
 date: "2026-10-21T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-10-21-martin-odersky-e-o-futuro-das-linguagens-na-era-dos-agentes.jpg"
-image_alt: "Uma pesquisadora instala um encaixe de chave que permite a um pequeno robô pegar apenas a caixa autorizada num armário luminoso."
+image: "/assets/images/content/editorial-3d/blog-2026-10-21-martin-odersky-e-o-futuro-das-linguagens-na-era-dos-agentes.jpg"
+image_alt: "Uma peça de encaixe irregular é barrada por um molde de cerâmica, com a estrutura completa ao fundo."
 category: "Engenharia"
 description: "Reflexões sobre o keynote de Martin Odersky: segurança de agentes, garantias do compilador e o papel das linguagens de programação."
 ---

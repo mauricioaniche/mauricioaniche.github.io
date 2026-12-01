@@ -7,8 +7,8 @@ date: "2026-10-28T00:00:00-03:00"
 category: Engenharia
 tags: [ia, agentes, qualidade, produtividade, revisao-de-codigo, testes, guardrails, observabilidade, operacao, produto, plataforma, fabrica-de-software, contexto, julgamento, testes-end-to-end, geracao-de-testes]
 description: "Como escalar a confiança no software criado por agentes: qualidade de código, revisão por risco, testes, observabilidade, UX e fábricas de software."
-image: /assets/images/content/cartoon/blog-2026-10-28-qualidade-no-mundo-de-agentes-de-codigo.jpg
-image_alt: "Engenheira ajusta a montagem de um bondinho com um robô, enquanto outro engenheiro observa o teste em uma pista com cancela."
+image: "/assets/images/content/editorial-3d/blog-2026-10-28-qualidade-no-mundo-de-agentes-de-codigo.jpg"
+image_alt: "Uma estrutura de vários níveis recebe luz em pontos de teste, inspeção e uso."
 ---
 
 Agentes de código estão mudando a maneira como fazemos engenharia de software. E se a maneira de produzir software mudou, nossas práticas de qualidade também precisam mudar. Algumas precisam de ajustes. Outras precisam ser repensadas com bastante cuidado, porque foram construídas para um mundo em que humanos escreviam código em uma velocidade muito menor.

@@ -3,8 +3,8 @@ tags: [ia, revisao-de-codigo, senso-critico, guardrails, compreensao-de-codigo]
 title: "Revisar código de IA sem compreender cada linha"
 layout: "post"
 date: "2026-11-05T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-11-05-revisar-codigo-de-ia-sem-compreender-cada-linha.jpg"
-image_alt: "Uma revisora com lupa e um robô inspecionam o interior de um relógio grande aberto, além de sua fachada bonita."
+image: "/assets/images/content/editorial-3d/blog-2026-11-05-revisar-codigo-de-ia-sem-compreender-cada-linha.jpg"
+image_alt: "Uma mão mede a borda de um visor âmbar, por trás do qual aparece um feixe de luz."
 category: "Engenharia"
 description: "Reflexões a partir de Diomidis Spinellis sobre compreensão, código convincente e mecanismos de proteção na revisão de código gerado por IA."
 ---

@@ -3,8 +3,8 @@ tags: [ia, agentes, revisao-de-codigo, entrega, integracao-continua]
 title: "Os agentes de código vão acabar com os pull requests?"
 layout: "post"
 date: "2026-11-16T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-11-16-os-agentes-de-codigo-vao-acabar-com-os-pull-requests.jpg"
-image_alt: "Engenheiros e robôs inspecionam vagões em uma ferrovia de brinquedo, com uma fila aguardando uma cancela para entrar no circuito principal."
+image: "/assets/images/content/editorial-3d/blog-2026-11-16-os-agentes-de-codigo-vao-acabar-com-os-pull-requests.jpg"
+image_alt: "Uma peça branca atravessa um anel de verificação antes de alcançar uma estrutura central."
 category: "Engenharia"
 description: "Uma provocação de Thorsten Ball sobre pull requests, agentes de código e integração contínua, e a proteção antes de chegar à branch principal."
 ---

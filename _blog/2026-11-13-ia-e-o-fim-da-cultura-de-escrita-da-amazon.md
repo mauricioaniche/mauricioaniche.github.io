@@ -3,8 +3,8 @@ tags: [ia, escrita, julgamento, senso-critico, lideranca, decisoes-reversiveis]
 title: "IA e o fim da cultura de escrita da Amazon"
 layout: "post"
 date: "2026-11-13T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-11-13-ia-e-o-fim-da-cultura-de-escrita-da-amazon.jpg"
-image_alt: "Uma pessoa pensa e escreve à mesa com a ajuda de um robô, entre uma porta robusta e uma porta de vaivém."
+image: "/assets/images/content/editorial-3d/blog-2026-11-13-ia-e-o-fim-da-cultura-de-escrita-da-amazon.jpg"
+image_alt: "Uma pessoa considera uma bifurcação moldada em argila antes de mover uma das peças."
 category: "Engenharia"
 description: "Reflexões sobre o texto de Steve Huynh: a cultura de escrita da Amazon, decisões reversíveis e o que delegar à IA sem abrir mão do raciocínio."
 ---

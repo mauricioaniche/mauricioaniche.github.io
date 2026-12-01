@@ -3,8 +3,8 @@ tags: [ia, agentes, revisao-de-codigo, qualidade, operacao, incidentes]
 title: "Mais código com IA e uma taxa menor de incidentes"
 layout: "post"
 date: "2026-11-17T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-11-17-mais-codigo-com-ia-e-uma-taxa-menor-de-incidentes.jpg"
-image_alt: "Um robô inspeciona um barquinho na bancada enquanto engenheiros testam outro em uma bacia com correntezas e pedras."
+image: "/assets/images/content/editorial-3d/blog-2026-11-17-mais-codigo-com-ia-e-uma-taxa-menor-de-incidentes.jpg"
+image_alt: "Um sensor lateral revela uma pequena falha num conjunto de peças em movimento."
 category: "Engenharia"
 description: "O relato de Chris Evans, da incident.io, sobre a queda na taxa de incidentes por mudança e o desafio de detectar bugs de produção com IA."
 ---

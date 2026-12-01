@@ -3,8 +3,8 @@ tags: ["ia", "guardrails", "qualidade", "entrega"]
 title: "Acumular confiança tão rápido quanto acumulamos código"
 layout: "post"
 date: "2026-10-22T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-10-22-acumular-confianca-tao-rapido-quanto-acumulamos-codigo.jpg"
-image_alt: "Uma equipe constrói uma ponte de blocos com um robô, apoiando cada novo trecho em pilares sólidos antes de avançar."
+image: "/assets/images/content/editorial-3d/blog-2026-10-22-acumular-confianca-tao-rapido-quanto-acumulamos-codigo.jpg"
+image_alt: "Uma pessoa confere os reforços de uma sequência de colunas ainda em construção."
 category: "Engenharia"
 description: "A provocação de Kent Beck sobre código e confiança inspira uma reflexão sobre guardrails para entregar software com IA."
 ---

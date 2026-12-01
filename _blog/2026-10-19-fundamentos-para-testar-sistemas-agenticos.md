@@ -3,8 +3,8 @@ tags: [ia, agentes, testes, avaliacoes, determinismo, observabilidade]
 title: "Fundamentos para testar sistemas agênticos"
 layout: "post"
 date: "2026-10-19T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-10-19-fundamentos-para-testar-sistemas-agenticos.jpg"
-image_alt: "Uma engenheira e um robô examinam uma maquete de restaurante com uma reserva representada por um lugar à mesa."
+image: "/assets/images/content/editorial-3d/blog-2026-10-19-fundamentos-para-testar-sistemas-agenticos.jpg"
+image_alt: "Uma pequena sonda atravessa um dispositivo de teste com uma abertura deslocada de propósito."
 category: "Engenharia"
 description: "Princípios de testes aplicados a agentes: resultados observáveis, trajetórias, regressão, oráculos e injeção de falhas."
 ---

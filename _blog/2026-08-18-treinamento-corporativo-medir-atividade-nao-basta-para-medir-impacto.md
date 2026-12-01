@@ -3,14 +3,14 @@ tags: [educacao, lideranca, metricas]
 title: "Treinamento corporativo: medir atividade não basta para medir impacto"
 layout: "post"
 date: "2026-08-18T13:33:34.363207-03:00"
-image: "/assets/images/content/cartoon/blog-2026-08-18-treinamento-corporativo-medir-atividade-nao-basta-para-medir-impacto.jpg"
+image: "/assets/images/content/editorial-3d/blog-2026-08-18-treinamento-corporativo-medir-atividade-nao-basta-para-medir-impacto.jpg"
 category: "Educação"
 description: "Será que a sua estratégia de T&D ainda reproduz alguns dos principais mitos sobre treinamento corporativo?"
 source_network: "LinkedIn"
 source_post_id: "0f971b86-03d3-43dd-8fe3-e3f9bb35ff13"
 source_status: "SENT"
 source_date_field: "sentAt"
-image_alt: "Ilustração cartoon: uma equipe transforma pilhas de certificados em uma ponte realmente utilizável, com uma professora avaliando a travessia."
+image_alt: "Uma máquina de manivela produz pequenas peças em uma bancada com blocos brutos ao lado."
 ---
 
 Será que a sua estratégia de T&D ainda reproduz alguns dos principais mitos sobre treinamento corporativo?

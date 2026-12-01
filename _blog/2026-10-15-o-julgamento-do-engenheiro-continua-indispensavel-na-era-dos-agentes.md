@@ -3,8 +3,8 @@ tags: [ia, julgamento, arquitetura, claude, revisao-de-codigo, fundamentos, carr
 title: "O julgamento do engenheiro continua indispensável na era dos agentes"
 layout: "post"
 date: "2026-10-15T15:26:00-03:00"
-image: /assets/images/blog/cartoon/julgamento-engenheiro-cartoon.jpg
-image_alt: "Engenheiro orienta um robô na escolha de uma ponte entre caminhos coloridos."
+image: "/assets/images/content/editorial-3d/blog-2026-10-15-o-julgamento-do-engenheiro-continua-indispensavel-na-era-dos-agentes.jpg"
+image_alt: "Um engenheiro gira o encaixe central de uma maquete para escolher por onde ela continua."
 category: "Engenharia"
 description: "A experiência da Anthropic com o Scion mostra como o trabalho do engenheiro muda com IA: orientar decisões de arquitetura, revisar a intenção das mudanças e exercer julgamento técnico."
 source_network: "LinkedIn"

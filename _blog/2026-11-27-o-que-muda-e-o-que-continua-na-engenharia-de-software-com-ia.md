@@ -5,8 +5,8 @@ date: "2026-11-27T00:00:00-03:00"
 tags: [ia, adocao, lideranca, produtividade, produto, julgamento, carreira, educacao, metricas]
 category: "Engenharia"
 description: "Reflexões sobre as novas diretrizes da Amazon para devs: adoção de IA, métricas de uso, aprendizado da liderança e proximidade com o usuário."
-image: "/assets/images/content/cartoon/blog-2026-11-27-o-que-muda-e-o-que-continua-na-engenharia-de-software-com-ia.jpg"
-image_alt: "Um engenheiro segura uma bússola enquanto um robô ajusta a vela de um barco e uma pessoa aponta o destino."
+image: "/assets/images/content/editorial-3d/blog-2026-11-27-o-que-muda-e-o-que-continua-na-engenharia-de-software-com-ia.jpg"
+image_alt: "Uma desenvolvedora trabalha em uma peça com um colega, perto de uma pessoa que a testa."
 ---
 
 A Amazon publicou um texto sobre a atualização das suas diretrizes para engenheiros de software. Achei interessante porque a empresa passou por cloud, microsserviços e serverless evitando atrelar a definição do papel de um dev a tecnologias específicas. Mas a IA fez essa discussão voltar à mesa.

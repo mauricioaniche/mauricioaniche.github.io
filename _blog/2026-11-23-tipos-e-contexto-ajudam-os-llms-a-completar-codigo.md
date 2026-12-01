@@ -3,8 +3,8 @@ tags: [ia, pesquisa, contexto, fundamentos, tipagem, preenchimento-de-codigo]
 title: "Tipos e contexto ajudam os LLMs a completar código"
 layout: "post"
 date: "2026-11-23T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-11-23-tipos-e-contexto-ajudam-os-llms-a-completar-codigo.jpg"
-image_alt: "Uma engenheira oferece a um robô uma peça de madeira com formato adequado ao encaixe, ao lado de uma estrutura de bolas e hastes."
+image: "/assets/images/content/editorial-3d/blog-2026-11-23-tipos-e-contexto-ajudam-os-llms-a-completar-codigo.jpg"
+image_alt: "Uma peça faltante se alinha pela forma dos encaixes vizinhos em uma estrutura translúcida."
 category: "Engenharia"
 description: "Um estudo com Diomidis Spinellis sobre perplexidade em code completion inspira reflexões sobre tipos, contexto e representações de código com grafos."
 ---

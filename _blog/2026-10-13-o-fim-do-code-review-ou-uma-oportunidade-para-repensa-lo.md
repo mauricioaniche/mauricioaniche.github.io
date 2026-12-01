@@ -3,8 +3,8 @@ tags: [ia, revisao-de-codigo, qualidade, produtividade, educacao, manutencao]
 title: "O fim do code review ou uma oportunidade para repensá-lo?"
 layout: "post"
 date: "2026-10-13T14:16:26.679882-03:00"
-image: /assets/images/blog/cartoon/repensar-code-review-cartoon.jpg
-image_alt: "Engenheiros revisam uma construção de blocos enquanto um robô verifica peças em uma esteira."
+image: "/assets/images/content/editorial-3d/blog-2026-10-13-o-fim-do-code-review-ou-uma-oportunidade-para-repensa-lo.jpg"
+image_alt: "Duas pessoas discutem uma peça curta enquanto um conjunto maior permanece montado ao fundo."
 category: "Engenharia"
 description: "O professor Christian Kästner, que tive o prazer de conhecer, escreveu um texto muito legal sobre code review, chamado \"O fim da revisão de código ou uma oportunidade…"
 source_network: "LinkedIn"

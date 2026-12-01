@@ -4,8 +4,8 @@ ia_favorite: 1
 tags: [ia, testes, avaliacoes, agentes, observabilidade, determinismo, testes-end-to-end]
 title: "Testando sistemas agênticos: aprendendo com o passado para testar o futuro"
 layout: post
-image: /assets/images/blog/cartoon/testando-agentes-cartoon.jpg
-image_alt: "Engenheira observa robôs em um circuito de testes com obstáculos coloridos."
+image: "/assets/images/content/editorial-3d/blog-2026-10-15-testando-sistemas-agenticos.jpg"
+image_alt: "Um veículo é observado ao longo do trajeto, do início até a chegada a uma estação."
 category: Engenharia
 description: "Como aplicar os fundamentos de teste de software a sistemas agênticos: resultados, trajetórias, oráculos, confiabilidade e avaliações com IA."
 ---

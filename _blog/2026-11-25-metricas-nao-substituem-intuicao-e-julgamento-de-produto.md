@@ -5,8 +5,8 @@ date: "2026-11-25T00:00:00-03:00"
 tags: [produto, julgamento, lideranca, metricas, intuicao]
 category: "Engenharia"
 description: "Uma reflexão sobre os limites das métricas nas decisões de produto e o papel da intuição, do conhecimento de domínio e do julgamento de quem lidera."
-image: "/assets/images/content/cartoon/blog-2026-11-25-metricas-nao-substituem-intuicao-e-julgamento-de-produto.jpg"
-image_alt: "Uma artesã aprecia a forma de um bule enquanto um colega mede outro com um paquímetro em uma oficina de cerâmica."
+image: "/assets/images/content/editorial-3d/blog-2026-11-25-metricas-nao-substituem-intuicao-e-julgamento-de-produto.jpg"
+image_alt: "Uma pessoa escolhe uma rota observando a paisagem além de uma lente de medição."
 ---
 
 O Tobias Lutke, da Shopify, no podcast do Lenny, falou algo que eu também acredito muito: "Acreditamos que deixar que métricas tomem as decisões por nós é uma abdicação da nossa responsabilidade de sermos líderes neste segmento. A Shopify lida bem com aspectos não quantificáveis, como gostos, qualidade, paixão, amor e ódio. As emoções intensas que as pessoas sentem acabam sendo, na verdade, um indicador melhor [do que devemos construir] — desde que permitamos que assim seja."

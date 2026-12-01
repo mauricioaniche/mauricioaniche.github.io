@@ -3,8 +3,8 @@ tags: ["ia", "lideranca", "adocao", "custos", "fabrica-de-software"]
 title: "Os dilemas da liderança de tecnologia na revolução da IA"
 layout: "post"
 date: "2026-10-28T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-10-28-os-dilemas-da-lideranca-de-tecnologia-na-revolucao-da-ia.jpg"
-image_alt: "Uma líder cuida de um jardim com uma planta pronta, uma estufa em construção e pequenas mudas para o futuro, auxiliada por um robô jardineiro."
+image: "/assets/images/content/editorial-3d/blog-2026-10-28-os-dilemas-da-lideranca-de-tecnologia-na-revolucao-da-ia.jpg"
+image_alt: "Uma pessoa trabalha num duto em uso, junto a uma fundação e uma estrutura translúcida ainda incompleta."
 category: "Engenharia"
 description: "Resolver problemas atuais, investir em infraestrutura e antecipar ideias que ficarão viáveis: três dilemas da liderança de tecnologia com IA."
 ---

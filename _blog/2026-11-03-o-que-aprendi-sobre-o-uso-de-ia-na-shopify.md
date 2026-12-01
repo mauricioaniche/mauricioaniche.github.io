@@ -3,8 +3,8 @@ tags: [ia, plataforma, multiagentes, contexto, guardrails, produtividade, custos
 title: "O que aprendi sobre o uso de IA na Shopify"
 layout: "post"
 date: "2026-11-03T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-11-03-o-que-aprendi-sobre-o-uso-de-ia-na-shopify.jpg"
-image_alt: "Num ateliê colorido, robôs trabalham em bancadas diferentes conectadas a uma central de ferramentas enquanto uma engenheira coordena."
+image: "/assets/images/content/editorial-3d/blog-2026-11-03-o-que-aprendi-sobre-o-uso-de-ia-na-shopify.jpg"
+image_alt: "Uma base azul se conecta por conduítes a três ferramentas diferentes e a um conjunto de cartuchos."
 category: "Engenharia"
 description: "Infraestrutura compartilhada, agentes em paralelo, contexto versionado e autonomia: reflexões sobre o uso de IA na Shopify."
 ---

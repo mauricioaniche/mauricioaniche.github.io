@@ -3,8 +3,8 @@ tags: [ia, revisao-de-codigo, guardrails, entrega, integracao-continua]
 title: "Small-change: acelerando a revisão de código na Imprint"
 layout: "post"
 date: "2026-11-24T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-11-24-small-change-acelerando-a-revisao-de-codigo-na-imprint.jpg"
-image_alt: "Uma engenheira e um robô inspecionam pequenas encomendas antes de passarem por um portal, enquanto pacotes maiores aguardam ao lado."
+image: "/assets/images/content/editorial-3d/blog-2026-11-24-small-change-acelerando-a-revisao-de-codigo-na-imprint.jpg"
+image_alt: "Um componente pequeno atravessa uma abertura compacta enquanto peças maiores aguardam outra inspeção."
 category: "Engenharia"
 description: "Will Larson conta como a Imprint usa critérios de elegibilidade e verificações automatizadas para acelerar a aprovação de PRs com small-change."
 ---

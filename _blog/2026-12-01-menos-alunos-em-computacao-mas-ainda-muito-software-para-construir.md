@@ -3,8 +3,8 @@ tags: [ia, carreira, educacao, fundamentos, produtividade, mercado-de-trabalho]
 title: "Menos alunos em computação, mas ainda muito software para construir"
 layout: post
 date: "2026-12-01T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-12-01-menos-alunos-em-computacao-mas-ainda-muito-software-para-construir.jpg"
-image_alt: "Uma engenheira examina as raízes de uma muda enquanto um robô ajuda a regar um jardim com espaço para novos plantios."
+image: "/assets/images/content/editorial-3d/blog-2026-12-01-menos-alunos-em-computacao-mas-ainda-muito-software-para-construir.jpg"
+image_alt: "Um grupo observa de uma passarela uma cidade com pontes, edifícios e outras estruturas em construção."
 category: "Educação"
 description: "A queda de alunos em computação nos EUA, o efeito dos juros sobre o mercado de devs e por que a eficiência da IA pode ampliar a demanda por software."
 ---

@@ -3,8 +3,8 @@ tags: [ia, agentes, arquitetura, determinismo]
 title: "Decisões determinísticas em sistemas agênticos"
 layout: "post"
 date: "2026-10-26T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-10-26-decisoes-deterministicas-em-sistemas-agenticos.jpg"
-image_alt: "Um robô entrega peças geométricas a um mecanismo de encaixes que as separa de forma previsível numa bancada."
+image: "/assets/images/content/editorial-3d/blog-2026-10-26-decisoes-deterministicas-em-sistemas-agenticos.jpg"
+image_alt: "Uma esfera de metal percorre uma ranhura fixa e sai sempre pelo mesmo encaixe."
 category: "Engenharia"
 description: "Quando uma decisão tem regras claras, vale implementá-la em código. Os benefícios e os trade-offs dessa escolha em sistemas agênticos."
 ---

@@ -3,8 +3,8 @@ tags: [ia, fabrica-de-software, agentes, revisao-de-codigo, multiagentes, avalia
 title: "A fábrica de software da Vercel para o AI SDK"
 layout: "post"
 date: "2026-11-11T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-11-11-a-fabrica-de-software-da-vercel-para-o-ai-sdk.jpg"
-image_alt: "Uma engenheira ajusta uma fábrica de brinquedos em miniatura onde robôs especializados montam, inspecionam e embalam peças."
+image: "/assets/images/content/editorial-3d/blog-2026-11-11-a-fabrica-de-software-da-vercel-para-o-ai-sdk.jpg"
+image_alt: "Componentes passam por estações especializadas, supervisionadas de uma varanda por uma pessoa."
 category: "Engenharia"
 description: "Agentes especializados, execução na nuvem e revisão humana: aprendizados sobre a fábrica de software da Vercel para o AI SDK."
 ---

@@ -5,8 +5,8 @@ date: "2026-11-26T00:00:00-03:00"
 tags: [ia, produto, julgamento, carreira]
 category: "Engenharia"
 description: "Com a escrita de código facilitada pela IA, UX, bom gosto e refinamento ganham importância para criar produtos que as pessoas gostem de usar."
-image: "/assets/images/content/cartoon/blog-2026-11-26-com-ia-criar-um-produto-bom-continua-dificil.jpg"
-image_alt: "Um designer refina o braço de uma poltrona enquanto uma pessoa testa seu conforto e um robô monta cadeiras ao fundo."
+image: "/assets/images/content/editorial-3d/blog-2026-11-26-com-ia-criar-um-produto-bom-continua-dificil.jpg"
+image_alt: "Uma mão experimenta o encaixe de um mouse violeta, com protótipos brutos ao fundo."
 ---
 
 A IA commoditizou a escrita do código. Hoje, qualquer pessoa consegue tirar uma ideia do papel e criar um produto funcional. Mas daí a criar um produto que as pessoas realmente gostem de usar, ainda tem uma distância enorme.

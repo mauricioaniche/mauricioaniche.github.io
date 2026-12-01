@@ -2,10 +2,10 @@
 tags: [arquitetura, pesquisa, ddd, padroes-de-projeto]
 title: "O que sabemos (e o que não sabemos) sobre Domain-Driven Design?"
 layout: post
-image: "/assets/images/content/cartoon/blog-2017-12-05-what-do-we-not-know-about-ddd.jpg"
+image: "/assets/images/content/editorial-3d/blog-2017-12-05-what-do-we-not-know-about-ddd.jpg"
 category: Engenharia
 description: "Uma análise das dúvidas de desenvolvedores sobre DDD: padrões, implementação e a distância entre design tático e estratégico."
-image_alt: "Ilustração cartoon: uma arquiteta desenha bairros de uma cidade de brinquedo, separando domínios com pontes e praças."
+image_alt: "Uma maquete reúne quatro bairros distintos, ligados por divisórias curvas e detalhes de metal."
 ---
 
 

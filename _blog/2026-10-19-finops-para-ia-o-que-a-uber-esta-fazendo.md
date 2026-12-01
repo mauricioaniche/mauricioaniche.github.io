@@ -3,8 +3,8 @@ tags: ["ia", "custos", "modelos", "observabilidade"]
 title: "FinOps para IA: o que a Uber está fazendo"
 layout: "post"
 date: "2026-10-19T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-10-19-finops-para-ia-o-que-a-uber-esta-fazendo.jpg"
-image_alt: "Uma equipe numa garagem ensolarada reaproveita pequenas baterias coloridas em carrinhos robóticos, evitando desperdício."
+image: "/assets/images/content/editorial-3d/blog-2026-10-19-finops-para-ia-o-que-a-uber-esta-fazendo.jpg"
+image_alt: "Várias cabines compartilham a mesma alimentação compacta num sistema de deslocamento urbano."
 category: "Engenharia"
 description: "Cache de prompts, configurações padrão, visibilidade dos custos e modelos de peso aberto nas iniciativas de eficiência de IA da Uber."
 ---

@@ -3,14 +3,14 @@ tags: [ia, kimi, opencode, custos, agentes, modelos]
 title: "Kimi e OpenCode: minhas experiências com uma alternativa de menor custo"
 layout: "post"
 date: "2026-05-21T09:00:35.162737-03:00"
-image: "/assets/images/content/cartoon/blog-2026-05-21-kimi-e-opencode-minhas-experiencias-com-uma-alternativa-de-menor-custo.jpg"
+image: "/assets/images/content/editorial-3d/blog-2026-05-21-kimi-e-opencode-minhas-experiencias-com-uma-alternativa-de-menor-custo.jpg"
 category: "Engenharia"
 description: "Estou testando o Kimi, o modelo criado pela Moonshot AI, uma startup chinesa de inteligência artificial fundada em 2023 e apoiada por grandes gigantes da tecnologia,…"
 source_network: "LinkedIn"
 source_post_id: "2e6ecfcf-c0d7-4ede-8210-435003a16c93"
 source_status: "SENT"
 source_date_field: "sentAt"
-image_alt: "Ilustração cartoon: um desenvolvedor compara duas pequenas caixas de ferramentas coloridas em um mercado de invenções acessíveis, acompanhado por um robô curioso."
+image_alt: "Dois instrumentos de tamanhos diferentes examinam componentes simples e complexos na mesma bancada."
 ---
 
 Estou testando o Kimi, o modelo criado pela Moonshot AI, uma startup chinesa de inteligência artificial fundada em 2023 e apoiada por grandes gigantes da tecnologia, como o grupo Alibaba. E estou usando OpenCode como harness.

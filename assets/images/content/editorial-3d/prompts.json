@@ -262,6 +262,870 @@
       "asset": "/assets/images/content/editorial-3d/blog-2027-01-14-vibe-coding-e-camadas-de-contexto.jpg",
       "prompt": "Use case: stylized-concept. Exploded three-dimensional architectural illustration of a long common frost-indigo glass foundation supporting three very different small invented interfaces like sculpted inhabitable pavilions: one moss-green rounded module, one crimson folded pavilion, one lemon translucent slot. They connect in visibly standardized brass sockets; the continuous indigo substrate with its connections remains readable as the single visual focus. Choose an oblique wide view from below the support line, clean cream sky, bold accents. Depict a common context and guardrail layer under many tailored applications, as a tangible editorial sculpture, no wireframe, UI labels or literal dashboard.\nOne horizontal 8:5 image for a technology publication, sophisticated colorful stylized 3D editorial drawing, sculpted tactile surfaces and strong shaped light, nonphotorealistic. Single world, no collage, diagram or children's cartoon. Keep central readable focus and generous crop margins. UNDER NO CIRCUMSTANCES draw letters, numbers, punctuation, code, glyphs, pseudotext, logos, signatures, text-like marks, labels or watermarks anywhere, including scenery or handles.",
       "status": "complete"
+    },
+    {
+      "id": "blog-2017-12-05-what-do-we-not-know-about-ddd",
+      "path": "_blog/2017-12-05-what-do-we-not-know-about-ddd.md",
+      "scene": "Uma maquete reúne quatro bairros distintos, ligados por divisórias curvas e detalhes de metal.",
+      "alt": "Uma maquete reúne quatro bairros distintos, ligados por divisórias curvas e detalhes de metal.",
+      "asset": "/assets/images/content/editorial-3d/blog-2017-12-05-what-do-we-not-know-about-ddd.jpg",
+      "prompt": "Use case: stylized-concept. An architectural model of a mature city cut into four neighboring districts of visibly different shapes, carved with their own kinds of buildings but physically linked by a subtle brass spine. Oblique high angle, creamy travertine, muted turquoise and rusty magenta. Show one open central core with a real neighborhood hidden beneath the abstraction. Domain-driven design strategic contexts and tactical details.\nOne horizontal 8:5 stylized 3D editorial illustration, modern technology magazine, richly tactile materials and strong sculpted light, sophisticated adult proportions where applicable. Not photoreal, not a diagram, not a children's cartoon. One coherent scene, important objects safely centered, legible in thumbnail. Absolutely never render any writing, real or simulated, including any letters, numbers, code, signage, pseudotext, logos, signatures or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2018-06-21-testing-vs-writing-tests",
+      "path": "_blog/2018-06-21-testing-vs-writing-tests.md",
+      "scene": "Um feixe de inspeção revela uma abertura quase invisível em uma esfera metálica com encaixes.",
+      "alt": "Um feixe de inspeção revela uma abertura quase invisível em uma esfera metálica com encaixes.",
+      "asset": "/assets/images/content/editorial-3d/blog-2018-06-21-testing-vs-writing-tests.jpg",
+      "prompt": "Use case: stylized-concept. A huge, dark mauve precision-engineered sphere shown at a low angle in a bright coral testing studio. Lots of ordinary ports look pristine, but one turquoise inspection beam crossing from the side reveals a narrow, irregular split hidden along its lower hemisphere. No human or print. Exploratory testing looks for a real fault beyond passing routine checks.\nOne horizontal 8:5 stylized 3D editorial illustration, modern technology magazine, richly tactile materials and strong sculpted light, sophisticated adult proportions where applicable. Not photoreal, not a diagram, not a children's cartoon. One coherent scene, important objects safely centered, legible in thumbnail. Absolutely never render any writing, real or simulated, including any letters, numbers, code, signage, pseudotext, logos, signatures or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2023-09-07-advantages-phd-industry",
+      "path": "_blog/2023-09-07-advantages-phd-industry.md",
+      "scene": "Uma pesquisadora segura uma peça violeta com uma pinça diante de uma prensa.",
+      "alt": "Uma pesquisadora segura uma peça violeta com uma pinça diante de uma prensa.",
+      "asset": "/assets/images/content/editorial-3d/blog-2023-09-07-advantages-phd-industry.jpg",
+      "prompt": "Use case: stylized-concept. A single adult woman in dark plum and silver-gray carefully transfers a faceted violet optical prototype from the small light source of a precision laboratory bench into a handsome industrial mold immediately beside it. Tactile visual narrative of skills crossing from independent research into industry. Dark aubergine and soft clay pink, wide side composition, overlapping layers and strong eye-level silhouette.\nOne horizontal 8:5 stylized 3D editorial illustration, modern technology magazine, richly tactile materials and strong sculpted light, sophisticated adult proportions where applicable. Not photoreal, not a diagram, not a children's cartoon. One coherent scene, important objects safely centered, legible in thumbnail. Absolutely never render any writing, real or simulated, including any letters, numbers, code, signage, pseudotext, logos, signatures or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-04-14-ai-agents-in-oss-msr-mining-challenge-2026",
+      "path": "_blog/2026-04-14-ai-agents-in-oss-msr-mining-challenge-2026.md",
+      "scene": "Pessoas examinam peças translúcidas conectadas a uma estrutura azul, com um encaixe âmbar iluminado.",
+      "alt": "Pessoas examinam peças translúcidas conectadas a uma estrutura azul, com um encaixe âmbar iluminado.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-04-14-ai-agents-in-oss-msr-mining-challenge-2026.jpg",
+      "prompt": "Use case: stylized-concept. Macro three-quarter view of open source represented as a physically sculpted open woven lattice of translucent ocean-blue resin bars. Several distinct outside components lock into its side, but one focal amber junction reveals a seam under a quiet inspection light. Deep teal and pale lavender, asymmetric composition. Symbolic of research about AI contributors, quality, validation and integration. No empirical graphic.\nOne horizontal 8:5 stylized 3D editorial illustration, modern technology magazine, richly tactile materials and strong sculpted light, sophisticated adult proportions where applicable. Not photoreal, not a diagram, not a children's cartoon. One coherent scene, important objects safely centered, legible in thumbnail. Absolutely never render any writing, real or simulated, including any letters, numbers, code, signage, pseudotext, logos, signatures or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-05-21-kimi-e-opencode-minhas-experiencias-com-uma-alternativa-de-menor-custo",
+      "path": "_blog/2026-05-21-kimi-e-opencode-minhas-experiencias-com-uma-alternativa-de-menor-custo.md",
+      "scene": "Dois instrumentos de tamanhos diferentes examinam componentes simples e complexos na mesma bancada.",
+      "alt": "Dois instrumentos de tamanhos diferentes examinam componentes simples e complexos na mesma bancada.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-05-21-kimi-e-opencode-minhas-experiencias-com-uma-alternativa-de-menor-custo.jpg",
+      "prompt": "Use case: stylized-concept. On a pale green worktop, one compact ultramarine optical driver comfortably fits a modest orange component while a larger elaborate graphite instrument is laid to one side for a much more intricate task. Macro tabletop illustration to convey cost-effective everyday coding with Kimi and OpenCode and stronger models for unusually complex work. Burnt apricot and cobalt, strong angled asymmetry. Give tools distinct sculptural designs.\nOne horizontal 8:5 stylized 3D editorial illustration, modern technology magazine, richly tactile materials and strong sculpted light, sophisticated adult proportions where applicable. Not photoreal, not a diagram, not a children's cartoon. One coherent scene, important objects safely centered, legible in thumbnail. Absolutely never render any writing, real or simulated, including any letters, numbers, code, signage, pseudotext, logos, signatures or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-05-22-como-a-openai-usa-codex-no-dia-a-dia-da-engenharia",
+      "path": "_blog/2026-05-22-como-a-openai-usa-codex-no-dia-a-dia-da-engenharia.md",
+      "scene": "Dentro de um painel aberto, uma mão desliza uma peça que ilumina vários componentes ao redor.",
+      "alt": "Dentro de um painel aberto, uma mão desliza uma peça que ilumina vários componentes ao redor.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-05-22-como-a-openai-usa-codex-no-dia-a-dia-da-engenharia.jpg",
+      "prompt": "Use case: stylized-concept. A generic engineer’s hand slides a luminous slim indigo module into an upright open panel of distinct tactile computer components, and neighboring parts glow in quiet sequence. Tight side-on machinery illustration, oyster white, aubergine, lively peach light. Conveys an agent helping engineers understand, refactor and migrate an existing system and support daily work; no company logo or AI icon.\nOne horizontal 8:5 stylized 3D editorial illustration, modern technology magazine, richly tactile materials and strong sculpted light, sophisticated adult proportions where applicable. Not photoreal, not a diagram, not a children's cartoon. One coherent scene, important objects safely centered, legible in thumbnail. Absolutely never render any writing, real or simulated, including any letters, numbers, code, signage, pseudotext, logos, signatures or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-05-22-transformacao-com-ia-comeca-pelo-aprendizado-da-lideranca",
+      "path": "_blog/2026-05-22-transformacao-com-ia-comeca-pelo-aprendizado-da-lideranca.md",
+      "scene": "Três líderes experimentam juntos um mecanismo de bancada, com um deles ajustando a peça central.",
+      "alt": "Três líderes experimentam juntos um mecanismo de bancada, com um deles ajustando a peça central.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-05-22-transformacao-com-ia-comeca-pelo-aprendizado-da-lideranca.jpg",
+      "prompt": "Use case: stylized-concept. Side angle on three adult leaders in a compact weekend studio, sleeves rolled up and trying a newly invented green ceramic mechanism on a round coral work surface. One member is hands-on adjusting the central part, others give nuanced feedback. Orange skylight, olive, oyster white and indigo cloth, relatively restrained faces. Active practice by leaders rather than an auditorium lecture.\nOne horizontal 8:5 stylized 3D editorial illustration, modern technology magazine, richly tactile materials and strong sculpted light, sophisticated adult proportions where applicable. Not photoreal, not a diagram, not a children's cartoon. One coherent scene, important objects safely centered, legible in thumbnail. Absolutely never render any writing, real or simulated, including any letters, numbers, code, signage, pseudotext, logos, signatures or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-05-25-criando-o-ticka-com-ia-licoes-de-um-clone-simplificado-do-basecamp",
+      "path": "_blog/2026-05-25-criando-o-ticka-com-ia-licoes-de-um-clone-simplificado-do-basecamp.md",
+      "scene": "Peças agrupadas em pequenas bandejas formam um objeto compacto com três camadas.",
+      "alt": "Peças agrupadas em pequenas bandejas formam um objeto compacto com três camadas.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-05-25-criando-o-ticka-com-ia-licoes-de-um-clone-simplificado-do-basecamp.jpg",
+      "prompt": "Use case: stylized-concept. An isometric 3D drawing of one palm-sized folded project-management device being assembled out of just three harmonious tiers: a cobalt tray, compact apricot grooves and a set of active teal task-shaped tiles, all as plausible physical objects. Hard shadow across a lavender background. Conveys a deliberately small MVP built from project, list and task primitives; no interface or labels.\nOne horizontal 8:5 stylized 3D editorial illustration, modern technology magazine, richly tactile materials and strong sculpted light, sophisticated adult proportions where applicable. Not photoreal, not a diagram, not a children's cartoon. One coherent scene, important objects safely centered, legible in thumbnail. Absolutely never render any writing, real or simulated, including any letters, numbers, code, signage, pseudotext, logos, signatures or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-05-26-a-nova-forma-de-trabalhar-com-ia-uma-conversa-da-alura",
+      "path": "_blog/2026-05-26-a-nova-forma-de-trabalhar-com-ia-uma-conversa-da-alura.md",
+      "scene": "Duas pessoas conversam sob um microfone suspenso, com uma escultura geométrica iluminada entre elas.",
+      "alt": "Duas pessoas conversam sob um microfone suspenso, com uma escultura geométrica iluminada entre elas.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-05-26-a-nova-forma-de-trabalhar-com-ia-uma-conversa-da-alura.jpg",
+      "prompt": "Use case: stylized-concept. Oblique wide crop of two generic adult silhouettes in a stylized deep-magenta broadcast booth with one large silver overhead studio microphone, a sly oval acoustic opening and one AI-themed physical modular sculpture within the shared light pool. Use saturated burgundy and cobalt with a hint of warm white and an inviting atmosphere. Evoke a conversation on a new way of working without depicting real hosts, repeating standard podcast layout, or writing on screens.\nOne horizontal 8:5 stylized 3D editorial illustration, modern technology magazine, richly tactile materials and strong sculpted light, sophisticated adult proportions where applicable. Not photoreal, not a diagram, not a children's cartoon. One coherent scene, important objects safely centered, legible in thumbnail. Absolutely never render any writing, real or simulated, including any letters, numbers, code, signage, pseudotext, logos, signatures or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-05-28-quando-uso-ia-para-escrever-e-quando-prefiro-escrever-a-mao",
+      "path": "_blog/2026-05-28-quando-uso-ia-para-escrever-e-quando-prefiro-escrever-a-mao.md",
+      "scene": "Uma mão guia uma caneta sobre papel em branco, com uma peça translúcida refletindo a luz na outra margem.",
+      "alt": "Uma mão guia uma caneta sobre papel em branco, com uma peça translúcida refletindo a luz na outra margem.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-05-28-quando-uso-ia-para-escrever-e-quando-prefiro-escrever-a-mao.jpg",
+      "prompt": "Use case: stylized-concept. A writer's generic hand poses an uncapped graphite fountain pen above the negative space of broad cream paper while a translucent smoky sapphire prism casts an entirely abstract speckled reflection on the left side. No lines or text even on the page. Macro side angle, pale white and burgundy desk, diffused golden window strip. Visual editorial contrast between choosing personal writing and choosing aid for editing, no phone or stock setup.\nOne horizontal 8:5 stylized 3D editorial illustration, modern technology magazine, richly tactile materials and strong sculpted light, sophisticated adult proportions where applicable. Not photoreal, not a diagram, not a children's cartoon. One coherent scene, important objects safely centered, legible in thumbnail. Absolutely never render any writing, real or simulated, including any letters, numbers, code, signage, pseudotext, logos, signatures or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-05-29-guardrails-leves-e-pesados-para-codigo-gerado-por-ia",
+      "path": "_blog/2026-05-29-guardrails-leves-e-pesados-para-codigo-gerado-por-ia.md",
+      "scene": "Um objeto avança entre uma faixa luminosa suave e uma barreira de cerâmica sólida.",
+      "alt": "Um objeto avança entre uma faixa luminosa suave e uma barreira de cerâmica sólida.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-05-29-guardrails-leves-e-pesados-para-codigo-gerado-por-ia.jpg",
+      "prompt": "Use case: stylized-concept. A close cinematic 3D editorial scene at ground level: one translucent amber capsule advances along a sober indigo surface; subtle luminous mint edges guide its intended motion and a heavy deeply anchored porcelain barrier blocks an off-course route. Conveys soft guidance versus strict enforced constraints. A single physical space, no callouts, no symbols. Stain-glazed cyan and deep plum.\nOne horizontal 8:5 stylized 3D editorial illustration, modern technology magazine, richly tactile materials and strong sculpted light, sophisticated adult proportions where applicable. Not photoreal, not a diagram, not a children's cartoon. One coherent scene, important objects safely centered, legible in thumbnail. Absolutely never render any writing, real or simulated, including any letters, numbers, code, signage, pseudotext, logos, signatures or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2021-02-03-what-did-i-learn-from-flipping-my-classroom",
+      "path": "_blog/2021-02-03-what-did-i-learn-from-flipping-my-classroom.md",
+      "scene": "Um grupo discute um mecanismo âmbar em uma mesa redonda, com o púlpito vazio ao fundo.",
+      "alt": "Um grupo discute um mecanismo âmbar em uma mesa redonda, com o púlpito vazio ao fundo.",
+      "asset": "/assets/images/content/editorial-3d/blog-2021-02-03-what-did-i-learn-from-flipping-my-classroom.jpg",
+      "prompt": "Use case: stylized-concept. Architectural wide illustration of a flipped university classroom, high oblique three-quarter view. Five mature adult students actively discuss a tactile amber mechanism on a large round blue table. Far away at the edge, a formal empty lectern is dim, and the discussion zone is warm and active. CRITICAL: table contains ONLY the mechanism, no paper, no notebooks, no books, no screens, no documents, no whiteboards, no walls with posters. Chair silhouettes, golden walnut and raspberry accents, warm light on the faces. The clean tabletop is a big monochrome solid field.\nOne landscape 8:5 editorial illustration for an adult technology magazine, colorful stylized 3D drawing, sculpted forms, distinct texture and volumetric light. Single spatial scene, no photo, diagram, collage or cutesy cartoon. Important shapes inside the safe centre. No writing anywhere: strictly NO letters, numbers, punctuation, pseudo-text, code, signs, logos, signatures or watermarks on any surface.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-06-01-como-formar-desenvolvedores-seniores-em-um-mundo-de-ia",
+      "path": "_blog/2026-06-01-como-formar-desenvolvedores-seniores-em-um-mundo-de-ia.md",
+      "scene": "Mãos de duas pessoas ajustam juntas uma estrutura metálica cheia de encaixes.",
+      "alt": "Mãos de duas pessoas ajustam juntas uma estrutura metálica cheia de encaixes.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-06-01-como-formar-desenvolvedores-seniores-em-um-mundo-de-ia.jpg",
+      "prompt": "Use case: stylized-concept. Tight overhead close-up of two pairs of adult hands with different ages, working on one complex teal structural assembly in twilight. One learner's hands independently operate the delicate pin, and an older hand holds a guide near the edge. A warmly illuminated worn section testifies to trying and learning. Porcelain, oxidized copper and turquoise, asymmetrical simple composition about learning by working through real errors.\nOne landscape 8:5 editorial illustration for an adult technology magazine, colorful stylized 3D drawing, sculpted forms, distinct texture and volumetric light. Single spatial scene, no photo, diagram, collage or cutesy cartoon. Important shapes inside the safe centre. No writing anywhere: strictly NO letters, numbers, punctuation, pseudo-text, code, signs, logos, signatures or watermarks on any surface.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-06-03-idempotencia-e-retentativas-a-ia-ainda-precisa-de-visao-do-todo",
+      "path": "_blog/2026-06-03-idempotencia-e-retentativas-a-ia-ainda-precisa-de-visao-do-todo.md",
+      "scene": "Três caixas idênticas aguardam em um funil de vidro, enquanto apenas uma ocupa o berço na saída.",
+      "alt": "Três caixas idênticas aguardam em um funil de vidro, enquanto apenas uma ocupa o berço na saída.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-06-03-idempotencia-e-retentativas-a-ia-ainda-precisa-de-visao-do-todo.jpg",
+      "prompt": "Use case: stylized-concept. Show an oversized glass unlettered hopper which has received three visibly identical coral package tokens, but a one-item adjustable gate precisely lets only one final token settle into a gold output cradle. Indigo gradient wall, soft amber and dark purple glass, visible repeat action without duplication in the receiving pocket. Low three-quarter sculpture establishing the idea of idempotency when processing retries.\nOne landscape 8:5 editorial illustration for an adult technology magazine, colorful stylized 3D drawing, sculpted forms, distinct texture and volumetric light. Single spatial scene, no photo, diagram, collage or cutesy cartoon. Important shapes inside the safe centre. No writing anywhere: strictly NO letters, numbers, punctuation, pseudo-text, code, signs, logos, signatures or watermarks on any surface.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-06-05-testes-gerados-por-ia-tambem-precisam-de-qualidade",
+      "path": "_blog/2026-06-05-testes-gerados-por-ia-tambem-precisam-de-qualidade.md",
+      "scene": "Uma chave de teste se encaixa em uma única peça, enquanto outras ferramentas ficam fora de foco.",
+      "alt": "Uma chave de teste se encaixa em uma única peça, enquanto outras ferramentas ficam fora de foco.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-06-05-testes-gerados-por-ia-tambem-precisam-de-qualidade.jpg",
+      "prompt": "Use case: stylized-concept. Single close-up of a precise creamy ceramic gauge examining one subtle flaw at the notch of a lime-green metal piece, with several poorly fitting gauges on a matte red shelf in soft focus. Use strong editorial hard light and red/black/acid green palette. Convey effectiveness and maintainability of generated tests: checking the thing that matters with a useful tool.\nOne landscape 8:5 editorial illustration for an adult technology magazine, colorful stylized 3D drawing, sculpted forms, distinct texture and volumetric light. Single spatial scene, no photo, diagram, collage or cutesy cartoon. Important shapes inside the safe centre. No writing anywhere: strictly NO letters, numbers, punctuation, pseudo-text, code, signs, logos, signatures or watermarks on any surface.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-06-08-a-adocao-de-ia-precisa-vir-da-lideranca-e-do-time",
+      "path": "_blog/2026-06-08-a-adocao-de-ia-precisa-vir-da-lideranca-e-do-time.md",
+      "scene": "Duas mãos se encontram no controle de um mecanismo em dois níveis.",
+      "alt": "Duas mãos se encontram no controle de um mecanismo em dois níveis.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-06-08-a-adocao-de-ia-precisa-vir-da-lideranca-e-do-time.jpg",
+      "prompt": "Use case: stylized-concept. A two-level pink and cobalt cooperative installation: from balcony level a generic adult hand lowers a copper support bar, while a second rises from a lower workshop to lock it into a shared vertical mechanism. One continuous angled perspective with adult proportions visible only in sleeves and hands, soft orchid and sage accents. A physically believable installation about technology adoption combining leadership and people doing the work.\nOne landscape 8:5 editorial illustration for an adult technology magazine, colorful stylized 3D drawing, sculpted forms, distinct texture and volumetric light. Single spatial scene, no photo, diagram, collage or cutesy cartoon. Important shapes inside the safe centre. No writing anywhere: strictly NO letters, numbers, punctuation, pseudo-text, code, signs, logos, signatures or watermarks on any surface.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-06-10-o-que-aprendi-criando-tres-microaplicacoes-com-ia",
+      "path": "_blog/2026-06-10-o-que-aprendi-criando-tres-microaplicacoes-com-ia.md",
+      "scene": "Uma pessoa observa três pequenos protótipos com funções e formatos diferentes em um estúdio.",
+      "alt": "Uma pessoa observa três pequenos protótipos com funções e formatos diferentes em um estúdio.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-06-10-o-que-aprendi-criando-tres-microaplicacoes-com-ia.jpg",
+      "prompt": "Use case: stylized-concept. An adult inventor seen from behind at a standing matte mint work shelf, three humble working prototypes of distinct shapes shown in one coherent perspective: a cobalt organizer, an amber social-scheduling carousel with plain geometric tiles, and a violet modular tool. Bright designer's studio in creams and soft reds, low behind-the-shoulder framing. This is a hands-on software engineering learning experiment rather than a product catalog. Strictly no flat screens, text, buttons with symbols or paper.\nOne landscape 8:5 editorial illustration for an adult technology magazine, colorful stylized 3D drawing, sculpted forms, distinct texture and volumetric light. Single spatial scene, no photo, diagram, collage or cutesy cartoon. Important shapes inside the safe centre. No writing anywhere: strictly NO letters, numbers, punctuation, pseudo-text, code, signs, logos, signatures or watermarks on any surface.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-06-12-a-taxa-da-orquestracao-o-custo-de-coordenar-multiplos-agentes",
+      "path": "_blog/2026-06-12-a-taxa-da-orquestracao-o-custo-de-coordenar-multiplos-agentes.md",
+      "scene": "Várias hastes convergem para uma única manivela que uma pessoa ajusta.",
+      "alt": "Várias hastes convergem para uma única manivela que uma pessoa ajusta.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-06-12-a-taxa-da-orquestracao-o-custo-de-coordenar-multiplos-agentes.jpg",
+      "prompt": "Use case: stylized-concept. An oversized copper assembly with seven slim tension rods converging on one shared manual control knob. One generic adult grips the knob from the lower foreground. Most rods point inward from different distances; one glove can operate the bottleneck. Industrial wall in intense marine blue and lavender glints, frontal harpsichord-like shape but no repeated visual glyphs. Editorial metaphor for the cognitive cost of coordinating many agents.\nOne landscape 8:5 editorial illustration for an adult technology magazine, colorful stylized 3D drawing, sculpted forms, distinct texture and volumetric light. Single spatial scene, no photo, diagram, collage or cutesy cartoon. Important shapes inside the safe centre. No writing anywhere: strictly NO letters, numbers, punctuation, pseudo-text, code, signs, logos, signatures or watermarks on any surface.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-06-15-mais-pull-requests-nao-significam-mais-deploys-nem-mais-valor",
+      "path": "_blog/2026-06-15-mais-pull-requests-nao-significam-mais-deploys-nem-mais-valor.md",
+      "scene": "Caixas se acumulam antes de uma abertura estreita, e uma única caixa passa para o outro lado.",
+      "alt": "Caixas se acumulam antes de uma abertura estreita, e uma única caixa passa para o outro lado.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-06-15-mais-pull-requests-nao-significam-mais-deploys-nem-mais-valor.jpg",
+      "prompt": "Use case: stylized-concept. A wide-angle chest-high sculpture in vivid orange, sculpted pale-gray stackable slates queue on the left of a large crescent aperture only wide enough to admit one grouped block at a time. A finished sea-green form emerges alone on the right. High left sunlight, Klein blue shadows, sculptural physical separation representing PR volume, deploy bottlenecks and value. No infographic or symbols.\nOne landscape 8:5 editorial illustration for an adult technology magazine, colorful stylized 3D drawing, sculpted forms, distinct texture and volumetric light. Single spatial scene, no photo, diagram, collage or cutesy cartoon. Important shapes inside the safe centre. No writing anywhere: strictly NO letters, numbers, punctuation, pseudo-text, code, signs, logos, signatures or watermarks on any surface.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-06-18-enquanto-a-janela-de-uso-dos-agentes-nao-volta",
+      "path": "_blog/2026-06-18-enquanto-a-janela-de-uso-dos-agentes-nao-volta.md",
+      "scene": "Uma pessoa à janela observa a cidade, junto de uma lâmpada ainda apagada.",
+      "alt": "Uma pessoa à janela observa a cidade, junto de uma lâmpada ainda apagada.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-06-18-enquanto-a-janela-de-uso-dos-agentes-nao-volta.jpg",
+      "prompt": "Use case: stylized-concept. A quiet humorous nonphotographic 3D editorial vignette, silhouetted adult in ribbed sweater sitting by a vast circular window at twilight. Beside the person a small translucent studio device waits dormant like an inactive lamp, while outside one yellow crescent opens a clear empty sky. Midnight periwinkle, marigold and plum. Side framing, calm anticipation during agent quota resets; no clock, countdown, interface or books.\nOne landscape 8:5 editorial illustration for an adult technology magazine, colorful stylized 3D drawing, sculpted forms, distinct texture and volumetric light. Single spatial scene, no photo, diagram, collage or cutesy cartoon. Important shapes inside the safe centre. No writing anywhere: strictly NO letters, numbers, punctuation, pseudo-text, code, signs, logos, signatures or watermarks on any surface.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-06-19-guardrails-de-qualidade-e-estrategias-de-adocao-de-ia-meu-novo-curso",
+      "path": "_blog/2026-06-19-guardrails-de-qualidade-e-estrategias-de-adocao-de-ia-meu-novo-curso.md",
+      "scene": "Uma luz óptica e uma barreira protegem uma peça no centro de uma bancada de demonstração.",
+      "alt": "Uma luz óptica e uma barreira protegem uma peça no centro de uma bancada de demonstração.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-06-19-guardrails-de-qualidade-e-estrategias-de-adocao-de-ia-meu-novo-curso.jpg",
+      "prompt": "Use case: stylized-concept. View a stylized 3D training workbench from above under turquoise daylight, a teaching prototype in an open protective frame with a single optical ring over it and an elegant clay-colored mechanical guard on its far side. Off to the side, one generic adult arm places a small part into the prototype. Vivid ultramarine and gold, tiny terrazzo texture. Conveys learning quality guardrails plus adoption practices, no class poster or plates.\nOne landscape 8:5 editorial illustration for an adult technology magazine, colorful stylized 3D drawing, sculpted forms, distinct texture and volumetric light. Single spatial scene, no photo, diagram, collage or cutesy cartoon. Important shapes inside the safe centre. No writing anywhere: strictly NO letters, numbers, punctuation, pseudo-text, code, signs, logos, signatures or watermarks on any surface.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-06-19-transformar-mudancas-em-rotina-e-uma-competencia-de-lideranca",
+      "path": "_blog/2026-06-19-transformar-mudancas-em-rotina-e-uma-competencia-de-lideranca.md",
+      "scene": "Profissionais movem vasos de uma plataforma para outra num jardim suspenso.",
+      "alt": "Profissionais movem vasos de uma plataforma para outra num jardim suspenso.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-06-19-transformar-mudancas-em-rotina-e-uma-competencia-de-lideranca.jpg",
+      "prompt": "Use case: stylized-concept. Architectural side panorama of a contemporary working roof garden with a stable structure and modular movable planter platforms. Three small adults move one violet and one golden planter with routine, in a gentle flow, while the architecture remains open to different layouts. Apricot dawn and urban pine green with lavender concrete, confident horizontal silhouette. Metaphor for routine adaptability built by leadership; no corporate office stock setting.\nOne landscape 8:5 editorial illustration for an adult technology magazine, colorful stylized 3D drawing, sculpted forms, distinct texture and volumetric light. Single spatial scene, no photo, diagram, collage or cutesy cartoon. Important shapes inside the safe centre. No writing anywhere: strictly NO letters, numbers, punctuation, pseudo-text, code, signs, logos, signatures or watermarks on any surface.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-06-22-finops-para-ia-use-o-modelo-certo-para-cada-tarefa",
+      "path": "_blog/2026-06-22-finops-para-ia-use-o-modelo-certo-para-cada-tarefa.md",
+      "scene": "Duas pontes de tamanhos diferentes atravessam trechos estreito e largo de uma mesma paisagem rochosa.",
+      "alt": "Duas pontes de tamanhos diferentes atravessam trechos estreito e largo de uma mesma paisagem rochosa.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-06-22-finops-para-ia-use-o-modelo-certo-para-cada-tarefa.jpg",
+      "prompt": "Use case: stylized-concept. One deliberately stylized panoramic desert landscape: two riverbank spans have different engineering scale, a short sky-blue single component crossing a shallow orange channel in the foreground, and an architecturally strong silver span over a genuinely wide deep crevice in the far distance. Soft sculpted red rock, pale lilac sky, ochre light. Same landscape, cost-matching task size articulated by different scope, no annotations.\nOne landscape 8:5 editorial illustration for an adult technology magazine, colorful stylized 3D drawing, sculpted forms, distinct texture and volumetric light. Single spatial scene, no photo, diagram, collage or cutesy cartoon. Important shapes inside the safe centre. No writing anywhere: strictly NO letters, numbers, punctuation, pseudo-text, code, signs, logos, signatures or watermarks on any surface.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-06-24-a-adocao-de-ia-pelos-profissionais-avanca-mais-rapido-que-as-organizacoes",
+      "path": "_blog/2026-06-24-a-adocao-de-ia-pelos-profissionais-avanca-mais-rapido-que-as-organizacoes.md",
+      "scene": "Uma pessoa empurra um carrinho enquanto uma roda de grandes proporções gira acima dela.",
+      "alt": "Uma pessoa empurra um carrinho enquanto uma roda de grandes proporções gira acima dela.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-06-24-a-adocao-de-ia-pelos-profissionais-avanca-mais-rapido-que-as-organizacoes.jpg",
+      "prompt": "Use case: stylized-concept. A silhouette of an adult technician moving a small sage-green trolley briskly across a smooth track beneath a looming organizational wheel that still turns slowly, held by angled reddish braces. Wide side set with clear scale contrast, cream, deep olive and red. Editorial metaphor for professionals adopting technology quicker than the company around them.\nOne horizontal 8:5 stylized 3D editorial illustration for a modern software engineering magazine. Tactile sculpted materials, sophisticated adult sensibility, dimension from shaped light, vivid color. Single scene, no photography, cartoon infantilization, diagram or collage. Subject legible in small card with safe crop margins. Never draw writing: strictly no real or fake text, letters, digits, code, signage, logos, signatures, glyphs, punctuation or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-06-24-mais-codigo-mais-friccao-escalar-a-entrega-depois-da-adocao-de-ia",
+      "path": "_blog/2026-06-24-mais-codigo-mais-friccao-escalar-a-entrega-depois-da-adocao-de-ia.md",
+      "scene": "Vários roletes comprimem uma peça laranja ao longo de uma esteira violeta.",
+      "alt": "Vários roletes comprimem uma peça laranja ao longo de uma esteira violeta.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-06-24-mais-codigo-mais-friccao-escalar-a-entrega-depois-da-adocao-de-ia.jpg",
+      "prompt": "Use case: stylized-concept. Low diagonal profile of one chunky purple conveyor with multiple subtle pressure rollers pinching different points while an orange component travels. Matte black background with rose-tinted floor, tiny sparks represented only as abstract light, not fire. An elegant simple physical sculpture showing many small points of drag as software delivery scales.\nOne horizontal 8:5 stylized 3D editorial illustration for a modern software engineering magazine. Tactile sculpted materials, sophisticated adult sensibility, dimension from shaped light, vivid color. Single scene, no photography, cartoon infantilization, diagram or collage. Subject legible in small card with safe crop margins. Never draw writing: strictly no real or fake text, letters, digits, code, signage, logos, signatures, glyphs, punctuation or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-06-26-precisamos-mesmo-de-pull-requests-para-toda-mudanca",
+      "path": "_blog/2026-06-26-precisamos-mesmo-de-pull-requests-para-toda-mudanca.md",
+      "scene": "Dois profissionais examinam juntos um conjunto de peças, ao lado de uma passagem aberta.",
+      "alt": "Dois profissionais examinam juntos um conjunto de peças, ao lado de uma passagem aberta.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-06-26-precisamos-mesmo-de-pull-requests-para-toda-mudanca.jpg",
+      "prompt": "Use case: stylized-concept. In a sculpted circular white architecture niche, two adults stand together at the edge of a single open passage and exchange an irregular teal prototype with each other. A quiet empty inspection gate in the background is already held open. Dynamic rear three-quarter composition, vivid orange shoes, clean cream and ultramarine. Peer review as knowledge sharing and trust, instead of a mandatory toll booth.\nOne horizontal 8:5 stylized 3D editorial illustration for a modern software engineering magazine. Tactile sculpted materials, sophisticated adult sensibility, dimension from shaped light, vivid color. Single scene, no photography, cartoon infantilization, diagram or collage. Subject legible in small card with safe crop margins. Never draw writing: strictly no real or fake text, letters, digits, code, signage, logos, signatures, glyphs, punctuation or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-07-09-da-experimentacao-ao-impacto-maturidade-em-engenharia-de-software-com-ia",
+      "path": "_blog/2026-07-09-da-experimentacao-ao-impacto-maturidade-em-engenharia-de-software-com-ia.md",
+      "scene": "Engrenagens antes separadas se encaixam em torno de uma peça âmbar que começa a se mover.",
+      "alt": "Engrenagens antes separadas se encaixam em torno de uma peça âmbar que começa a se mover.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-07-09-da-experimentacao-ao-impacto-maturidade-em-engenharia-de-software-com-ia.jpg",
+      "prompt": "Use case: stylized-concept. One vivid contemporary physical sculpture of deep periwinkle and berry ceramic mechanisms aligning, their converging motion finally propelling one warm yellow central rotor. High top-down offset, geometric hard shadows, delicate texture, one focal center. An editorial metaphor for moving beyond isolated AI experiments to organizational impact.\nOne horizontal 8:5 stylized 3D editorial illustration for a modern software engineering magazine. Tactile sculpted materials, sophisticated adult sensibility, dimension from shaped light, vivid color. Single scene, no photography, cartoon infantilization, diagram or collage. Subject legible in small card with safe crop margins. Never draw writing: strictly no real or fake text, letters, digits, code, signage, logos, signatures, glyphs, punctuation or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-07-22-as-habilidades-mais-buscadas-e-o-desafio-de-preparar-os-times",
+      "path": "_blog/2026-07-22-as-habilidades-mais-buscadas-e-o-desafio-de-preparar-os-times.md",
+      "scene": "Adultos treinam com ferramentas diferentes em estações de um mesmo laboratório aberto.",
+      "alt": "Adultos treinam com ferramentas diferentes em estações de um mesmo laboratório aberto.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-07-22-as-habilidades-mais-buscadas-e-o-desafio-de-preparar-os-times.jpg",
+      "prompt": "Use case: stylized-concept. Sculpted overhead perspective inside a rounded vibrant training facility with three differently designed tools in one continuous workspace. Three adult learners practice building, protecting and coordinating one common physical artifact across adjacent zones. Bright studio teal, salmon and butter with understated expressions. No whiteboards or screens.\nOne horizontal 8:5 stylized 3D editorial illustration for a modern software engineering magazine. Tactile sculpted materials, sophisticated adult sensibility, dimension from shaped light, vivid color. Single scene, no photography, cartoon infantilization, diagram or collage. Subject legible in small card with safe crop margins. Never draw writing: strictly no real or fake text, letters, digits, code, signage, logos, signatures, glyphs, punctuation or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-07-31-engenharia-de-software-agentica-alem-do-hype-no-tdc-rio",
+      "path": "_blog/2026-07-31-engenharia-de-software-agentica-alem-do-hype-no-tdc-rio.md",
+      "scene": "Uma pessoa fala em um palco com uma estrutura tecnológica esculpida e uma paisagem litorânea ao fundo.",
+      "alt": "Uma pessoa fala em um palco com uma estrutura tecnológica esculpida e uma paisagem litorânea ao fundo.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-07-31-engenharia-de-software-agentica-alem-do-hype-no-tdc-rio.jpg",
+      "prompt": "Use case: stylized-concept. Stylized 3D stage facade at blue hour by a tropical coastal city with granite mountains in the far distance. A generic speaker, small and seen from behind, discusses a sculptural cutaway of an open collaborative software apparatus with a small audience. Highly distinctive wide warm lime stage lighting against indigo coastal atmosphere, generic silhouette rather than real person portrait. No signage or slides; screenless stage.\nOne horizontal 8:5 stylized 3D editorial illustration for a modern software engineering magazine. Tactile sculpted materials, sophisticated adult sensibility, dimension from shaped light, vivid color. Single scene, no photography, cartoon infantilization, diagram or collage. Subject legible in small card with safe crop margins. Never draw writing: strictly no real or fake text, letters, digits, code, signage, logos, signatures, glyphs, punctuation or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-08-03-memoria-dos-agentes-quanto-contexto-realmente-precisamos-guardar",
+      "path": "_blog/2026-08-03-memoria-dos-agentes-quanto-contexto-realmente-precisamos-guardar.md",
+      "scene": "Um núcleo de armazenamento compacto retém poucas peças luminosas enquanto outras se dissipam.",
+      "alt": "Um núcleo de armazenamento compacto retém poucas peças luminosas enquanto outras se dissipam.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-08-03-memoria-dos-agentes-quanto-contexto-realmente-precisamos-guardar.jpg",
+      "prompt": "Use case: stylized-concept. An extreme close-up of an elegant near-black glass memory core suspended inside a powder-blue room. A handful of meaningful gold shards remain locked in a small amber spine and several other matte shards dissolve into the surrounding atmosphere. Asymmetrical sculpture, gold and powder blue. Visual metaphor for picking valuable context instead of storing everything forever.\nOne horizontal 8:5 stylized 3D editorial illustration for a modern software engineering magazine. Tactile sculpted materials, sophisticated adult sensibility, dimension from shaped light, vivid color. Single scene, no photography, cartoon infantilization, diagram or collage. Subject legible in small card with safe crop margins. Never draw writing: strictly no real or fake text, letters, digits, code, signage, logos, signatures, glyphs, punctuation or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-08-05-deixe-para-os-humanos-as-coisas-que-sao-humanas",
+      "path": "_blog/2026-08-05-deixe-para-os-humanos-as-coisas-que-sao-humanas.md",
+      "scene": "Um adulto se inclina para entregar um presente a uma criança, com um aparelho fechado sobre o banco ao lado.",
+      "alt": "Um adulto se inclina para entregar um presente a uma criança, com um aparelho fechado sobre o banco ao lado.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-08-05-deixe-para-os-humanos-as-coisas-que-sao-humanas.jpg",
+      "prompt": "Use case: stylized-concept. An intimate warm stylized editorial scene in the back seat of a softly lit apartment vestibule: a generic parent sits leaning toward a child to give a plain colorful handmade gift with an unmarked ribbon. A shut violet commuting device stays put on the far side of the bench. Deep lake green and amber evening, low side camera and candid body language, not photoreal. Conveys delegating chores while keeping human moments human.\nOne horizontal 8:5 stylized 3D editorial illustration for a modern software engineering magazine. Tactile sculpted materials, sophisticated adult sensibility, dimension from shaped light, vivid color. Single scene, no photography, cartoon infantilization, diagram or collage. Subject legible in small card with safe crop margins. Never draw writing: strictly no real or fake text, letters, digits, code, signage, logos, signatures, glyphs, punctuation or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-08-07-pensamento-sistemico-e-excelencia-licoes-da-lideranca-da-netflix",
+      "path": "_blog/2026-08-07-pensamento-sistemico-e-excelencia-licoes-da-lideranca-da-netflix.md",
+      "scene": "Do alto de uma estrutura circular, uma pessoa observa engrenagens e passagens conectadas em vários andares.",
+      "alt": "Do alto de uma estrutura circular, uma pessoa observa engrenagens e passagens conectadas em vários andares.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-08-07-pensamento-sistemico-e-excelencia-licoes-da-lideranca-da-netflix.jpg",
+      "prompt": "Use case: stylized-concept. An enormous open helix in a pale coral building, photographed only as a style of angle but rendered clearly as 3D stylized editorial illustration. One small adult steps back onto its highest white gallery to see how all the distant angular parts connect. Cold blue and terracotta, dramatic high perspective with a strong vertical diagonal centre. Metaphor for systems thinking and seeing how quality and responsibility fit together.\nOne horizontal 8:5 stylized 3D editorial illustration for a modern software engineering magazine. Tactile sculpted materials, sophisticated adult sensibility, dimension from shaped light, vivid color. Single scene, no photography, cartoon infantilization, diagram or collage. Subject legible in small card with safe crop margins. Never draw writing: strictly no real or fake text, letters, digits, code, signage, logos, signatures, glyphs, punctuation or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-08-10-automacao-com-ia-quais-competencias-desenvolver-na-sua-carreira",
+      "path": "_blog/2026-08-10-automacao-com-ia-quais-competencias-desenvolver-na-sua-carreira.md",
+      "scene": "Uma mão molda argila de um lado de uma escultura suspensa, e do outro há um mecanismo transparente.",
+      "alt": "Uma mão molda argila de um lado de uma escultura suspensa, e do outro há um mecanismo transparente.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-08-10-automacao-com-ia-quais-competencias-desenvolver-na-sua-carreira.jpg",
+      "prompt": "Use case: stylized-concept. A cobalt-and-crimson mobile sculpture growing out of a single balancing arm, with one translucent methodical automation component and one open-ended textured clay object being reshaped by a generic adult hand. Bold abstract spatial contrast but anchored to one genuine use action. Powder blue background and acid-yellow shadow. About continually developing both AI literacy and human critical thinking, creativity and decisions.\nOne horizontal 8:5 stylized 3D editorial illustration for a modern software engineering magazine. Tactile sculpted materials, sophisticated adult sensibility, dimension from shaped light, vivid color. Single scene, no photography, cartoon infantilization, diagram or collage. Subject legible in small card with safe crop margins. Never draw writing: strictly no real or fake text, letters, digits, code, signage, logos, signatures, glyphs, punctuation or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-08-10-resolver-o-problema-ou-resolver-uma-classe-de-problemas",
+      "path": "_blog/2026-08-10-resolver-o-problema-ou-resolver-uma-classe-de-problemas.md",
+      "scene": "Uma matriz de encaixes recebe peças de vários formatos, todas sustentadas pelo mesmo mecanismo.",
+      "alt": "Uma matriz de encaixes recebe peças de vários formatos, todas sustentadas pelo mesmo mecanismo.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-08-10-resolver-o-problema-ou-resolver-uma-classe-de-problemas.jpg",
+      "prompt": "Use case: stylized-concept. One shapely lavender die casting tool in three-quarter low view stamps and supports several distinct pieces through a common adaptable base with a flexible set of bronze couplings. An eye-catching burst of saffron and cool teal behind the single device. Solving a whole class of problems through a reusable underlying mechanism; sculptural and dramatic, no charts or repetitive generic robot.\nOne horizontal 8:5 stylized 3D editorial illustration for a modern software engineering magazine. Tactile sculpted materials, sophisticated adult sensibility, dimension from shaped light, vivid color. Single scene, no photography, cartoon infantilization, diagram or collage. Subject legible in small card with safe crop margins. Never draw writing: strictly no real or fake text, letters, digits, code, signage, logos, signatures, glyphs, punctuation or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-07-15-ia-na-lideranca-da-automacao-a-qualidade-das-decisoes",
+      "path": "_blog/2026-07-15-ia-na-lideranca-da-automacao-a-qualidade-das-decisoes.md",
+      "scene": "Vista de cima, uma pessoa segura uma lente violeta que revela encaixes ocultos em uma superfície de pedra.",
+      "alt": "Vista de cima, uma pessoa segura uma lente violeta que revela encaixes ocultos em uma superfície de pedra.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-07-15-ia-na-lideranca-da-automacao-a-qualidade-das-decisoes.jpg",
+      "prompt": "One horizontal 8:5 colorful stylized 3D editorial illustration about technology helping an adult leader notice hidden relationships before making a decision. A generic adult in a dark moss-green jacket is seen from a high angled viewpoint holding a broad purple glass lens above a thick solid stone surface. Under the lens a small actual physical key-like join in amber and two real interlocking ceramic shapes are revealed from behind the fogged stone, while the rest of the stone remains milky. Limit objects to the hand, the single lens, and a few recognizable physical shapes like a curved handle, curved pipe or interlocking knot. Distinct sculpted solids, elegant deep green and lavender in soft morning daylight, no photograph. No lines, bars, columns, pie chart, dashboard, diagram, symbols, labels, typed or handwritten text, letters, numbers, pseudo-text, code, logo or watermark. No invented data. Wide negative space and legible at thumbnail size.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-08-12-hora-de-descansar-os-agentes-tambem-podem-esperar",
+      "path": "_blog/2026-08-12-hora-de-descansar-os-agentes-tambem-podem-esperar.md",
+      "scene": "Uma luminária apagada fica sobre a mesa enquanto a luz da noite entra pela janela.",
+      "alt": "Uma luminária apagada fica sobre a mesa enquanto a luz da noite entra pela janela.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-08-12-hora-de-descansar-os-agentes-tambem-podem-esperar.jpg",
+      "prompt": "Use case: stylized-concept. A closed warm terracotta laptop-shaped object and an unlit frosted lamp, standing in the quiet of a bedroom with a broad dark window; cooling dusk and a deep lilac sky replace the device's glow. Intentional rest and letting agents wait. Low silent Dutch-style arrangement, warm clay and deep plum.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-08-17-construir-ou-comprar-software-continua-sendo-uma-decisao-dificil",
+      "path": "_blog/2026-08-17-construir-ou-comprar-software-continua-sendo-uma-decisao-dificil.md",
+      "scene": "Duas opções de equipamento ocupam o mesmo balcão, uma pronta e outra repleta de peças pequenas.",
+      "alt": "Duas opções de equipamento ocupam o mesmo balcão, uma pronta e outra repleta de peças pequenas.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-08-17-construir-ou-comprar-software-continua-sendo-uma-decisao-dificil.jpg",
+      "prompt": "Use case: stylized-concept. An open deep cobalt custom workshop chassis with dozens of stubborn tiny connectors opposite one professionally finished glossy russet enclosure ready for use on the same long stone counter. Difference between ease of the first eighty percent and the maintenance and missing edge cases of building instead of buying. Grazing afternoon light.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-08-19-finops-para-ia-as-licoes-da-coinbase-sobre-modelos-cache-e-contexto",
+      "path": "_blog/2026-08-19-finops-para-ia-as-licoes-da-coinbase-sobre-modelos-cache-e-contexto.md",
+      "scene": "Um compartimento violeta reaproveita energia em um caminho curto, iluminado em verde.",
+      "alt": "Um compartimento violeta reaproveita energia em um caminho curto, iluminado em verde.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-08-19-finops-para-ia-as-licoes-da-coinbase-sobre-modelos-cache-e-contexto.jpg",
+      "prompt": "Use case: stylized-concept. A deep indigo industrial nonphotographic 3D macro cutaway from below, with short electric green pulses from a reusable violet light storage chamber bypassing a large energy-hungry path. Show an elegant simple switch closing. Efficiency from caching, model choice and context reduction at Coinbase. No text or logo.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-08-20-liderar-a-adocao-de-ia-exige-conversar-com-quem-enfrenta-os-mesmos-desafios",
+      "path": "_blog/2026-08-20-liderar-a-adocao-de-ia-exige-conversar-com-quem-enfrenta-os-mesmos-desafios.md",
+      "scene": "Profissionais se reúnem em um banco circular e trocam pequenas peças construídas por cada um.",
+      "alt": "Profissionais se reúnem em um banco circular e trocam pequenas peças construídas por cada um.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-08-20-liderar-a-adocao-de-ia-exige-conversar-com-quem-enfrenta-os-mesmos-desafios.jpg",
+      "prompt": "Use case: stylized-concept. Three generic adult leaders in a light pink conversation pit share the different outcomes of their technology experiments as tangible objects they can pass to each other. High view into a circular space, pale plum terrazzo and jade-green cushions, restrained expressions. No notes or laptops.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-08-24-o-novo-gargalo-da-engenharia-de-software-e-supervisao-e-decisao-tecnica",
+      "path": "_blog/2026-08-24-o-novo-gargalo-da-engenharia-de-software-e-supervisao-e-decisao-tecnica.md",
+      "scene": "Várias peças esperam em torno de um ponto onde uma única pessoa toma uma decisão.",
+      "alt": "Várias peças esperam em torno de um ponto onde uma única pessoa toma uma decisão.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-08-24-o-novo-gargalo-da-engenharia-de-software-e-supervisao-e-decisao-tecnica.jpg",
+      "prompt": "Use case: stylized-concept. Very high overhead view of a white circular observation room and one adult at a central station with a single focal red motion control; a handful of distinct finished components have arrived around the edge and await judgment. Black cherry shadows and chalk blue architecture. Show that supervision and technical decisions constrain throughput.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-08-31-profissionais-de-alto-impacto-quando-a-ia-amplia-a-atuacao-individual",
+      "path": "_blog/2026-08-31-profissionais-de-alto-impacto-quando-a-ia-amplia-a-atuacao-individual.md",
+      "scene": "Uma pessoa opera uma série de ferramentas interligadas, todas voltadas a um mesmo produto.",
+      "alt": "Uma pessoa opera uma série de ferramentas interligadas, todas voltadas a um mesmo produto.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-08-31-profissionais-de-alto-impacto-quando-a-ia-amplia-a-atuacao-individual.jpg",
+      "prompt": "Use case: stylized-concept. A generic modern engineer quietly configures one tool in a small sculptural workstation while several visually distinct extensions fan out behind them to design, prototype and ship one item. Side silhouette, vibrant mustard stripe through deep indigo, ceramic and metal textures, no space-station fantasy. One person reaching across functions with AI.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-09-18-ia-no-desenvolvimento-precisamos-comecar-pela-operacao",
+      "path": "_blog/2026-09-18-ia-no-desenvolvimento-precisamos-comecar-pela-operacao.md",
+      "scene": "Uma pessoa abre a última estação de uma linha de trabalho, iluminada por luz verde.",
+      "alt": "Uma pessoa abre a última estação de uma linha de trabalho, iluminada por luz verde.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-09-18-ia-no-desenvolvimento-precisamos-comecar-pela-operacao.jpg",
+      "prompt": "Use case: stylized-concept. A long stylized 3D deep-field installation: a generic adult starts by opening the workshop's output equipment at the far end, with a soft lime glow lighting the entire work line from that end back toward the foreground. Burgundy and sage, no techno overlays, one shared sculptural object. Adopt AI in operations before generating more code.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-09-21-human-in-the-loop-em-qual-loop-o-engenheiro-deve-estar",
+      "path": "_blog/2026-09-21-human-in-the-loop-em-qual-loop-o-engenheiro-deve-estar.md",
+      "scene": "Uma mão atua apenas no ponto em que dois anéis de um mecanismo se cruzam.",
+      "alt": "Uma mão atua apenas no ponto em que dois anéis de um mecanismo se cruzam.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-09-21-human-in-the-loop-em-qual-loop-o-engenheiro-deve-estar.jpg",
+      "prompt": "Use case: stylized-concept. Intersecting gentle-motion rings in a mahogany and lavender totem, with one generic adult hand adjusting the unique high leverage meeting point near the top. Bold diagonally cropped silhouette, smoky lilac backdrop, mint glass rim. Which loop should the engineer be in? Keep art sophisticated.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-09-22-fundamentos-de-computacao-continuam-importantes-para-programar-com-ia",
+      "path": "_blog/2026-09-22-fundamentos-de-computacao-continuam-importantes-para-programar-com-ia.md",
+      "scene": "Um profissional abre a base de uma máquina azul e revela as engrenagens.",
+      "alt": "Um profissional abre a base de uma máquina azul e revela as engrenagens.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-09-22-fundamentos-de-computacao-continuam-importantes-para-programar-com-ia.jpg",
+      "prompt": "Use case: stylized-concept. A generic adult technician lifts a panel to reveal basic gears, fulcrums and circuit-like connections at the base of a bright cobalt machine. The higher automatic part can only work once the foundation is secured. Crisp grounded orange and navy scene with wide asymmetric proportions. Metaphor for computing fundamentals in AI-assisted programming.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-09-22-o-que-aprendi-sobre-a-fabrica-de-software-agentica-da-openai",
+      "path": "_blog/2026-09-22-o-que-aprendi-sobre-a-fabrica-de-software-agentica-da-openai.md",
+      "scene": "Um conjunto de pequenos módulos trabalha em níveis diferentes de uma fábrica aberta, supervisionado de uma galeria.",
+      "alt": "Um conjunto de pequenos módulos trabalha em níveis diferentes de uma fábrica aberta, supervisionado de uma galeria.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-09-22-o-que-aprendi-sobre-a-fabrica-de-software-agentica-da-openai.jpg",
+      "prompt": "Use case: stylized-concept. An elegantly stylized studio miniature cutaway of an industrial work hall embedded in a blue cliff, several physically distinct silver modules doing isolated work at different heights, on an open mezzanine a quiet adult supervisor. Arctic blue with burnt orange lit accents. A specific infrastructure metaphor for parallel agent work and human oversight in an agentic software factory.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-09-23-julgamento-priorizacao-proatividade-e-bom-gosto-na-engenharia-de-software",
+      "path": "_blog/2026-09-23-julgamento-priorizacao-proatividade-e-bom-gosto-na-engenharia-de-software.md",
+      "scene": "Duas pessoas escolhem uma peça entre alternativas dispostas sobre uma mesa de pedra.",
+      "alt": "Duas pessoas escolhem uma peça entre alternativas dispostas sobre uma mesa de pedra.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-09-23-julgamento-priorizacao-proatividade-e-bom-gosto-na-engenharia-de-software.jpg",
+      "prompt": "Use case: stylized-concept. Two generic adults studying distinct imperfect sculpted options, turning a singular sea-green one toward the light over an obsidian counter. Sophisticated warm palette of pomelo and burnt plum, side angle focusing on their quiet gestures. Judgment, prioritization and taste as engineering work rather than effort producing options.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-09-23-revisao-por-excecao-repensando-o-code-review-na-era-dos-agentes",
+      "path": "_blog/2026-09-23-revisao-por-excecao-repensando-o-code-review-na-era-dos-agentes.md",
+      "scene": "Uma pequena peça laranja se destaca em uma sequência de peças que atravessam um filtro.",
+      "alt": "Uma pequena peça laranja se destaca em uma sequência de peças que atravessam um filtro.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-09-23-revisao-por-excecao-repensando-o-code-review-na-era-dos-agentes.jpg",
+      "prompt": "Use case: stylized-concept. Side view of a sweeping pale mint 3D aperture that lets structurally ordinary cobalt shapes pass underneath without an observer while one odd warm orange shape is held in a side lit clamp. Editorial metaphor for review by exception, striking modular sculpture on muted plum backdrop.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-09-24-como-ensinar-computacao-quando-escrever-codigo-ja-nao-e-o-maior-desafio",
+      "path": "_blog/2026-09-24-como-ensinar-computacao-quando-escrever-codigo-ja-nao-e-o-maior-desafio.md",
+      "scene": "Estudantes discutem os encaixes de uma estrutura com uma cobertura verde.",
+      "alt": "Estudantes discutem os encaixes de uma estrutura com uma cobertura verde.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-09-24-como-ensinar-computacao-quando-escrever-codigo-ja-nao-e-o-maior-desafio.jpg",
+      "prompt": "Use case: stylized-concept. A generic group of adult students wrestle with the constraints of a collapsible green roof mockup in an airy learning studio. One points to a load-bearing joint and another experiments with a fitting. First-person viewpoint from beside them, lime and pale plaster against rich orange. Teach modeling, reasoning, testing and interpreting AI output.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-09-25-quanto-codigo-gerado-por-ia-precisamos-revisar",
+      "path": "_blog/2026-09-25-quanto-codigo-gerado-por-ia-precisamos-revisar.md",
+      "scene": "Uma abertura de inspeção ilumina só alguns pontos de uma estrutura muito maior.",
+      "alt": "Uma abertura de inspeção ilumina só alguns pontos de uma estrutura muito maior.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-09-25-quanto-codigo-gerado-por-ia-precisamos-revisar.jpg",
+      "prompt": "Use case: stylized-concept. A huge monolithic field of ceramic layers recedes from the edge of a bright light-borne circular inspection window highlighting one colored seam. Ultra wide close lens from left side, elegant dusty red shadow and teal evidence highlight. A focused illustration of what to review in an overwhelming volume of generated code.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-09-25-quem-usa-ia-continua-responsavel-pela-qualidade-da-entrega",
+      "path": "_blog/2026-09-25-quem-usa-ia-continua-responsavel-pela-qualidade-da-entrega.md",
+      "scene": "Uma pessoa revisa uma peça mal encaixada antes de entregá-la a outra.",
+      "alt": "Uma pessoa revisa uma peça mal encaixada antes de entregá-la a outra.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-09-25-quem-usa-ia-continua-responsavel-pela-qualidade-da-entrega.jpg",
+      "prompt": "Use case: stylized-concept. Two generic adult hands at a clean dispatch bench, one steadies a beautifully designed automated artifact and manually reseats an obvious loose cap before placing it in the second open palm. Bright saffron and night-slate, three-quarter close crop. Accountability of an AI user for the quality of their output.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-09-28-os-bugs-da-ia-estao-mudando-de-logica-para-arquitetura-e-contexto",
+      "path": "_blog/2026-09-28-os-bugs-da-ia-estao-mudando-de-logica-para-arquitetura-e-contexto.md",
+      "scene": "Uma peça de máquina parece inteira, mas um desalinhamento aparece onde ela se conecta a outra.",
+      "alt": "Uma peça de máquina parece inteira, mas um desalinhamento aparece onde ela se conecta a outra.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-09-28-os-bugs-da-ia-estao-mudando-de-logica-para-arquitetura-e-contexto.jpg",
+      "prompt": "Use case: stylized-concept. Tight dramatic angle on two imposing smooth modules fitting seamlessly within themselves while their neighboring ports are clearly misaligned where they meet. Snow white ceramic, burnt orange copper and rich indigo shadow. Strong negative space between the mismatched sockets highlights architecture and context failures rather than local logic.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-09-29-fabricas-de-software-redesenhar-o-processo-para-entregar-mais-com-ia",
+      "path": "_blog/2026-09-29-fabricas-de-software-redesenhar-o-processo-para-entregar-mais-com-ia.md",
+      "scene": "Estações de uma oficina são reorganizadas em torno de uma nova linha iluminada.",
+      "alt": "Estações de uma oficina são reorganizadas em torno de uma nova linha iluminada.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-09-29-fabricas-de-software-redesenhar-o-processo-para-entregar-mais-com-ia.jpg",
+      "prompt": "Use case: stylized-concept. Wide slanted overhead view into a contemporary 3D workshop in the middle of moving fixed workshop stations to line up along one new spine. Juxtaposition across one coherent scene, electric purple floor, earthy gold frame, small worker silhouette. Redesigning the software process for AI delivery.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-09-30-disciplina-de-engenharia-continua-fazendo-diferenca-com-ia",
+      "path": "_blog/2026-09-30-disciplina-de-engenharia-continua-fazendo-diferenca-com-ia.md",
+      "scene": "Um gabarito mantém uma peça de metal alinhada enquanto uma ferramenta acaba de ajustá-la.",
+      "alt": "Um gabarito mantém uma peça de metal alinhada enquanto uma ferramenta acaba de ajustá-la.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-09-30-disciplina-de-engenharia-continua-fazendo-diferenca-com-ia.jpg",
+      "prompt": "Use case: stylized-concept. One minimalist, beautiful hand-crafted wood and graphite jig holding a translucent blue workpiece exactly in line. An unnamed adult makes a precise final adjustment under an angled white lamp. Close triangular composition, moss green and charcoal. Disciplined engineering practices remain valuable when using agents.\nOne horizontal 8:5 illustration, modern and technological stylized 3D editorial drawing, adult not childish, visibly artistic not a photograph, carefully sculpted tactile surface and deliberate dimensional light, one clear spatial scene. Thumbnail clarity and safe horizontal crops. Absolutely no writing: no typography, text, letters, numbers, punctuation, code, labels, mock writing, signage, logos, signatures or watermark on any surface. Do not show blank paper, screens or signs unless the scene explicitly requires one.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-02-escrever-tambem-e-pensar-por-que-preservo-minha-propria-voz",
+      "path": "_blog/2026-10-02-escrever-tambem-e-pensar-por-que-preservo-minha-propria-voz.md",
+      "scene": "Uma artista entalha uma trilha sinuosa própria num bloco de argila ainda flexível.",
+      "alt": "Uma artista entalha uma trilha sinuosa própria num bloco de argila ainda flexível.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-02-escrever-tambem-e-pensar-por-que-preservo-minha-propria-voz.jpg",
+      "prompt": "Use case: stylized-concept. A stylized adult sculptor seen through a broad frame, carving one independent, expressive curved path into pale purple clay; a shiny machine full of identical prefabricated patterns is far back in soft focus. Quiet amber evening, indigo and lavender. Writing as a way to think and preserve one's own voice, expressed without pen or paper.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-05-quando-o-agente-para-vale-a-pena-voltar-a-programar-na-mao",
+      "path": "_blog/2026-10-05-quando-o-agente-para-vale-a-pena-voltar-a-programar-na-mao.md",
+      "scene": "Uma pessoa alterna o olhar entre uma ferramenta manual e um aparelho silencioso na bancada.",
+      "alt": "Uma pessoa alterna o olhar entre uma ferramenta manual e um aparelho silencioso na bancada.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-05-quando-o-agente-para-vale-a-pena-voltar-a-programar-na-mao.jpg",
+      "prompt": "Use case: stylized-concept. A generic adult engineer sits between a simple copper hand tool held loosely and an elaborate unlit blue automated machine, hesitating over grey ceramic components in a spacious white atelier. Graphic frontal side cut, icy blue and brilliant rust afternoon stripe. Working manually or waiting when the coding agent is down.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-07-finops-para-ia-as-licoes-da-databricks-para-reduzir-custos",
+      "path": "_blog/2026-10-07-finops-para-ia-as-licoes-da-databricks-para-reduzir-custos.md",
+      "scene": "Um pequeno veículo transparente leva módulos violetas por um caminho curto ao lado de um equipamento maior.",
+      "alt": "Um pequeno veículo transparente leva módulos violetas por um caminho curto ao lado de um equipamento maior.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-07-finops-para-ia-as-licoes-da-databricks-para-reduzir-custos.jpg",
+      "prompt": "Use case: stylized-concept. Low-angle scene of a compact transparent glass reuse hatch carrying a handful of violet modules past a tall expensive graphite assembly, with a bright warm coral path on the worktop. Emphasize shortening contexts, saving model costs and using cheaper parts when reasonable. Modern 3D sculptural light installation, no tech cliché icons.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-08-estrategia-e-tatica-o-que-o-xadrez-ensina-sobre-lideranca",
+      "path": "_blog/2026-10-08-estrategia-e-tatica-o-que-o-xadrez-ensina-sobre-lideranca.md",
+      "scene": "Uma pessoa observa um tabuleiro com peças próximas e o caminho que se abre entre elas.",
+      "alt": "Uma pessoa observa um tabuleiro com peças próximas e o caminho que se abre entre elas.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-08-estrategia-e-tatica-o-que-o-xadrez-ensina-sobre-lideranca.jpg",
+      "prompt": "Use case: stylized-concept. A mature adult chess player leaning over a giant deep blue unlettered chessboard in a daylight ochre room, observed from above the shoulder. The central hand is making a tactical move while the whole broad board conveys strategy, no fanciful particle paths or any board notation. Fine ceramic pieces, dark ivory walls. Chess as a metaphor for leadership levels.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-09-como-a-prosus-reduziu-seus-custos-de-ia-em-90",
+      "path": "_blog/2026-10-09-como-a-prosus-reduziu-seus-custos-de-ia-em-90.md",
+      "scene": "Um núcleo verde compacto ocupa o centro de uma bancada, com componentes maiores separados ao lado.",
+      "alt": "Um núcleo verde compacto ocupa o centro de uma bancada, com componentes maiores separados ao lado.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-09-como-a-prosus-reduziu-seus-custos-de-ia-em-90.jpg",
+      "prompt": "Use case: stylized-concept. A small vivid lime optical core takes the place of an overly large surrounding ring of unused hardware, with the remaining bronze components stored neatly off to one side. High camera over an asymmetric powder-blue console. A metaphor for the Prosus AI cost reduction, using slimmer tools without showing percentages, charts or a company logo.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-12-corrigir-vulnerabilidades-com-ia-ainda-exige-julgamento-humano",
+      "path": "_blog/2026-10-12-corrigir-vulnerabilidades-com-ia-ainda-exige-julgamento-humano.md",
+      "scene": "Uma pessoa examina de perto a junção de uma proteção antes de encaixar o remendo final.",
+      "alt": "Uma pessoa examina de perto a junção de uma proteção antes de encaixar o remendo final.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-12-corrigir-vulnerabilidades-com-ia-ainda-exige-julgamento-humano.jpg",
+      "prompt": "Use case: stylized-concept. An adult's hand checks the texture and alignment of one tessellated purple joint in a broad mint ceramic enclosure before physically pushing an elegant small amber patch into place. Dramatic right-side macro, grounded shadows, distinct lilac and grey, visual review of the fix to a security issue. No shield icon, conventional lock or readable interface.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-13-o-fim-do-code-review-ou-uma-oportunidade-para-repensa-lo",
+      "path": "_blog/2026-10-13-o-fim-do-code-review-ou-uma-oportunidade-para-repensa-lo.md",
+      "scene": "Duas pessoas discutem uma peça curta enquanto um conjunto maior permanece montado ao fundo.",
+      "alt": "Duas pessoas discutem uma peça curta enquanto um conjunto maior permanece montado ao fundo.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-13-o-fim-do-code-review-ou-uma-oportunidade-para-repensa-lo.jpg",
+      "prompt": "Use case: stylized-concept. A thoughtful scene inside a copper and lavender assembly studio where two adults compare a compact removable module and talk about how it interacts with the broader assembly. Their gestures make clear shared understanding, wide side view, teal shades. Rethinking the purpose of code review after an agent makes the changes.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-14-meat-proxy-e-cognitive-surrender-usar-ia-sem-abrir-mao-do-senso-critico",
+      "path": "_blog/2026-10-14-meat-proxy-e-cognitive-surrender-usar-ia-sem-abrir-mao-do-senso-critico.md",
+      "scene": "Uma pessoa levanta um visor violeta e examina de perto uma peça azul, curva e perfurada.",
+      "alt": "Uma pessoa levanta um visor violeta e examina de perto uma peça azul, curva e perfurada.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-14-meat-proxy-e-cognitive-surrender-usar-ia-sem-abrir-mao-do-senso-critico.jpg",
+      "prompt": "Use case: stylized-concept. Frontal three-quarter bust of a generic adult with proportionate features removing a smoky purple visor to see a textured cobalt object clearly, the original object large on one side. Warm cream backdrop and petrol orange edges, stylized sculpted 3D and quiet skeptical gaze. Symbolizes checking one's own reasoning instead of surrendering it to AI.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-15-o-julgamento-do-engenheiro-continua-indispensavel-na-era-dos-agentes",
+      "path": "_blog/2026-10-15-o-julgamento-do-engenheiro-continua-indispensavel-na-era-dos-agentes.md",
+      "scene": "Um engenheiro gira o encaixe central de uma maquete para escolher por onde ela continua.",
+      "alt": "Um engenheiro gira o encaixe central de uma maquete para escolher por onde ela continua.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-15-o-julgamento-do-engenheiro-continua-indispensavel-na-era-dos-agentes.jpg",
+      "prompt": "Use case: stylized-concept. An adult engineer high above a wide grey sandstone terrain model rotates one branching copper junction to choose where two structures continue. Deep marine blue and coral, angular asymmetrical view, larger editorial focus on the rotating joint than the small person. The engineer's judgment about architecture and intention in an agentic pipeline.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-15-testando-sistemas-agenticos",
+      "path": "_blog/2026-10-15-testando-sistemas-agenticos.md",
+      "scene": "Um veículo é observado ao longo do trajeto, do início até a chegada a uma estação.",
+      "alt": "Um veículo é observado ao longo do trajeto, do início até a chegada a uma estação.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-15-testando-sistemas-agenticos.jpg",
+      "prompt": "Use case: stylized-concept. A deliberately nonphotographic overhead terrain model with one small ice-blue explorer craft, a changing route curving around dark green irregular islands, tiny concrete sensors collecting glimpses and a large cream-colored arrival dock in the same scene. Rusty orange water under sky blue shadows, readable group composition. Agentic systems tests check results and trajectories.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-16-mais-codigo-gerado-por-ia-nao-resolve-o-gargalo-da-operacao",
+      "path": "_blog/2026-10-16-mais-codigo-gerado-por-ia-nao-resolve-o-gargalo-da-operacao.md",
+      "scene": "Módulos se acumulam diante de uma estação de acompanhamento que uma pessoa organiza.",
+      "alt": "Módulos se acumulam diante de uma estação de acompanhamento que uma pessoa organiza.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-16-mais-codigo-gerado-por-ia-nao-resolve-o-gargalo-da-operacao.jpg",
+      "prompt": "Use case: stylized-concept. Low angle view of industrial deployment space with coral packages backed up behind a single bottleneck at the operations end. An adult relocates a monitoring prism over the receiving aperture, with a small rollback mechanism distinct from the entrance. Matte cyan and dark cherry. More generated code does not clear operational constraints.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-19-finops-para-ia-o-que-a-uber-esta-fazendo",
+      "path": "_blog/2026-10-19-finops-para-ia-o-que-a-uber-esta-fazendo.md",
+      "scene": "Várias cabines compartilham a mesma alimentação compacta num sistema de deslocamento urbano.",
+      "alt": "Várias cabines compartilham a mesma alimentação compacta num sistema de deslocamento urbano.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-19-finops-para-ia-o-que-a-uber-esta-fazendo.jpg",
+      "prompt": "Use case: stylized-concept. 3D editorial long view of a futuristic motor pool of modest colorful electric cabins, connected to one shared small ground hub that recirculates bright mint energy. Soft futuristic city without text, deep mauve evening, bright coral markings only as simple unlettered shape in the pavement. Dedicated to optimizing AI use at Uber with caching and sensible shared defaults. No actual vehicles from a brand.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-19-fundamentos-para-testar-sistemas-agenticos",
+      "path": "_blog/2026-10-19-fundamentos-para-testar-sistemas-agenticos.md",
+      "scene": "Uma pequena sonda atravessa um dispositivo de teste com uma abertura deslocada de propósito.",
+      "alt": "Uma pequena sonda atravessa um dispositivo de teste com uma abertura deslocada de propósito.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-19-fundamentos-para-testar-sistemas-agenticos.jpg",
+      "prompt": "Use case: stylized-concept. An extreme close-up of a yellow capsule traversing a black ceramic chamber while a small purple wedge is inserted intentionally into its intended route, and two tactile optical apertures reveal different signals. Strong powder-pink background and olive reflection, controlled failures as a way of learning how agentic systems behave.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-20-agentes-de-ia-e-o-desconforto-de-criar-divida-tecnica",
+      "path": "_blog/2026-10-20-agentes-de-ia-e-o-desconforto-de-criar-divida-tecnica.md",
+      "scene": "Uma estrutura brilhante acumula uma dobra improvisada que fica visível sob uma luz lateral.",
+      "alt": "Uma estrutura brilhante acumula uma dobra improvisada que fica visível sob uma luz lateral.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-20-agentes-de-ia-e-o-desconforto-de-criar-divida-tecnica.jpg",
+      "prompt": "Use case: stylized-concept. A tall contemporary abstract mechanical sculpture in warm lime and weathered aubergine has one improvised crooked repair easy to overlook from the side; a generic adult finger presses the kink deliberately to feel it. White pin light, low diagonal silhouette. Technical debt, and losing the discomfort that warns us when agents write the change.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-21-martin-odersky-e-o-futuro-das-linguagens-na-era-dos-agentes",
+      "path": "_blog/2026-10-21-martin-odersky-e-o-futuro-das-linguagens-na-era-dos-agentes.md",
+      "scene": "Uma peça de encaixe irregular é barrada por um molde de cerâmica, com a estrutura completa ao fundo.",
+      "alt": "Uma peça de encaixe irregular é barrada por um molde de cerâmica, com a estrutura completa ao fundo.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-21-martin-odersky-e-o-futuro-das-linguagens-na-era-dos-agentes.jpg",
+      "prompt": "Use case: stylized-concept. Ultra-clean pale blue manufacturing close-up: a functional kiln-white mold refuses an incompatible red jagged shape, while a smooth fitting piece is still fixed in a controlled slot. One central physical restriction, matte porcelain, graphite and scarlet. Language and compiler guarantees for software built by agents.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-22-acumular-confianca-tao-rapido-quanto-acumulamos-codigo",
+      "path": "_blog/2026-10-22-acumular-confianca-tao-rapido-quanto-acumulamos-codigo.md",
+      "scene": "Uma pessoa confere os reforços de uma sequência de colunas ainda em construção.",
+      "alt": "Uma pessoa confere os reforços de uma sequência de colunas ainda em construção.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-22-acumular-confianca-tao-rapido-quanto-acumulamos-codigo.jpg",
+      "prompt": "Use case: stylized-concept. A deep rust-colored sculptural landscape with an array of slender irregular columns, each under construction and grounded in new wider supporting braces growing alongside them. One adult silhouette tests a brace under gold light. A visual metaphor for accumulating confidence as quickly as we build code. Bold horizon, no graph or numbers.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-23-fabricas-de-software-ainda-precisam-de-luz-e-de-humanos",
+      "path": "_blog/2026-10-23-fabricas-de-software-ainda-precisam-de-luz-e-de-humanos.md",
+      "scene": "Uma engenheira ilumina o interior de uma oficina automatizada e observa um mecanismo de perto.",
+      "alt": "Uma engenheira ilumina o interior de uma oficina automatizada e observa um mecanismo de perto.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-23-fabricas-de-software-ainda-precisam-de-luz-e-de-humanos.jpg",
+      "prompt": "Use case: stylized-concept. Wide dark blue studio with sculpted industrial forms partly automated, one adult woman checks a surface with a broad warm hand-held light, bright patches of terracotta and muted magenta in a careful atmospheric painting-like 3D scene. Human visibility and supervision in software factories; no humanoid robots.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-26-decisoes-deterministicas-em-sistemas-agenticos",
+      "path": "_blog/2026-10-26-decisoes-deterministicas-em-sistemas-agenticos.md",
+      "scene": "Uma esfera de metal percorre uma ranhura fixa e sai sempre pelo mesmo encaixe.",
+      "alt": "Uma esfera de metal percorre uma ranhura fixa e sai sempre pelo mesmo encaixe.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-26-decisoes-deterministicas-em-sistemas-agenticos.jpg",
+      "prompt": "Use case: stylized-concept. Near-surface macro of a dark purple metal sphere following one visibly carved fixed shallow curve through a matte pale green material, leaving an intricate alternate path untraveled. Hard-shadow compositional arc with soft light from the side, brass and sage. Deterministic decisions where rules are clear; a physical sculpture, not a flow diagram.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-28-os-dilemas-da-lideranca-de-tecnologia-na-revolucao-da-ia",
+      "path": "_blog/2026-10-28-os-dilemas-da-lideranca-de-tecnologia-na-revolucao-da-ia.md",
+      "scene": "Uma pessoa trabalha num duto em uso, junto a uma fundação e uma estrutura translúcida ainda incompleta.",
+      "alt": "Uma pessoa trabalha num duto em uso, junto a uma fundação e uma estrutura translúcida ainda incompleta.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-28-os-dilemas-da-lideranca-de-tecnologia-na-revolucao-da-ia.jpg",
+      "prompt": "Use case: stylized-concept. Portrait-format elements arranged within a landscape sculpture: at foreground a mature adult tightening a working coral pipe; side has a foundational slate beam; high distance has a translucent unfinished mint future structure. A clean oblique architectural scene and dramatic sky, bronze, mint, ink. Current problems, infrastructure investment, and preparing ideas that will become feasible with AI.\nOne horizontal 8:5 editorial illustration for an adult software-engineering magazine. Distinct contemporary stylized 3D drawing, artistically sculpted, visibly not photographic, material texture and lively colors, no cartoon infantilization or diagram. Keep the main action in the central safe zone and readable at small card scale. One scene. Never include writing or apparent writing of any kind: letters, digits, punctuation, pseudo-text, labels, code, logos, signatures or watermarks, including on all surfaces and objects.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-28-qualidade-no-mundo-de-agentes-de-codigo",
+      "path": "_blog/2026-10-28-qualidade-no-mundo-de-agentes-de-codigo.md",
+      "scene": "Uma estrutura de vários níveis recebe luz em pontos de teste, inspeção e uso.",
+      "alt": "Uma estrutura de vários níveis recebe luz em pontos de teste, inspeção e uso.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-28-qualidade-no-mundo-de-agentes-de-codigo.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nModern dark-fuchsia architectural test station with an unbroken tiny teal device exposed to several activities, tests around its lower surfaces, an adult reviewer up on a gallery and a welcoming hand at the destination. Sculpted daylight, silver+cyan detail, wide side perspective. Scaling quality and trust across more than code review.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-29-a-intuicao-do-dev-na-era-da-ia",
+      "path": "_blog/2026-10-29-a-intuicao-do-dev-na-era-da-ia.md",
+      "scene": "Uma pessoa testa pelo tato um encaixe incompleto que parece promissor.",
+      "alt": "Uma pessoa testa pelo tato um encaixe incompleto que parece promissor.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-29-a-intuicao-do-dev-na-era-da-ia.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nClose orange and azurite 3D drawing of a generic developer following a hunch: two fingers explore the hidden fit between a beautiful irregular cyan module and a shadowed curved cavity partly hidden from view. Strong focal gesture, quiet subjective mystery, no floating graphics. Human imagination and judgment.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-30-o-arquiteto-com-mentalidade-de-produto-na-era-da-ia",
+      "path": "_blog/2026-10-30-o-arquiteto-com-mentalidade-de-produto-na-era-da-ia.md",
+      "scene": "Duas pessoas testam a altura e o encaixe de um puxador verde na entrada de um quiosque.",
+      "alt": "Duas pessoas testam a altura e o encaixe de um puxador verde na entrada de um quiosque.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-30-o-arquiteto-com-mentalidade-de-produto-na-era-da-ia.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nEye-level image of a generic architect scaling one lovely human-sized lime handle so it will fit a bold terracotta model of a public kiosk. Another adult tests the fit with natural proportions. Large tactile glass and slate surfaces. Combines product judgment with architecture, without a floor plan or photo.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-05-revisar-codigo-de-ia-sem-compreender-cada-linha",
+      "path": "_blog/2026-11-05-revisar-codigo-de-ia-sem-compreender-cada-linha.md",
+      "scene": "Uma mão mede a borda de um visor âmbar, por trás do qual aparece um feixe de luz.",
+      "alt": "Uma mão mede a borda de um visor âmbar, por trás do qual aparece um feixe de luz.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-05-revisar-codigo-de-ia-sem-compreender-cada-linha.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nOne large graphite machine sculpture behind frosted amber glass, with a visible spectral strip from a passing test shining where a hand measures against the edge. Hide intricate internal mechanisms in warm purple shadow. Understand important behavior and safeguards without reading every line of convincing generated code.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-09-vibe-coding-nao-elimina-o-trabalho-por-tras-de-um-saas",
+      "path": "_blog/2026-11-09-vibe-coding-nao-elimina-o-trabalho-por-tras-de-um-saas.md",
+      "scene": "Um pequeno mecanismo ocupa o topo de uma estrutura sustentada por várias tubulações e apoios.",
+      "alt": "Um pequeno mecanismo ocupa o topo de uma estrutura sustentada por várias tubulações e apoios.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-09-vibe-coding-nao-elimina-o-trabalho-por-tras-de-um-saas.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nCutaway of a striking tiny blue device above a much broader foundation of maintained copper utilities and fittings, fantastically sculpted yet grounded, a broad light red field of warm clay. Visual distinction between making a micro-solution and maintaining or replacing a SaaS. Low three-quarter wide angle.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-11-a-fabrica-de-software-da-vercel-para-o-ai-sdk",
+      "path": "_blog/2026-11-11-a-fabrica-de-software-da-vercel-para-o-ai-sdk.md",
+      "scene": "Componentes passam por estações especializadas, supervisionadas de uma varanda por uma pessoa.",
+      "alt": "Componentes passam por estações especializadas, supervisionadas de uma varanda por uma pessoa.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-11-a-fabrica-de-software-da-vercel-para-o-ai-sdk.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nA tiny sophisticated plant fashioned along a twisting black river-like aluminum structure suspended amid soft sky layers. Specialized orange, ultraviolet and translucent turquoise production modules operate in separate open recesses, overseen by one small adult figure in a glass balcony. Make it distinctly aerial, landscape-first, a software factory working in the cloud, no logos.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-12-katie-dill-criar-produtos-com-intencao-e-qualidade-usando-ia",
+      "path": "_blog/2026-11-12-katie-dill-criar-produtos-com-intencao-e-qualidade-usando-ia.md",
+      "scene": "Duas pessoas testam a empunhadura e ajustam a superfície de um objeto azul.",
+      "alt": "Duas pessoas testam a empunhadura e ajustam a superfície de um objeto azul.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-12-katie-dill-criar-produtos-com-intencao-e-qualidade-usando-ia.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nOblique portrait of two generic adult people calmly refining a cobalt daily-use object, one pair of hands tests the grip and the sculpting hand makes subtle changes to a smooth satin surface. A soft large chartreuse backdrop, lilac floor and powerful negative space. Intent and craft in designing products people will want to use.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-16-os-agentes-de-codigo-vao-acabar-com-os-pull-requests",
+      "path": "_blog/2026-11-16-os-agentes-de-codigo-vao-acabar-com-os-pull-requests.md",
+      "scene": "Uma peça branca atravessa um anel de verificação antes de alcançar uma estrutura central.",
+      "alt": "Uma peça branca atravessa um anel de verificação antes de alcançar uma estrutura central.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-16-os-agentes-de-codigo-vao-acabar-com-os-pull-requests.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nA sweeping satin teal circular portal through which one immaculate white ceramic component glides, with a small red stop arm optional at its side. The destination bronze platform sits visibly beyond the gate. Clean room from a strong diagonal, magenta shadow and no text. Continuous integration protections regardless of whether pull requests persist.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-17-mais-codigo-com-ia-e-uma-taxa-menor-de-incidentes",
+      "path": "_blog/2026-11-17-mais-codigo-com-ia-e-uma-taxa-menor-de-incidentes.md",
+      "scene": "Um sensor lateral revela uma pequena falha num conjunto de peças em movimento.",
+      "alt": "Um sensor lateral revela uma pequena falha num conjunto de peças em movimento.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-17-mais-codigo-com-ia-e-uma-taxa-menor-de-incidentes.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nDark teal and marigold sculpture of a stream of translucent cyan components on a continuous torsional band; a single subtle flaw lights up under a separate purple lens, no alarms, statistics or graphs. Softer wide atmospheric light with focal edge. Illustrates identifying rare production problems while software changes increase.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-20-codigo-nao-precisa-ser-perfeito-para-entregar-valor",
+      "path": "_blog/2026-11-20-codigo-nao-precisa-ser-perfeito-para-entregar-valor.md",
+      "scene": "Uma pessoa carrega uma caixa sobre uma ponte curta com um reparo verde aparente.",
+      "alt": "Uma pessoa carrega uma caixa sobre uma ponte curta com um reparo verde aparente.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-20-codigo-nao-precisa-ser-perfeito-para-entregar-valor.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nA stout pedestrian bridge with one deliberately visible mismatched teal repair serves an adult passerby carrying a box in a wide lavender river landscape. Sincere and solid, blocks of peach and dusky aqua against blueberry light, no other structures. Value need not require a perfect implementation.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-23-tipos-e-contexto-ajudam-os-llms-a-completar-codigo",
+      "path": "_blog/2026-11-23-tipos-e-contexto-ajudam-os-llms-a-completar-codigo.md",
+      "scene": "Uma peça faltante se alinha pela forma dos encaixes vizinhos em uma estrutura translúcida.",
+      "alt": "Uma peça faltante se alinha pela forma dos encaixes vizinhos em uma estrutura translúcida.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-23-tipos-e-contexto-ajudam-os-llms-a-completar-codigo.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nA close-up physical tessellation of pale blue translucent semiconducting tiles assembled asymmetrically around a single missing junction. An amber tile matches complementary curves and contact profile around the empty space, obvious before touching. Elegant saffron and lavender, stark shadows. Use type and context to complete a code structure. No printed circuitry labels.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-24-small-change-acelerando-a-revisao-de-codigo-na-imprint",
+      "path": "_blog/2026-11-24-small-change-acelerando-a-revisao-de-codigo-na-imprint.md",
+      "scene": "Um componente pequeno atravessa uma abertura compacta enquanto peças maiores aguardam outra inspeção.",
+      "alt": "Um componente pequeno atravessa uma abertura compacta enquanto peças maiores aguardam outra inspeção.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-24-small-change-acelerando-a-revisao-de-codigo-na-imprint.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nPale silver industrial tunnel with a square low entry cut in a broad wall of midnight blue, a vivid apricot small part slips through a fast aperture while one large complex teal piece is being independently inspected in the distance. 3D focal study, close camera and clean negative space. Review small changes quickly under eligibility rules and automated checks.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-25-metricas-nao-substituem-intuicao-e-julgamento-de-produto",
+      "path": "_blog/2026-11-25-metricas-nao-substituem-intuicao-e-julgamento-de-produto.md",
+      "scene": "Uma pessoa escolhe uma rota observando a paisagem além de uma lente de medição.",
+      "alt": "Uma pessoa escolhe uma rota observando a paisagem além de uma lente de medição.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-25-metricas-nao-substituem-intuicao-e-julgamento-de-produto.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nWide stylized observatory on a burnt orange bluff with one adult at two working devices: an abstract motion-measuring prism turned to one reflection, and their actual gaze looking to a much wider off-center sea-green valley decisively. Sapphire midtones, pale cream horizon. Metrics alongside domain judgment, never any chart or written readout.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-26-com-ia-criar-um-produto-bom-continua-dificil",
+      "path": "_blog/2026-11-26-com-ia-criar-um-produto-bom-continua-dificil.md",
+      "scene": "Uma mão experimenta o encaixe de um mouse violeta, com protótipos brutos ao fundo.",
+      "alt": "Uma mão experimenta o encaixe de um mouse violeta, com protótipos brutos ao fundo.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-26-com-ia-criar-um-produto-bom-continua-dificil.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nSculptor-grade modern 3D editorial close-up of a hand comfortably using one beautifully shaped pale ultramarine object. A few rough shape variations sit in a wide deep coral tray in soft focus. Conveying product quality, design judgment, UX and refinement after the initial creation got cheap. No interface, no consumer photograph.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-27-o-que-muda-e-o-que-continua-na-engenharia-de-software-com-ia",
+      "path": "_blog/2026-11-27-o-que-muda-e-o-que-continua-na-engenharia-de-software-com-ia.md",
+      "scene": "Uma desenvolvedora trabalha em uma peça com um colega, perto de uma pessoa que a testa.",
+      "alt": "Uma desenvolvedora trabalha em uma peça com um colega, perto de uma pessoa que a testa.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-27-o-que-muda-e-o-que-continua-na-engenharia-de-software-com-ia.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nSide view of a supportive collaborative green-orange studio, two adult engineers use a new articulated tool to assemble a white device while one adult user demonstrates their actual need with an authentic physical gesture near the foreground. Salt white wall, pale gold light, soft textured sculpture. New AI habits and enduring proximity to users.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-12-01-menos-alunos-em-computacao-mas-ainda-muito-software-para-construir",
+      "path": "_blog/2026-12-01-menos-alunos-em-computacao-mas-ainda-muito-software-para-construir.md",
+      "scene": "Um grupo observa de uma passarela uma cidade com pontes, edifícios e outras estruturas em construção.",
+      "alt": "Um grupo observa de uma passarela uma cidade com pontes, edifícios e outras estruturas em construção.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-12-01-menos-alunos-em-computacao-mas-ainda-muito-software-para-construir.jpg",
+      "prompt": "Use case: stylized-concept. One horizontal 8:5 illustration for a modern software engineering magazine with a mature sensibility. Visibly stylized 3D editorial drawing, physically sculpted shapes, tactile surfaces, varied angles and intentional volume. No photo, childish cartoon, collage, diagram or panel. Large safe centered focal point for thumbnails. Draw no text or simulated writing whatsoever: zero letters, digits, punctuation, pseudo-text, words, code, labels, logos, signatures or watermarks on any object or area.\nAn ambitious wide birds-eye 3D illustration of a small group of computing students in a blue academic passage opening onto a vast terracotta city full of partly assembled, pleasingly sculpted infrastructure. Show clear future software demand through a great number of visible unfinished useful structures, fresh morning lime, oxide red, cool azure, no buildings with sign text.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-08-14-agentes-de-ia-simplicidade-determinismo-e-observabilidade",
+      "path": "_blog/2026-08-14-agentes-de-ia-simplicidade-determinismo-e-observabilidade.md",
+      "scene": "Um pulso verde percorre um tubo transparente curvado entre duas bases violetas.",
+      "alt": "Um pulso verde percorre um tubo transparente curvado entre duas bases violetas.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-08-14-agentes-de-ia-simplicidade-determinismo-e-observabilidade.jpg",
+      "prompt": "Use case: stylized-concept. An elegant side-on science-museum-style macro editorial illustration of one transparent cyan optical device inside an open deep-purple plinth. A single luminous green bead travels through an obvious short curve with two fixed clear gates, the entire simple path seen through the glass. Only the sculptural machine and its muted shadows. No characters, no robots, no faces, no hands, no toys, no screens. Modern bold sophisticated physical form, only one obvious point of focus.\nContemporary sophisticated stylized 3D editorial drawing, deliberately not photorealistic, one horizontal 8:5 scene, readable at thumbnail size with safe margins. Deep tactile surfaces and light. Under no circumstances draw real or simulated writing, letters, digits, punctuation, code, glyphs, text-like marks, logos, labels, signatures or watermarks anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-08-18-treinamento-corporativo-medir-atividade-nao-basta-para-medir-impacto",
+      "path": "_blog/2026-08-18-treinamento-corporativo-medir-atividade-nao-basta-para-medir-impacto.md",
+      "scene": "Uma máquina de manivela produz pequenas peças em uma bancada com blocos brutos ao lado.",
+      "alt": "Uma máquina de manivela produz pequenas peças em uma bancada com blocos brutos ao lado.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-08-18-treinamento-corporativo-medir-atividade-nao-basta-para-medir-impacto.jpg",
+      "prompt": "Use case: stylized-concept. A stylized 3D illustration of one recently finished petrol-blue mechanical object at one end of a long clay workbench, set into motion by a generic adult hand. At the other end sit three plain unmarked roughly shaped blocks and one unused tool. The clear emphasis is on the functional outcome of training, not training activity. Macro ground-level composition, glazed terracotta and lavender shadows, no markings or stamped shapes whatsoever.\nContemporary sophisticated stylized 3D editorial drawing, deliberately not photorealistic, one horizontal 8:5 scene, readable at thumbnail size with safe margins. Deep tactile surfaces and light. Under no circumstances draw real or simulated writing, letters, digits, punctuation, code, glyphs, text-like marks, logos, labels, signatures or watermarks anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-09-28-a-plataforma-de-desenvolvimento-com-ia-e-o-proximo-desafio",
+      "path": "_blog/2026-09-28-a-plataforma-de-desenvolvimento-com-ia-e-o-proximo-desafio.md",
+      "scene": "Três equipamentos físicos se conectam por encaixes a uma base comum em um estúdio violeta.",
+      "alt": "Três equipamentos físicos se conectam por encaixes a uma base comum em um estúdio violeta.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-09-28-a-plataforma-de-desenvolvimento-com-ia-e-o-proximo-desafio.jpg",
+      "prompt": "Use case: stylized-concept. A high angled view of a sculpted development platform for an engineering studio, represented as one broad dark purple physical base connecting three distinctive simply shaped work tools and a soft lilac raised console. Solid ceramic volumes, visible copper tubing, bright blue edge lighting, clean mature silhouettes and no cute aesthetic. Do not include any graphic icon whatsoever, no computer symbols or pictograms, no interfaces, no panels with markings. Focus on the physical shared base supporting distinct real objects.\nContemporary sophisticated stylized 3D editorial drawing, deliberately not photorealistic, one horizontal 8:5 scene, readable at thumbnail size with safe margins. Deep tactile surfaces and light. Under no circumstances draw real or simulated writing, letters, digits, punctuation, code, glyphs, text-like marks, logos, labels, signatures or watermarks anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-01-revise-o-texto-que-voce-gerou-com-ia-antes-de-pedir-que-alguem-o-leia",
+      "path": "_blog/2026-10-01-revise-o-texto-que-voce-gerou-com-ia-antes-de-pedir-que-alguem-o-leia.md",
+      "scene": "Uma pessoa remove a rebarba de uma peça de cerâmica antes de entregá-la por uma abertura.",
+      "alt": "Uma pessoa remove a rebarba de uma peça de cerâmica antes de entregá-la por uma abertura.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-01-revise-o-texto-que-voce-gerou-com-ia-antes-de-pedir-que-alguem-o-leia.jpg",
+      "prompt": "Use case: stylized-concept. Side perspective in a modern plum workshop. One adult hand smooths the only rough edge of a small unmarked three-dimensional pale blue ceramic sphere using a fine tool. A person on the other side of the opening is about to receive it. Sophisticated stylized 3D with warm backlight, no flat papers, no strokes, no surfaces with markings, no screen or faux written matter.\nOne horizontal 8:5 illustration for an adult technology magazine, tactile sculpted 3D stylized forms, nonphotorealistic, one full spatial scene with center-safe crop. Absolutely never draw typography, letters, numbers, real or simulated text, repeated strokes resembling text, badges, markings, code, labels, logos, signatures or watermarks.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-10-06-cinco-estagios-de-adocao-de-agentes-da-sessao-a-fabrica-de-software",
+      "path": "_blog/2026-10-06-cinco-estagios-de-adocao-de-agentes-da-sessao-a-fabrica-de-software.md",
+      "scene": "Módulos separados se conectam ao longo de uma galeria, do equipamento isolado ao conjunto de estações.",
+      "alt": "Módulos separados se conectam ao longo de uma galeria, do equipamento isolado ao conjunto de estações.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-10-06-cinco-estagios-de-adocao-de-agentes-da-sessao-a-fabrica-de-software.jpg",
+      "prompt": "Use case: stylized-concept. One striking modern 3D editorial scene about growing AI adoption from one session to a shared factory. Contemporary lime ceramic arcade with one modest amber gear in a self-contained bay on the left, then several tightly coupled, elegant sculptural gold and lavender stations toward the right with plain physical ducts visibly linking them. Do not show any robot, entity, face or person. Wide oblique architectural view with clear thumbnail silhouettes. No screens, diagrams, signs or arrows.\nOne horizontal 8:5 illustration for an adult technology magazine, tactile sculpted 3D stylized forms, nonphotorealistic, one full spatial scene with center-safe crop. Absolutely never draw typography, letters, numbers, real or simulated text, repeated strokes resembling text, badges, markings, code, labels, logos, signatures or watermarks.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-03-o-que-aprendi-sobre-o-uso-de-ia-na-shopify",
+      "path": "_blog/2026-11-03-o-que-aprendi-sobre-o-uso-de-ia-na-shopify.md",
+      "scene": "Uma base azul se conecta por conduítes a três ferramentas diferentes e a um conjunto de cartuchos.",
+      "alt": "Uma base azul se conecta por conduítes a três ferramentas diferentes e a um conjunto de cartuchos.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-03-o-que-aprendi-sobre-o-uso-de-ia-na-shopify.jpg",
+      "prompt": "Use case: stylized-concept. An overhead studio view of a single broad sculpted cobalt power plate connected through three distinctly shaped ceramic plug-ins and clear pipes to three different abstract working machining tools. Three coral cartridges sit in spare physical dock slots. Here nothing has a face, no figures, no humanoids, no robots, no screens, interfaces, iconography or markings. Elegantly asymmetric, with one junction offset left, powder lavender and warm coral accent. Express shared infrastructure, parallel work and reusable context.\nHorizontal 8:5 drawn contemporary stylized 3D editorial illustration, visible sculptured volume, material texture, strong color and mature proportions, no photograph or diagram. One spatial scene, clear center safe for crops. Never show real or simulated text, letters, numbers, typographic strokes, signs, pseudocode, labels, logos, signatures or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-13-ia-e-o-fim-da-cultura-de-escrita-da-amazon",
+      "path": "_blog/2026-11-13-ia-e-o-fim-da-cultura-de-escrita-da-amazon.md",
+      "scene": "Uma pessoa considera uma bifurcação moldada em argila antes de mover uma das peças.",
+      "alt": "Uma pessoa considera uma bifurcação moldada em argila antes de mover uma das peças.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-13-ia-e-o-fim-da-cultura-de-escrita-da-amazon.jpg",
+      "prompt": "Use case: stylized-concept. A single contemplative generic adult at the edge of a warmly lit sculptural workshop table. They touch a plain terracotta two-branch fork-shaped sculpture with one removable smooth branch. The gesture makes it clear they pause to think through a reversible decision. Show only hands, torso, one physical fork-shaped sculpture and one jam-dark automatic tool in background. NO BOOK, NO NOTEBOOK, NO PAPER, no pen, no writing, no icon, no arrow, no interfaces. Moody burnt copper and olive shadows, modern stylized editorial 3D illustration in handsome perspective.\nHorizontal 8:5 drawn contemporary stylized 3D editorial illustration, visible sculptured volume, material texture, strong color and mature proportions, no photograph or diagram. One spatial scene, clear center safe for crops. Never show real or simulated text, letters, numbers, typographic strokes, signs, pseudocode, labels, logos, signatures or watermark anywhere.",
+      "status": "complete"
+    },
+    {
+      "id": "blog-2026-11-18-escrever-codigo-nao-e-resolver-a-engenharia-de-software",
+      "path": "_blog/2026-11-18-escrever-codigo-nao-e-resolver-a-engenharia-de-software.md",
+      "scene": "Uma pessoa abre uma válvula de um equipamento em funcionamento enquanto uma pequena peça coral é encaixada.",
+      "alt": "Uma pessoa abre uma válvula de um equipamento em funcionamento enquanto uma pequena peça coral é encaixada.",
+      "asset": "/assets/images/content/editorial-3d/blog-2026-11-18-escrever-codigo-nao-e-resolver-a-engenharia-de-software.jpg",
+      "prompt": "Use case: stylized-concept. An elegant stylized 3D cutaway, large valve and exposed thick pipes, looking up a compelling maintenance shaft. A generic adult engineer controls one big mint handwheel while an ordinary small coral piece connects into the larger continuous system. Huge scale contrast. Keep palette forest teal and warm pink. Every wall, panel or surface is entirely unmarked. Absolutely no screen, device display, code UI, data or striping in backgrounds. Engineering work is about operating the entire system after making one piece.\nHorizontal 8:5 drawn contemporary stylized 3D editorial illustration, visible sculptured volume, material texture, strong color and mature proportions, no photograph or diagram. One spatial scene, clear center safe for crops. Never show real or simulated text, letters, numbers, typographic strokes, signs, pseudocode, labels, logos, signatures or watermark anywhere.",
+      "status": "complete"
     }
   ]
 }

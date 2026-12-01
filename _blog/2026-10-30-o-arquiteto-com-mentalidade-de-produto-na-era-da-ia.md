@@ -3,8 +3,8 @@ tags: [ia, carreira, arquitetura, produto, julgamento]
 title: "O arquiteto com mentalidade de produto na era da IA"
 layout: "post"
 date: "2026-10-30T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-10-30-o-arquiteto-com-mentalidade-de-produto-na-era-da-ia.jpg"
-image_alt: "Uma arquiteta e um robô montam uma casa de brinquedo a partir das necessidades de uma família, combinando estrutura e uso."
+image: "/assets/images/content/editorial-3d/blog-2026-10-30-o-arquiteto-com-mentalidade-de-produto-na-era-da-ia.jpg"
+image_alt: "Duas pessoas testam a altura e o encaixe de um puxador verde na entrada de um quiosque."
 category: "Engenharia"
 description: "A visão de Malte Kosub, da Parloa, sobre desenvolvedores que combinam decisões de arquitetura e mentalidade de produto."
 ---

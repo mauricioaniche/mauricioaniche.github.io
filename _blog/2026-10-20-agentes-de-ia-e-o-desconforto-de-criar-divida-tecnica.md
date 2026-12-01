@@ -3,8 +3,8 @@ tags: [ia, agentes, qualidade, julgamento, opencode, divida-tecnica]
 title: "Agentes de IA e o desconforto de criar dívida técnica"
 layout: "post"
 date: "2026-10-20T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-10-20-agentes-de-ia-e-o-desconforto-de-criar-divida-tecnica.jpg"
-image_alt: "Um engenheiro e um robô observam uma cadeira feita com remendos e consertam juntos uma perna improvisada na marcenaria."
+image: "/assets/images/content/editorial-3d/blog-2026-10-20-agentes-de-ia-e-o-desconforto-de-criar-divida-tecnica.jpg"
+image_alt: "Uma estrutura brilhante acumula uma dobra improvisada que fica visível sob uma luz lateral."
 category: "Engenharia"
 description: "Ao delegar código à IA, também terceirizamos o desconforto de criar gambiarras. Como preservar esse sinal e controlar a dívida técnica?"
 ---

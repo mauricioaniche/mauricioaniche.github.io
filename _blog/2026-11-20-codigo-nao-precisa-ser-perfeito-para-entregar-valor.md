@@ -3,8 +3,8 @@ tags: [entrega, qualidade, julgamento, divida-tecnica, clean-code]
 title: "Código não precisa ser perfeito para entregar valor"
 layout: "post"
 date: "2026-11-20T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-11-20-codigo-nao-precisa-ser-perfeito-para-entregar-valor.jpg"
-image_alt: "Construtores observam vizinhos atravessando uma ponte de madeira firme, feita com tábuas diferentes e remendos coloridos."
+image: "/assets/images/content/editorial-3d/blog-2026-11-20-codigo-nao-precisa-ser-perfeito-para-entregar-valor.jpg"
+image_alt: "Uma pessoa carrega uma caixa sobre uma ponte curta com um reparo verde aparente."
 category: "Engenharia"
 description: "Experiências na Adyen e na Uber e uma provocação sobre gambiarras, clean code e o equilíbrio entre qualidade do código e entrega de valor."
 ---

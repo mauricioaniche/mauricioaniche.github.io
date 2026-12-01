@@ -3,8 +3,8 @@ tags: [ia, arquitetura, operacao, julgamento, senso-critico, carreira]
 title: "Escrever código não é resolver a engenharia de software"
 layout: "post"
 date: "2026-11-18T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-11-18-escrever-codigo-nao-e-resolver-a-engenharia-de-software.jpg"
-image_alt: "Engenheiros conectam engrenagens e roldanas nos bastidores de um teatro enquanto um robô prepara peças e uma pessoa observa de longe."
+image: "/assets/images/content/editorial-3d/blog-2026-11-18-escrever-codigo-nao-e-resolver-a-engenharia-de-software.jpg"
+image_alt: "Uma pessoa abre uma válvula de um equipamento em funcionamento enquanto uma pequena peça coral é encaixada."
 category: "Engenharia"
 description: "A observação de Gergely Orosz na OpenAI e na Anthropic inspira uma reflexão sobre gerar código, operar sistemas e o julgamento dos engenheiros."
 ---

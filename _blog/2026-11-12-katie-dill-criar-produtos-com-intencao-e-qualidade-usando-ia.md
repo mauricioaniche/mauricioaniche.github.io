@@ -3,8 +3,8 @@ tags: ["ia", "produto", "qualidade", "julgamento"]
 title: "Katie Dill: criar produtos com intenção e qualidade usando IA"
 layout: "post"
 date: "2026-11-12T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-11-12-katie-dill-criar-produtos-com-intencao-e-qualidade-usando-ia.jpg"
-image_alt: "Uma designer e um robô refinam uma chaleira de cerâmica em um ateliê acolhedor, comparando a forma e o conforto da alça."
+image: "/assets/images/content/editorial-3d/blog-2026-11-12-katie-dill-criar-produtos-com-intencao-e-qualidade-usando-ia.jpg"
+image_alt: "Duas pessoas testam a empunhadura e ajustam a superfície de um objeto azul."
 category: "Engenharia"
 description: "A palestra de Katie Dill, da Stripe, inspira reflexões sobre refinamento, bom gosto e produtos criados com intenção usando IA."
 ---

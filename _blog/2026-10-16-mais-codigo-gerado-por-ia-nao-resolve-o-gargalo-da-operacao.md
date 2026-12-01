@@ -3,8 +3,8 @@ tags: [ia, operacao, entrega, observabilidade, produtividade]
 title: "Mais código gerado por IA não resolve o gargalo da operação"
 layout: post
 date: "2026-10-16T00:00:00-03:00"
-image: /assets/images/content/cartoon/blog-2026-10-16-mais-codigo-gerado-por-ia-nao-resolve-o-gargalo-da-operacao.jpg
-image_alt: "Engenheiros e robôs cuidam de um desvio ferroviário e inspecionam um vagão enquanto outros aguardam na oficina."
+image: "/assets/images/content/editorial-3d/blog-2026-10-16-mais-codigo-gerado-por-ia-nao-resolve-o-gargalo-da-operacao.jpg"
+image_alt: "Módulos se acumulam diante de uma estação de acompanhamento que uma pessoa organiza."
 category: Engenharia
 description: "Gerar mais código com IA não basta para acelerar uma equipe. Precisamos começar pela operação, automatizando deploy, monitoramento e rollback."
 ---

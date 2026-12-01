@@ -3,8 +3,8 @@ tags: [ia, fabrica-de-software, agentes, julgamento, arquitetura, human-in-the-l
 title: "Fábricas de software ainda precisam de luz e de humanos"
 layout: "post"
 date: "2026-10-23T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-10-23-fabricas-de-software-ainda-precisam-de-luz-e-de-humanos.jpg"
-image_alt: "Uma engenheira ilumina uma oficina de robôs com uma grande luminária e orienta a montagem de uma máquina complexa."
+image: "/assets/images/content/editorial-3d/blog-2026-10-23-fabricas-de-software-ainda-precisam-de-luz-e-de-humanos.jpg"
+image_alt: "Uma engenheira ilumina o interior de uma oficina automatizada e observa um mecanismo de perto."
 category: "Engenharia"
 description: "A palestra de Dex Horthy provoca uma discussão sobre qualidade, autonomia de agentes e o papel humano nas fábricas de software."
 ---

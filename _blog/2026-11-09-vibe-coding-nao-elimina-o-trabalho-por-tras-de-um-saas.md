@@ -3,8 +3,8 @@ tags: [ia, produto, operacao, adocao, saas, vibe-coding, manutencao]
 title: "Vibe coding não elimina o trabalho por trás de um SaaS"
 layout: "post"
 date: "2026-11-09T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-11-09-vibe-coding-nao-elimina-o-trabalho-por-tras-de-um-saas.jpg"
-image_alt: "Uma pessoa constrói uma pequena casinha com um robô e vê jardineiros, encanadores e carpinteiros cuidando de uma casa maior ao lado."
+image: "/assets/images/content/editorial-3d/blog-2026-11-09-vibe-coding-nao-elimina-o-trabalho-por-tras-de-um-saas.jpg"
+image_alt: "Um pequeno mecanismo ocupa o topo de uma estrutura sustentada por várias tubulações e apoios."
 category: "Engenharia"
 description: "Criar micro-soluções com IA é valioso, mas manter, escalar e priorizar continuam relevantes antes de substituir um SaaS por software próprio."
 ---
