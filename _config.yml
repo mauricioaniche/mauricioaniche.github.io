@@ -6,6 +6,7 @@ lang: pt-BR
 default_og: /assets/images/foto-1-2026.jpg
 keywords: "mauricio aniche, aniche, alura, IA, AI, software engineering, research"
 url: https://mauricioaniche.com
+agentezero_url: https://www.agentezero.com.br/
 
 # Optional analytics: set analytics.provider and the matching IDs to enable.
 analytics:

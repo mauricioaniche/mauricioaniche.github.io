@@ -2,39 +2,15 @@
 
 Este é um site Jekyll. O acervo fica em `_blog`, `_media`, `_talks` e
 `_publications`. Preserve datas, URLs, categorias, tags e conteúdo ao trocar
-ilustrações. Mantenha `ia` entre as tags quando inteligência artificial for assunto central;
-essa tag alimenta a página `/ia` sem substituir as categorias existentes.
+ilustrações. Mantenha a tag `ia` nas entradas em que inteligência artificial é
+assunto central. Ela continua a organizar o índice remissivo e as entradas de
+mídia, palestras e publicações científicas.
 
-## Agendamento de novos posts
+## Publicação de artigos de IA
 
-Ao escrever um novo post, prepare a publicação no blog, no Substack e
-em dois formatos no LinkedIn: post de texto e carrossel.
-
-1. Consulte os próximos agendamentos do LinkedIn pelo Alun Creators e escolha a
-   primeira data disponível na agenda da conta, no fuso `America/Sao_Paulo`.
-   Use a cadência da conta e as orientações em `docs/social-posts.md` para definir
-   o horário. Confirme com o usuário o texto e a data que ainda não tiverem sido
-   aprovados, conforme o fluxo de agendamento do Alun Creators.
-2. Use a mesma data no front matter do artigo em `_blog`, seguindo a convenção
-   de horário do site. Valide o build e deixe a entrada no deploy que alimenta a
-   publicação agendada. Ao incluir a URL do blog no LinkedIn, considere o horário
-   da reconstrução diária descrito em `docs/site-maintenance.md`.
-3. Agende o texto do LinkedIn pelo Alun Creators. Prepare os slides com o
-   projeto `../instagram-carrossel`, seguindo a revisão editorial do projeto.
-   Exporte os slides em ordem num PDF e agende-o como carrossel do LinkedIn
-   por meio de um post editorial com mídia no Alun Creators. Use a mesma data
-   para os dois formatos e a cadência da conta para definir os horários.
-4. Confira a data e o horário salvos para o post de texto no LinkedIn, no fuso
-   `America/Sao_Paulo`. Abra o site do Substack no Chrome e use o painel da
-   Agente Zero para agendar o artigo completo, com a capa do blog, para a mesma
-   data e o mesmo horário. Inclua a publicação no site e o envio por e-mail e
-   pelo app.
-5. Quando o usuário também pedir o carrossel do Instagram, use
-   `../instagram-carrossel` para preparar os PNGs e a legenda. Agende o carrossel
-   pelo painel do Voapost na mesma data, respeitando a cadência do Instagram.
-6. Confira as datas e os horários de cada publicação na agenda de cada canal
-   e a data de publicação no blog. Se houver dúvida após uma tentativa,
-   consulte a agenda antes de repetir a operação para evitar duplicatas.
+O blog de IA é mantido em `../agentezero/_blog`. O fluxo do site, Substack,
+LinkedIn e Instagram fica em `../agentezero/AGENTS.md`. As URLs antigas desses
+artigos redirecionam para o Agente Zero usando `_data/agentezero_posts.yml`.
 
 ## SEO, imagens e leitura em celular
 
@@ -85,18 +61,6 @@ quem quer se aprofundar; evite marcar toda menção incidental. Tags de modelos
 e ferramentas, como `kimi`, `opencode` e `codex`, devem indicar discussão
 relevante sobre eles. Reutilize a taxonomia existente e acrescente um assunto
 novo ao arquivo de dados somente quando houver necessidade real.
-
-A página `/ia` deriva os filtros dessa taxonomia e dos artigos de cada seção.
-Mantenha as tags no front matter para que os filtros, contagens, links e
-paginação funcionem juntos. Confira combinações de tags e a navegação em celular.
-
-## Favoritos da página de IA
-
-Para destacar uma entrada de qualquer coleção na primeira seção de `/ia`,
-mantenha a tag `ia` e adicione `ia_favorite: 1` ao front matter, usando um
-número para definir sua posição (menores primeiro). A seleção é manual;
-remova esse campo para retirar a entrada dos favoritos. Ela continua também
-na seção do seu tipo de conteúdo.
 
 ## Ilustrações do site
 
@@ -188,10 +152,6 @@ As três primeiras referências aprovadas ficam em
    inclusive no card e na página de detalhe quando for uma capa. Verifique que
    o arquivo existe, carrega corretamente e é exclusivo daquela entrada ou
    elemento. Confirme que não houve alteração em datas, links ou textos.
-9. Quando trocar a capa de um artigo que já existe na Agente Zero, use a mesma
-   imagem no Substack. Confira a capa do artigo e do card e preserve o corpo,
-   o status do post e o horário de publicação. Para posts publicados, salve
-   a atualização no site sem reenviar o e-mail.
 
 ### Modelo de prompt
 

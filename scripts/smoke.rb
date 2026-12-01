@@ -1,6 +1,7 @@
 require 'jekyll'
 require 'nokogiri'
 require 'json'
+require 'set'
 require 'uri'
 require 'time'
 
@@ -26,6 +27,22 @@ assert.call(sitemap_urls.any?, 'Empty sitemap')
 sitemap_urls.each do |url|
   assert.call(url.start_with?("#{origin}/") && file_for.call(url), "Missing or foreign sitemap URL: #{url}")
 end
+external_redirects = AgenteZeroRedirects.new.destinations(site)
+external_redirects.each do |path, target|
+  file = file_for.call(path)
+  assert.call(file, "Missing Agente Zero redirect: #{path}")
+  document = html.fetch(file)
+  assert.call(document.at_css('link[rel="canonical"]')&.[]('href') == target &&
+    document.at_css('meta[http-equiv="refresh"]')&.[]('content') == "0; url=#{target}" &&
+    document.at_css('meta[name="robots"]')&.[]('content') == 'noindex' &&
+    !sitemap_urls.include?("#{origin}#{path}") && !document.at_css('[data-pagefind-body]'),
+    "Invalid Agente Zero redirect: #{path}")
+end
+content_page = html.fetch(file_for.call('/conteudo'))
+agentezero_url = site.config.fetch('agentezero_url')
+assert.call(content_page.css('.site-nav a').any? { |link| link.text == 'IA' && link['href'] == agentezero_url }, 'IA menu link has the wrong destination')
+assert.call(content_page.at_css('section[aria-labelledby="agente-zero"] .button')&.[]('href') == agentezero_url, 'Missing Agente Zero CTA')
+external_redirect_files = external_redirects.keys.map { |path| file_for.call(path) }.to_set
 site.collections.fetch('media').docs.each do |doc|
   next if doc.data['last_modified_at'] || doc.data['sitemap'] == false
   entry = sitemap.xpath('//*[local-name()="url"]').find { |node| node.at_xpath('./*[local-name()="loc"]').text == "#{origin}#{doc.url}" }
@@ -33,6 +50,8 @@ site.collections.fetch('media').docs.each do |doc|
   assert.call(lastmod == doc.data['published_on']&.to_s, "Sitemap invents a media modification date: #{doc.url}")
 end
 html.each do |file, document|
+  next if external_redirect_files.include?(file)
+
   canonical = document.at_css('link[rel="canonical"]')&.[]('href')
   assert.call(canonical && canonical.start_with?("#{origin}/") && (file_for.call(canonical) == file || (document.at_css('meta[http-equiv="refresh"]') && file_for.call(canonical))), "Invalid canonical: #{file}")
   document.css('meta[property="og:url"], link[hreflang], link[type="application/rss+xml"]').each do |node|
@@ -138,6 +157,7 @@ term_ids = taxonomy.map { |term| term.fetch('id') }
 assert.call(term_ids.uniq == term_ids, 'Duplicate taxonomy IDs')
 site.collections.fetch('blog').docs.each do |post|
   tags = Array(post.data['tags'])
+  assert.call(!tags.include?('ia'), "IA blog post belongs in Agente Zero: #{post.url}")
   assert.call(tags.any? && tags.uniq == tags && (tags - term_ids).empty?, "Missing, duplicate or unknown blog tags: #{post.url}")
 end
 catalog_urls = index.css('#index-titulos [data-index-reference] > a').map { |node| node['href'] }
