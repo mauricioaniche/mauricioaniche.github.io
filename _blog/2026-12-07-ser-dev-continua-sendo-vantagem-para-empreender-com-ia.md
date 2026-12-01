@@ -5,8 +5,8 @@ date: "2026-12-07T00:00:00-03:00"
 category: Engenharia
 tags: [ia, carreira, produto, agentes, empreendedorismo, vibe-coding]
 description: "Uma reflexão sobre MVPs, overengineering e por que engenheiros de software também podem aprender a priorizar o negócio ao empreender com IA."
-image: /assets/images/content/cartoon/blog-2026-12-07-ser-dev-continua-sendo-vantagem-para-empreender-com-ia.jpg
-image_alt: "Uma desenvolvedora e um pequeno robô abrem uma barraca de feira com uma invenção simples, enquanto uma caixa de peças extras fica guardada sob o balcão."
+image: "/assets/images/content/editorial-3d/blog-2026-12-07-ser-dev-continua-sendo-vantagem-para-empreender-com-ia.jpg"
+image_alt: "Uma desenvolvedora entrega um protótipo âmbar a uma cliente através da janela circular de um quiosque."
 ---
 
 "Não ter experiência com programação está se tornando uma vantagem. Porque programadores se perdem nos detalhes. Pessoas de produto focam em resolver o problema ou fazer dinheiro. Eles vão focar em marketing, eles vão focar na interface do usuário e em todas as outras coisas certas. Eu acho que em algum momento, isso vai virar, e não ter um background em programação será mais vantajoso para o empreendedor. Quando a empresa crescer e o faturamento começar a crescer, em algum momento você contratará engenheiros para garantir que segurança e infraestrutura estão escalando."

@@ -6,8 +6,8 @@ category: Engenharia
 source_name: "The AI-pilled Software Factory"
 tags: [ia, fabrica-de-software, adocao, custos, memoria, skills]
 description: "As cinco capacidades propostas por Ann Miura-Ko, o alerta do ROI rot e as fábricas de software com IA para além dos times de engenharia."
-image: /assets/images/content/cartoon/blog-2026-12-02-fabricas-de-software-com-ia-ver-construir-propagar-lembrar-e-perceber.jpg
-image_alt: "Colegas de diferentes áreas montam e compartilham uma pequena máquina de organizar cartões, com ajuda de um robô."
+image: "/assets/images/content/editorial-3d/blog-2026-12-02-fabricas-de-software-com-ia-ver-construir-propagar-lembrar-e-perceber.jpg"
+image_alt: "Em uma oficina circular de três andares, uma cápsula luminosa percorre um tubo transparente até um acervo compartilhado."
 ---
 
 Texto muito legal da Ann Miura-Ko, da Floodgate, sobre [software factories com IA](https://floodgate.com/insights/the-ai-pilled-software-factory). A autora propõe cinco perguntas para avaliar o que a empresa consegue fazer com essa tecnologia.

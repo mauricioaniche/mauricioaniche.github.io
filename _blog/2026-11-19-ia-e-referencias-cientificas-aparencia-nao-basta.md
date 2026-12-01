@@ -3,8 +3,8 @@ tags: [ia, pesquisa, guardrails, senso-critico, alucinacoes, referencias-cientif
 title: "IA e referências científicas: aparência não basta"
 layout: "post"
 date: "2026-11-19T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-11-19-ia-e-referencias-cientificas-aparencia-nao-basta.jpg"
-image_alt: "Uma pesquisadora confere um livro enquanto um robô apresenta outro que se desfaz em bolhas e uma bibliotecária consulta um catálogo."
+image: "/assets/images/content/editorial-3d/blog-2026-11-19-ia-e-referencias-cientificas-aparencia-nao-basta.jpg"
+image_alt: "Uma folha se desfaz em fragmentos violetas ao atravessar uma lâmina de vidro turquesa em um arquivo."
 category: "Engenharia"
 description: "Um estudo de Maxim Topaz e coautores sobre referências biomédicas inventadas por IA mostra por que gerar uma citação exige verificação externa."
 ---

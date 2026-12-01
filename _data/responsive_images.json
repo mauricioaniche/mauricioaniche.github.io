@@ -1307,36 +1307,6 @@
       }
     ]
   },
-  "/assets/images/content/cartoon/blog-2026-08-12-a-fatura-da-ia-chegou-como-conectar-custo-e-retorno.jpg": {
-    "width": 1200,
-    "height": 750,
-    "variants": [
-      {
-        "url": "/assets/images/responsive/37f6016ece3c6518-320.webp",
-        "width": 320,
-        "height": 200,
-        "bytes": 20250
-      },
-      {
-        "url": "/assets/images/responsive/37f6016ece3c6518-640.webp",
-        "width": 640,
-        "height": 400,
-        "bytes": 54728
-      },
-      {
-        "url": "/assets/images/responsive/37f6016ece3c6518-960.webp",
-        "width": 960,
-        "height": 600,
-        "bytes": 92692
-      },
-      {
-        "url": "/assets/images/responsive/37f6016ece3c6518-1200.webp",
-        "width": 1200,
-        "height": 750,
-        "bytes": 122706
-      }
-    ]
-  },
   "/assets/images/content/cartoon/blog-2026-08-12-hora-de-descansar-os-agentes-tambem-podem-esperar.jpg": {
     "width": 1200,
     "height": 750,
@@ -2807,36 +2777,6 @@
       }
     ]
   },
-  "/assets/images/content/cartoon/blog-2026-11-19-ia-e-referencias-cientificas-aparencia-nao-basta.jpg": {
-    "width": 1200,
-    "height": 750,
-    "variants": [
-      {
-        "url": "/assets/images/responsive/e0b523f44c70faa1-320.webp",
-        "width": 320,
-        "height": 200,
-        "bytes": 23090
-      },
-      {
-        "url": "/assets/images/responsive/e0b523f44c70faa1-640.webp",
-        "width": 640,
-        "height": 400,
-        "bytes": 62876
-      },
-      {
-        "url": "/assets/images/responsive/e0b523f44c70faa1-960.webp",
-        "width": 960,
-        "height": 600,
-        "bytes": 104628
-      },
-      {
-        "url": "/assets/images/responsive/e0b523f44c70faa1-1200.webp",
-        "width": 1200,
-        "height": 750,
-        "bytes": 138208
-      }
-    ]
-  },
   "/assets/images/content/cartoon/blog-2026-11-20-codigo-nao-precisa-ser-perfeito-para-entregar-valor.jpg": {
     "width": 1200,
     "height": 750,
@@ -3017,36 +2957,6 @@
       }
     ]
   },
-  "/assets/images/content/cartoon/blog-2026-11-30-como-entrevistar-devs-na-era-dos-agentes-de-ia.jpg": {
-    "width": 1200,
-    "height": 750,
-    "variants": [
-      {
-        "url": "/assets/images/responsive/cd8cfffcb2fe79c8-320.webp",
-        "width": 320,
-        "height": 200,
-        "bytes": 21564
-      },
-      {
-        "url": "/assets/images/responsive/cd8cfffcb2fe79c8-640.webp",
-        "width": 640,
-        "height": 400,
-        "bytes": 56462
-      },
-      {
-        "url": "/assets/images/responsive/cd8cfffcb2fe79c8-960.webp",
-        "width": 960,
-        "height": 600,
-        "bytes": 93866
-      },
-      {
-        "url": "/assets/images/responsive/cd8cfffcb2fe79c8-1200.webp",
-        "width": 1200,
-        "height": 750,
-        "bytes": 125520
-      }
-    ]
-  },
   "/assets/images/content/cartoon/blog-2026-12-01-menos-alunos-em-computacao-mas-ainda-muito-software-para-construir.jpg": {
     "width": 1200,
     "height": 750,
@@ -3074,246 +2984,6 @@
         "width": 1200,
         "height": 750,
         "bytes": 187436
-      }
-    ]
-  },
-  "/assets/images/content/cartoon/blog-2026-12-02-fabricas-de-software-com-ia-ver-construir-propagar-lembrar-e-perceber.jpg": {
-    "width": 1200,
-    "height": 750,
-    "variants": [
-      {
-        "url": "/assets/images/responsive/14f8e53924f9cc4a-320.webp",
-        "width": 320,
-        "height": 200,
-        "bytes": 22960
-      },
-      {
-        "url": "/assets/images/responsive/14f8e53924f9cc4a-640.webp",
-        "width": 640,
-        "height": 400,
-        "bytes": 64188
-      },
-      {
-        "url": "/assets/images/responsive/14f8e53924f9cc4a-960.webp",
-        "width": 960,
-        "height": 600,
-        "bytes": 109858
-      },
-      {
-        "url": "/assets/images/responsive/14f8e53924f9cc4a-1200.webp",
-        "width": 1200,
-        "height": 750,
-        "bytes": 144810
-      }
-    ]
-  },
-  "/assets/images/content/cartoon/blog-2026-12-03-com-agentes-de-ia-precisamos-ir-alem-dos-testes-de-unidade.jpg": {
-    "width": 1200,
-    "height": 750,
-    "variants": [
-      {
-        "url": "/assets/images/responsive/29447b5b9aa0d584-320.webp",
-        "width": 320,
-        "height": 200,
-        "bytes": 29728
-      },
-      {
-        "url": "/assets/images/responsive/29447b5b9aa0d584-640.webp",
-        "width": 640,
-        "height": 400,
-        "bytes": 88746
-      },
-      {
-        "url": "/assets/images/responsive/29447b5b9aa0d584-960.webp",
-        "width": 960,
-        "height": 600,
-        "bytes": 151834
-      },
-      {
-        "url": "/assets/images/responsive/29447b5b9aa0d584-1200.webp",
-        "width": 1200,
-        "height": 750,
-        "bytes": 207460
-      }
-    ]
-  },
-  "/assets/images/content/cartoon/blog-2026-12-04-platform-engineering-na-era-das-fabricas-de-software-agenticas.jpg": {
-    "width": 1200,
-    "height": 751,
-    "variants": [
-      {
-        "url": "/assets/images/responsive/23d07f4954a6e9c9-320.webp",
-        "width": 320,
-        "height": 200,
-        "bytes": 26742
-      },
-      {
-        "url": "/assets/images/responsive/23d07f4954a6e9c9-640.webp",
-        "width": 640,
-        "height": 401,
-        "bytes": 81654
-      },
-      {
-        "url": "/assets/images/responsive/23d07f4954a6e9c9-960.webp",
-        "width": 960,
-        "height": 601,
-        "bytes": 146082
-      },
-      {
-        "url": "/assets/images/responsive/23d07f4954a6e9c9-1200.webp",
-        "width": 1200,
-        "height": 751,
-        "bytes": 194576
-      }
-    ]
-  },
-  "/assets/images/content/cartoon/blog-2026-12-07-ser-dev-continua-sendo-vantagem-para-empreender-com-ia.jpg": {
-    "width": 1200,
-    "height": 751,
-    "variants": [
-      {
-        "url": "/assets/images/responsive/5e1111deffeeb77e-320.webp",
-        "width": 320,
-        "height": 200,
-        "bytes": 22628
-      },
-      {
-        "url": "/assets/images/responsive/5e1111deffeeb77e-640.webp",
-        "width": 640,
-        "height": 401,
-        "bytes": 65686
-      },
-      {
-        "url": "/assets/images/responsive/5e1111deffeeb77e-960.webp",
-        "width": 960,
-        "height": 601,
-        "bytes": 117622
-      },
-      {
-        "url": "/assets/images/responsive/5e1111deffeeb77e-1200.webp",
-        "width": 1200,
-        "height": 751,
-        "bytes": 155754
-      }
-    ]
-  },
-  "/assets/images/content/cartoon/blog-2026-12-08-ia-na-ciencia-executar-a-pesquisa-e-diferente-de-escolher-a-pergunta.jpg": {
-    "width": 1200,
-    "height": 751,
-    "variants": [
-      {
-        "url": "/assets/images/responsive/bd081bfd3310244e-320.webp",
-        "width": 320,
-        "height": 200,
-        "bytes": 27368
-      },
-      {
-        "url": "/assets/images/responsive/bd081bfd3310244e-640.webp",
-        "width": 640,
-        "height": 401,
-        "bytes": 80738
-      },
-      {
-        "url": "/assets/images/responsive/bd081bfd3310244e-960.webp",
-        "width": 960,
-        "height": 601,
-        "bytes": 142988
-      },
-      {
-        "url": "/assets/images/responsive/bd081bfd3310244e-1200.webp",
-        "width": 1200,
-        "height": 751,
-        "bytes": 187934
-      }
-    ]
-  },
-  "/assets/images/content/cartoon/blog-2026-12-09-codigo-humano-tambem-tem-problemas-repensando-o-clean-code-com-ia.jpg": {
-    "width": 1200,
-    "height": 751,
-    "variants": [
-      {
-        "url": "/assets/images/responsive/b5fef8bc9ae88912-320.webp",
-        "width": 320,
-        "height": 200,
-        "bytes": 25766
-      },
-      {
-        "url": "/assets/images/responsive/b5fef8bc9ae88912-640.webp",
-        "width": 640,
-        "height": 401,
-        "bytes": 77308
-      },
-      {
-        "url": "/assets/images/responsive/b5fef8bc9ae88912-960.webp",
-        "width": 960,
-        "height": 601,
-        "bytes": 145688
-      },
-      {
-        "url": "/assets/images/responsive/b5fef8bc9ae88912-1200.webp",
-        "width": 1200,
-        "height": 751,
-        "bytes": 193266
-      }
-    ]
-  },
-  "/assets/images/content/cartoon/blog-2026-12-10-e-se-o-codigo-deixar-de-ser-legivel-para-humanos.jpg": {
-    "width": 1200,
-    "height": 751,
-    "variants": [
-      {
-        "url": "/assets/images/responsive/164194bf5ec1e9bf-320.webp",
-        "width": 320,
-        "height": 200,
-        "bytes": 23236
-      },
-      {
-        "url": "/assets/images/responsive/164194bf5ec1e9bf-640.webp",
-        "width": 640,
-        "height": 401,
-        "bytes": 71170
-      },
-      {
-        "url": "/assets/images/responsive/164194bf5ec1e9bf-960.webp",
-        "width": 960,
-        "height": 601,
-        "bytes": 132360
-      },
-      {
-        "url": "/assets/images/responsive/164194bf5ec1e9bf-1200.webp",
-        "width": 1200,
-        "height": 751,
-        "bytes": 180608
-      }
-    ]
-  },
-  "/assets/images/content/cartoon/blog-2026-12-11-como-a-imprint-chegou-a-mais-de-100-prs-por-semana.jpg": {
-    "width": 1200,
-    "height": 751,
-    "variants": [
-      {
-        "url": "/assets/images/responsive/aceda79bd6bf5f48-320.webp",
-        "width": 320,
-        "height": 200,
-        "bytes": 27616
-      },
-      {
-        "url": "/assets/images/responsive/aceda79bd6bf5f48-640.webp",
-        "width": 640,
-        "height": 401,
-        "bytes": 81990
-      },
-      {
-        "url": "/assets/images/responsive/aceda79bd6bf5f48-960.webp",
-        "width": 960,
-        "height": 601,
-        "bytes": 147976
-      },
-      {
-        "url": "/assets/images/responsive/aceda79bd6bf5f48-1200.webp",
-        "width": 1200,
-        "height": 751,
-        "bytes": 192064
       }
     ]
   },
@@ -6644,6 +6314,336 @@
         "width": 1200,
         "height": 751,
         "bytes": 162360
+      }
+    ]
+  },
+  "/assets/images/content/editorial-3d/blog-2026-08-12-a-fatura-da-ia-chegou-como-conectar-custo-e-retorno.jpg": {
+    "width": 1200,
+    "height": 750,
+    "variants": [
+      {
+        "url": "/assets/images/responsive/c4c5988d8f702d63-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 10146
+      },
+      {
+        "url": "/assets/images/responsive/c4c5988d8f702d63-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 35840
+      },
+      {
+        "url": "/assets/images/responsive/c4c5988d8f702d63-960.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 76090
+      },
+      {
+        "url": "/assets/images/responsive/c4c5988d8f702d63-1200.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 109266
+      }
+    ]
+  },
+  "/assets/images/content/editorial-3d/blog-2026-11-19-ia-e-referencias-cientificas-aparencia-nao-basta.jpg": {
+    "width": 1200,
+    "height": 750,
+    "variants": [
+      {
+        "url": "/assets/images/responsive/a42b581cff5b9b87-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 8282
+      },
+      {
+        "url": "/assets/images/responsive/a42b581cff5b9b87-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 19444
+      },
+      {
+        "url": "/assets/images/responsive/a42b581cff5b9b87-960.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 31940
+      },
+      {
+        "url": "/assets/images/responsive/a42b581cff5b9b87-1200.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 43780
+      }
+    ]
+  },
+  "/assets/images/content/editorial-3d/blog-2026-11-30-como-entrevistar-devs-na-era-dos-agentes-de-ia.jpg": {
+    "width": 1200,
+    "height": 750,
+    "variants": [
+      {
+        "url": "/assets/images/responsive/4fbfd679c6e0fbc1-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 14838
+      },
+      {
+        "url": "/assets/images/responsive/4fbfd679c6e0fbc1-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 39338
+      },
+      {
+        "url": "/assets/images/responsive/4fbfd679c6e0fbc1-960.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 71580
+      },
+      {
+        "url": "/assets/images/responsive/4fbfd679c6e0fbc1-1200.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 99008
+      }
+    ]
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-02-fabricas-de-software-com-ia-ver-construir-propagar-lembrar-e-perceber.jpg": {
+    "width": 1200,
+    "height": 750,
+    "variants": [
+      {
+        "url": "/assets/images/responsive/e5aec9590fcdf011-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 18788
+      },
+      {
+        "url": "/assets/images/responsive/e5aec9590fcdf011-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 55518
+      },
+      {
+        "url": "/assets/images/responsive/e5aec9590fcdf011-960.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 103508
+      },
+      {
+        "url": "/assets/images/responsive/e5aec9590fcdf011-1200.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 141732
+      }
+    ]
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-03-com-agentes-de-ia-precisamos-ir-alem-dos-testes-de-unidade.jpg": {
+    "width": 1200,
+    "height": 750,
+    "variants": [
+      {
+        "url": "/assets/images/responsive/84881d98f385440a-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 9620
+      },
+      {
+        "url": "/assets/images/responsive/84881d98f385440a-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 29916
+      },
+      {
+        "url": "/assets/images/responsive/84881d98f385440a-960.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 60586
+      },
+      {
+        "url": "/assets/images/responsive/84881d98f385440a-1200.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 88006
+      }
+    ]
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-04-platform-engineering-na-era-das-fabricas-de-software-agenticas.jpg": {
+    "width": 1200,
+    "height": 750,
+    "variants": [
+      {
+        "url": "/assets/images/responsive/578ec03d25164522-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 13724
+      },
+      {
+        "url": "/assets/images/responsive/578ec03d25164522-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 40940
+      },
+      {
+        "url": "/assets/images/responsive/578ec03d25164522-960.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 83900
+      },
+      {
+        "url": "/assets/images/responsive/578ec03d25164522-1200.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 120188
+      }
+    ]
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-07-ser-dev-continua-sendo-vantagem-para-empreender-com-ia.jpg": {
+    "width": 1200,
+    "height": 750,
+    "variants": [
+      {
+        "url": "/assets/images/responsive/8ef3cab2a87b912d-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 15422
+      },
+      {
+        "url": "/assets/images/responsive/8ef3cab2a87b912d-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 44212
+      },
+      {
+        "url": "/assets/images/responsive/8ef3cab2a87b912d-960.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 82252
+      },
+      {
+        "url": "/assets/images/responsive/8ef3cab2a87b912d-1200.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 115264
+      }
+    ]
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-08-ia-na-ciencia-executar-a-pesquisa-e-diferente-de-escolher-a-pergunta.jpg": {
+    "width": 1200,
+    "height": 750,
+    "variants": [
+      {
+        "url": "/assets/images/responsive/006c79f211b1da02-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 10162
+      },
+      {
+        "url": "/assets/images/responsive/006c79f211b1da02-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 25708
+      },
+      {
+        "url": "/assets/images/responsive/006c79f211b1da02-960.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 46142
+      },
+      {
+        "url": "/assets/images/responsive/006c79f211b1da02-1200.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 65700
+      }
+    ]
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-09-codigo-humano-tambem-tem-problemas-repensando-o-clean-code-com-ia.jpg": {
+    "width": 1200,
+    "height": 750,
+    "variants": [
+      {
+        "url": "/assets/images/responsive/26d3d7fa12d39808-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 6544
+      },
+      {
+        "url": "/assets/images/responsive/26d3d7fa12d39808-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 17600
+      },
+      {
+        "url": "/assets/images/responsive/26d3d7fa12d39808-960.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 32824
+      },
+      {
+        "url": "/assets/images/responsive/26d3d7fa12d39808-1200.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 48056
+      }
+    ]
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-10-e-se-o-codigo-deixar-de-ser-legivel-para-humanos.jpg": {
+    "width": 1200,
+    "height": 750,
+    "variants": [
+      {
+        "url": "/assets/images/responsive/7f22b47e45cd05e8-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 8946
+      },
+      {
+        "url": "/assets/images/responsive/7f22b47e45cd05e8-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 25776
+      },
+      {
+        "url": "/assets/images/responsive/7f22b47e45cd05e8-960.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 50094
+      },
+      {
+        "url": "/assets/images/responsive/7f22b47e45cd05e8-1200.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 72336
+      }
+    ]
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-11-como-a-imprint-chegou-a-mais-de-100-prs-por-semana.jpg": {
+    "width": 1200,
+    "height": 750,
+    "variants": [
+      {
+        "url": "/assets/images/responsive/cdee0fa817d9ebab-320.webp",
+        "width": 320,
+        "height": 200,
+        "bytes": 11266
+      },
+      {
+        "url": "/assets/images/responsive/cdee0fa817d9ebab-640.webp",
+        "width": 640,
+        "height": 400,
+        "bytes": 33422
+      },
+      {
+        "url": "/assets/images/responsive/cdee0fa817d9ebab-960.webp",
+        "width": 960,
+        "height": 600,
+        "bytes": 65444
+      },
+      {
+        "url": "/assets/images/responsive/cdee0fa817d9ebab-1200.webp",
+        "width": 1200,
+        "height": 750,
+        "bytes": 93634
       }
     ]
   },

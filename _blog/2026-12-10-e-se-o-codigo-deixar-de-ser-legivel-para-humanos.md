@@ -5,8 +5,8 @@ date: "2026-12-10T00:00:00-03:00"
 category: Engenharia
 tags: [ia, qualidade, testes, observabilidade, fundamentos, compreensao-de-codigo, educacao]
 description: "A provocação de Nir Shavit sobre código otimizado por máquinas e suas implicações para especificações, testes, arquitetura e educação."
-image: /assets/images/content/cartoon/blog-2026-12-10-e-se-o-codigo-deixar-de-ser-legivel-para-humanos.jpg
-image_alt: "Uma enxadrista observa curiosa um robô fazendo um lance inesperado num tabuleiro sem letras nem números, ao lado de uma caixa mecânica transparente com engrenagens intrincadas."
+image: "/assets/images/content/editorial-3d/blog-2026-12-10-e-se-o-codigo-deixar-de-ser-legivel-para-humanos.jpg"
+image_alt: "Uma peça de xadrez opaca repousa numa superfície quadriculada, cercada por sensores discretos."
 ---
 
 Li o texto do Nir Shavit — "Farewell to human readable code", e achei uma provocação interessante, e meio desconfortável: e se grande parte do código passar a ser obra de máquinas, otimizado por máquinas e simplesmente ilegível para humanos?

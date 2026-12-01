@@ -5,8 +5,8 @@ date: "2026-12-08T00:00:00-03:00"
 category: Engenharia
 tags: [ia, pesquisa, julgamento]
 description: "Modelos avançam no desenho e na execução técnica de estudos, enquanto escolher perguntas interessantes continua exigindo julgamento humano."
-image: /assets/images/content/cartoon/blog-2026-12-08-ia-na-ciencia-executar-a-pesquisa-e-diferente-de-escolher-a-pergunta.jpg
-image_alt: "Uma cientista escolhe com uma lupa uma semente em um laboratório-jardim, enquanto um robô cuida com precisão de vasos de plantas."
+image: "/assets/images/content/editorial-3d/blog-2026-12-08-ia-na-ciencia-executar-a-pesquisa-e-diferente-de-escolher-a-pergunta.jpg"
+image_alt: "Uma pesquisadora escolhe uma amostra azul em uma bancada branca, diante de um instrumento óptico."
 ---
 
 IA na ciência tem sido amplamente debatida. Em particular, quais tarefas delegar para IA e quais tarefas ainda devem ser feitas por humanos.

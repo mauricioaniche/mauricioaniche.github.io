@@ -5,8 +5,8 @@ date: "2026-12-03T00:00:00-03:00"
 category: Engenharia
 tags: [ia, agentes, testes, qualidade, testes-end-to-end, geracao-de-testes]
 description: "Testes de unidade dão feedback rápido aos agentes de IA, mas testes e2e e exploração da aplicação ajudam a construir confiança na experiência do usuário."
-image: /assets/images/content/cartoon/blog-2026-12-03-com-agentes-de-ia-precisamos-ir-alem-dos-testes-de-unidade.jpg
-image_alt: "Uma engenheira e um robô observam um barco de brinquedo percorrer um canal, com peças avulsas na margem."
+image: "/assets/images/content/editorial-3d/blog-2026-12-03-com-agentes-de-ia-precisamos-ir-alem-dos-testes-de-unidade.jpg"
+image_alt: "Um trem prateado se aproxima de uma interrupção no trilho suspenso sobre um estuário, com a estação visível na outra margem."
 ---
 
 Eu sempre fui um defensor do teste de unidade, por vários motivos. Barato de escrever, fácil de aprender, feedback rápido, e te dá a possibilidade de ir mais rápido ou mais devagar à medida que você vai entendendo mais sobre as unidades de código que você está criando.

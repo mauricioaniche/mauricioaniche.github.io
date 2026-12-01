@@ -1481,6 +1481,72 @@
     "bytes": 409919,
     "type": "image/jpeg"
   },
+  "/assets/images/content/editorial-3d/blog-2026-08-12-a-fatura-da-ia-chegou-como-conectar-custo-e-retorno.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 140674,
+    "type": "image/jpeg"
+  },
+  "/assets/images/content/editorial-3d/blog-2026-11-19-ia-e-referencias-cientificas-aparencia-nao-basta.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 78072,
+    "type": "image/jpeg"
+  },
+  "/assets/images/content/editorial-3d/blog-2026-11-30-como-entrevistar-devs-na-era-dos-agentes-de-ia.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 143166,
+    "type": "image/jpeg"
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-02-fabricas-de-software-com-ia-ver-construir-propagar-lembrar-e-perceber.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 187635,
+    "type": "image/jpeg"
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-03-com-agentes-de-ia-precisamos-ir-alem-dos-testes-de-unidade.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 120401,
+    "type": "image/jpeg"
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-04-platform-engineering-na-era-das-fabricas-de-software-agenticas.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 153530,
+    "type": "image/jpeg"
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-07-ser-dev-continua-sendo-vantagem-para-empreender-com-ia.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 154973,
+    "type": "image/jpeg"
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-08-ia-na-ciencia-executar-a-pesquisa-e-diferente-de-escolher-a-pergunta.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 102341,
+    "type": "image/jpeg"
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-09-codigo-humano-tambem-tem-problemas-repensando-o-clean-code-com-ia.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 77431,
+    "type": "image/jpeg"
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-10-e-se-o-codigo-deixar-de-ser-legivel-para-humanos.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 109996,
+    "type": "image/jpeg"
+  },
+  "/assets/images/content/editorial-3d/blog-2026-12-11-como-a-imprint-chegou-a-mais-de-100-prs-por-semana.jpg": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 128758,
+    "type": "image/jpeg"
+  },
   "/assets/images/foto-1-2026.jpg": {
     "width": 2000,
     "height": 3000,
@@ -1528,6 +1594,30 @@
     "height": 450,
     "bytes": 38829,
     "type": "image/jpeg"
+  },
+  "/assets/images/responsive/006c79f211b1da02-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 65700,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/006c79f211b1da02-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 10162,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/006c79f211b1da02-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 25708,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/006c79f211b1da02-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 46142,
+    "type": "image/webp"
   },
   "/assets/images/responsive/01b071e06e8c4f89-1200.webp": {
     "width": 1200,
@@ -1985,30 +2075,6 @@
     "bytes": 103092,
     "type": "image/webp"
   },
-  "/assets/images/responsive/14f8e53924f9cc4a-1200.webp": {
-    "width": 1200,
-    "height": 750,
-    "bytes": 144810,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/14f8e53924f9cc4a-320.webp": {
-    "width": 320,
-    "height": 200,
-    "bytes": 22960,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/14f8e53924f9cc4a-640.webp": {
-    "width": 640,
-    "height": 400,
-    "bytes": 64188,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/14f8e53924f9cc4a-960.webp": {
-    "width": 960,
-    "height": 600,
-    "bytes": 109858,
-    "type": "image/webp"
-  },
   "/assets/images/responsive/153f8ced5974ffa7-1200.webp": {
     "width": 1200,
     "height": 750,
@@ -2103,30 +2169,6 @@
     "width": 960,
     "height": 600,
     "bytes": 84540,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/164194bf5ec1e9bf-1200.webp": {
-    "width": 1200,
-    "height": 751,
-    "bytes": 180608,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/164194bf5ec1e9bf-320.webp": {
-    "width": 320,
-    "height": 200,
-    "bytes": 23236,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/164194bf5ec1e9bf-640.webp": {
-    "width": 640,
-    "height": 401,
-    "bytes": 71170,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/164194bf5ec1e9bf-960.webp": {
-    "width": 960,
-    "height": 601,
-    "bytes": 132360,
     "type": "image/webp"
   },
   "/assets/images/responsive/171e0544f2cce8c2-1200.webp": {
@@ -2417,30 +2459,6 @@
     "bytes": 91992,
     "type": "image/webp"
   },
-  "/assets/images/responsive/23d07f4954a6e9c9-1200.webp": {
-    "width": 1200,
-    "height": 751,
-    "bytes": 194576,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/23d07f4954a6e9c9-320.webp": {
-    "width": 320,
-    "height": 200,
-    "bytes": 26742,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/23d07f4954a6e9c9-640.webp": {
-    "width": 640,
-    "height": 401,
-    "bytes": 81654,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/23d07f4954a6e9c9-960.webp": {
-    "width": 960,
-    "height": 601,
-    "bytes": 146082,
-    "type": "image/webp"
-  },
   "/assets/images/responsive/260425ebbe0efeed-1200.webp": {
     "width": 1200,
     "height": 750,
@@ -2463,6 +2481,30 @@
     "width": 960,
     "height": 600,
     "bytes": 100070,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/26d3d7fa12d39808-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 48056,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/26d3d7fa12d39808-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 6544,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/26d3d7fa12d39808-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 17600,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/26d3d7fa12d39808-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 32824,
     "type": "image/webp"
   },
   "/assets/images/responsive/27c00f949a1e9299-1200.webp": {
@@ -2559,30 +2601,6 @@
     "width": 960,
     "height": 600,
     "bytes": 101908,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/29447b5b9aa0d584-1200.webp": {
-    "width": 1200,
-    "height": 750,
-    "bytes": 207460,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/29447b5b9aa0d584-320.webp": {
-    "width": 320,
-    "height": 200,
-    "bytes": 29728,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/29447b5b9aa0d584-640.webp": {
-    "width": 640,
-    "height": 400,
-    "bytes": 88746,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/29447b5b9aa0d584-960.webp": {
-    "width": 960,
-    "height": 600,
-    "bytes": 151834,
     "type": "image/webp"
   },
   "/assets/images/responsive/29fa707dbbfa2686-1200.webp": {
@@ -2835,30 +2853,6 @@
     "width": 960,
     "height": 601,
     "bytes": 97264,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/37f6016ece3c6518-1200.webp": {
-    "width": 1200,
-    "height": 750,
-    "bytes": 122706,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/37f6016ece3c6518-320.webp": {
-    "width": 320,
-    "height": 200,
-    "bytes": 20250,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/37f6016ece3c6518-640.webp": {
-    "width": 640,
-    "height": 400,
-    "bytes": 54728,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/37f6016ece3c6518-960.webp": {
-    "width": 960,
-    "height": 600,
-    "bytes": 92692,
     "type": "image/webp"
   },
   "/assets/images/responsive/397fc9498d956c63-1200.webp": {
@@ -3221,6 +3215,30 @@
     "bytes": 129562,
     "type": "image/webp"
   },
+  "/assets/images/responsive/4fbfd679c6e0fbc1-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 99008,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/4fbfd679c6e0fbc1-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 14838,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/4fbfd679c6e0fbc1-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 39338,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/4fbfd679c6e0fbc1-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 71580,
+    "type": "image/webp"
+  },
   "/assets/images/responsive/503a8094653981ad-1200.webp": {
     "width": 1200,
     "height": 750,
@@ -3371,6 +3389,30 @@
     "bytes": 114572,
     "type": "image/webp"
   },
+  "/assets/images/responsive/578ec03d25164522-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 120188,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/578ec03d25164522-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 13724,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/578ec03d25164522-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 40940,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/578ec03d25164522-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 83900,
+    "type": "image/webp"
+  },
   "/assets/images/responsive/5ae17aa5d779cbbd-1200.webp": {
     "width": 1200,
     "height": 750,
@@ -3417,30 +3459,6 @@
     "width": 960,
     "height": 600,
     "bytes": 102920,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/5e1111deffeeb77e-1200.webp": {
-    "width": 1200,
-    "height": 751,
-    "bytes": 155754,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/5e1111deffeeb77e-320.webp": {
-    "width": 320,
-    "height": 200,
-    "bytes": 22628,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/5e1111deffeeb77e-640.webp": {
-    "width": 640,
-    "height": 401,
-    "bytes": 65686,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/5e1111deffeeb77e-960.webp": {
-    "width": 960,
-    "height": 601,
-    "bytes": 117622,
     "type": "image/webp"
   },
   "/assets/images/responsive/5ef4d08d97b99759-1200.webp": {
@@ -4097,6 +4115,30 @@
     "bytes": 114362,
     "type": "image/webp"
   },
+  "/assets/images/responsive/7f22b47e45cd05e8-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 72336,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/7f22b47e45cd05e8-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 8946,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/7f22b47e45cd05e8-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 25776,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/7f22b47e45cd05e8-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 50094,
+    "type": "image/webp"
+  },
   "/assets/images/responsive/7ff47910a3ee07bb-1200.webp": {
     "width": 1200,
     "height": 750,
@@ -4239,6 +4281,30 @@
     "width": 960,
     "height": 601,
     "bytes": 134624,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/84881d98f385440a-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 88006,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/84881d98f385440a-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 9620,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/84881d98f385440a-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 29916,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/84881d98f385440a-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 60586,
     "type": "image/webp"
   },
   "/assets/images/responsive/855d6de4b6bcb0b8-1200.webp": {
@@ -4437,6 +4503,30 @@
     "width": 280,
     "height": 384,
     "bytes": 9860,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/8ef3cab2a87b912d-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 115264,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/8ef3cab2a87b912d-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 15422,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/8ef3cab2a87b912d-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 44212,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/8ef3cab2a87b912d-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 82252,
     "type": "image/webp"
   },
   "/assets/images/responsive/8fe11c57e412787b-1200.webp": {
@@ -4991,6 +5081,30 @@
     "bytes": 121332,
     "type": "image/webp"
   },
+  "/assets/images/responsive/a42b581cff5b9b87-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 43780,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/a42b581cff5b9b87-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 8282,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/a42b581cff5b9b87-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 19444,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/a42b581cff5b9b87-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 31940,
+    "type": "image/webp"
+  },
   "/assets/images/responsive/a64a5eed1789a36e-1200.webp": {
     "width": 1200,
     "height": 750,
@@ -5121,30 +5235,6 @@
     "width": 960,
     "height": 600,
     "bytes": 108634,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/aceda79bd6bf5f48-1200.webp": {
-    "width": 1200,
-    "height": 751,
-    "bytes": 192064,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/aceda79bd6bf5f48-320.webp": {
-    "width": 320,
-    "height": 200,
-    "bytes": 27616,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/aceda79bd6bf5f48-640.webp": {
-    "width": 640,
-    "height": 401,
-    "bytes": 81990,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/aceda79bd6bf5f48-960.webp": {
-    "width": 960,
-    "height": 601,
-    "bytes": 147976,
     "type": "image/webp"
   },
   "/assets/images/responsive/ad8c4b18918d1530-1200.webp": {
@@ -5291,30 +5381,6 @@
     "bytes": 109942,
     "type": "image/webp"
   },
-  "/assets/images/responsive/b5fef8bc9ae88912-1200.webp": {
-    "width": 1200,
-    "height": 751,
-    "bytes": 193266,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/b5fef8bc9ae88912-320.webp": {
-    "width": 320,
-    "height": 200,
-    "bytes": 25766,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/b5fef8bc9ae88912-640.webp": {
-    "width": 640,
-    "height": 401,
-    "bytes": 77308,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/b5fef8bc9ae88912-960.webp": {
-    "width": 960,
-    "height": 601,
-    "bytes": 145688,
-    "type": "image/webp"
-  },
   "/assets/images/responsive/b8013a196d0b93ca-1200.webp": {
     "width": 1200,
     "height": 750,
@@ -5361,30 +5427,6 @@
     "width": 960,
     "height": 601,
     "bytes": 118668,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/bd081bfd3310244e-1200.webp": {
-    "width": 1200,
-    "height": 751,
-    "bytes": 187934,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/bd081bfd3310244e-320.webp": {
-    "width": 320,
-    "height": 200,
-    "bytes": 27368,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/bd081bfd3310244e-640.webp": {
-    "width": 640,
-    "height": 401,
-    "bytes": 80738,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/bd081bfd3310244e-960.webp": {
-    "width": 960,
-    "height": 601,
-    "bytes": 142988,
     "type": "image/webp"
   },
   "/assets/images/responsive/bd4ae82e6167f79f-320.webp": {
@@ -5711,6 +5753,30 @@
     "bytes": 101108,
     "type": "image/webp"
   },
+  "/assets/images/responsive/c4c5988d8f702d63-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 109266,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/c4c5988d8f702d63-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 10146,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/c4c5988d8f702d63-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 35840,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/c4c5988d8f702d63-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 76090,
+    "type": "image/webp"
+  },
   "/assets/images/responsive/c585a4f23c1524ad-1200.webp": {
     "width": 1200,
     "height": 750,
@@ -5879,30 +5945,6 @@
     "bytes": 95422,
     "type": "image/webp"
   },
-  "/assets/images/responsive/cd8cfffcb2fe79c8-1200.webp": {
-    "width": 1200,
-    "height": 750,
-    "bytes": 125520,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/cd8cfffcb2fe79c8-320.webp": {
-    "width": 320,
-    "height": 200,
-    "bytes": 21564,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/cd8cfffcb2fe79c8-640.webp": {
-    "width": 640,
-    "height": 400,
-    "bytes": 56462,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/cd8cfffcb2fe79c8-960.webp": {
-    "width": 960,
-    "height": 600,
-    "bytes": 93866,
-    "type": "image/webp"
-  },
   "/assets/images/responsive/cdadbc4d7e3a8ff1-1200.webp": {
     "width": 1200,
     "height": 750,
@@ -5925,6 +5967,30 @@
     "width": 960,
     "height": 600,
     "bytes": 87648,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/cdee0fa817d9ebab-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 93634,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/cdee0fa817d9ebab-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 11266,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/cdee0fa817d9ebab-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 33422,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/cdee0fa817d9ebab-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 65444,
     "type": "image/webp"
   },
   "/assets/images/responsive/cf516fde55102eea-1200.webp": {
@@ -6239,30 +6305,6 @@
     "bytes": 144298,
     "type": "image/webp"
   },
-  "/assets/images/responsive/e0b523f44c70faa1-1200.webp": {
-    "width": 1200,
-    "height": 750,
-    "bytes": 138208,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/e0b523f44c70faa1-320.webp": {
-    "width": 320,
-    "height": 200,
-    "bytes": 23090,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/e0b523f44c70faa1-640.webp": {
-    "width": 640,
-    "height": 400,
-    "bytes": 62876,
-    "type": "image/webp"
-  },
-  "/assets/images/responsive/e0b523f44c70faa1-960.webp": {
-    "width": 960,
-    "height": 600,
-    "bytes": 104628,
-    "type": "image/webp"
-  },
   "/assets/images/responsive/e2187507e0398cc1-1200.webp": {
     "width": 1200,
     "height": 750,
@@ -6333,6 +6375,30 @@
     "width": 960,
     "height": 600,
     "bytes": 95216,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/e5aec9590fcdf011-1200.webp": {
+    "width": 1200,
+    "height": 750,
+    "bytes": 141732,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/e5aec9590fcdf011-320.webp": {
+    "width": 320,
+    "height": 200,
+    "bytes": 18788,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/e5aec9590fcdf011-640.webp": {
+    "width": 640,
+    "height": 400,
+    "bytes": 55518,
+    "type": "image/webp"
+  },
+  "/assets/images/responsive/e5aec9590fcdf011-960.webp": {
+    "width": 960,
+    "height": 600,
+    "bytes": 103508,
     "type": "image/webp"
   },
   "/assets/images/responsive/e5e113678bdd3810-1200.webp": {

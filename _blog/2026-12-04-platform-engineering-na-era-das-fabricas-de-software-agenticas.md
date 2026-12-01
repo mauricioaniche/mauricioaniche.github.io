@@ -5,8 +5,8 @@ date: "2026-12-04T00:00:00-03:00"
 category: Engenharia
 tags: [ia, plataforma, fabrica-de-software, agentes, guardrails, human-in-the-loop]
 description: "O papel da engenharia de plataforma em oferecer um pipeline agêntico completo, com contexto, confiança e intervenção humana quando necessária."
-image: /assets/images/content/cartoon/blog-2026-12-04-platform-engineering-na-era-das-fabricas-de-software-agenticas.jpg
-image_alt: "Uma equipe monta uma estação ferroviária de brinquedo onde pequenos robôs levam peças por trilhos, com uma pessoa operando uma alavanca central de segurança."
+image: "/assets/images/content/editorial-3d/blog-2026-12-04-platform-engineering-na-era-das-fabricas-de-software-agenticas.jpg"
+image_alt: "Uma mão se aproxima de uma alavanca coral ao lado de uma estrutura articulada violeta que sustenta uma lente verde."
 ---
 
 Platform engineering existe pra diminuir a carga cognitiva das equipes. Isso significa padronizar ambientes, oferecer bibliotecas, templates, pipelines e observabilidade que permitam ao dev focar no problema de negócio, e não em qual versão do banco, ou como configurar o deploy.

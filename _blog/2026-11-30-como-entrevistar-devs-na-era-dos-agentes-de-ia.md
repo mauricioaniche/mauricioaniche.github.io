@@ -3,8 +3,8 @@ tags: [ia, carreira, agentes, julgamento, revisao-de-codigo, fundamentos, entrev
 title: "Como entrevistar devs quando todo candidato tem um agente de IA?"
 layout: post
 date: "2026-11-30T00:00:00-03:00"
-image: "/assets/images/content/cartoon/blog-2026-11-30-como-entrevistar-devs-na-era-dos-agentes-de-ia.jpg"
-image_alt: "Um candidato ajusta uma pista de bolinhas numa oficina enquanto uma entrevistadora observa e um robô segura peças de reposição."
+image: "/assets/images/content/editorial-3d/blog-2026-11-30-como-entrevistar-devs-na-era-dos-agentes-de-ia.jpg"
+image_alt: "Uma mulher levanta uma peça azul de uma maquete modular enquanto um homem acompanha a explicação."
 category: "Engenharia"
 description: "As experiências de JD Pruett com entrevistas técnicas na era da IA: avaliar o raciocínio, a compreensão do código e as decisões além da demo funcionando."
 ---

@@ -5,8 +5,8 @@ date: "2026-12-09T00:00:00-03:00"
 category: Engenharia
 tags: [ia, qualidade, senso-critico, divida-tecnica, clean-code, manutencao]
 description: "Uma provocação sobre código humano, clean code e as barreiras mentais que dificultam avaliar o código escrito e mantido por agentes."
-image: /assets/images/content/cartoon/blog-2026-12-09-codigo-humano-tambem-tem-problemas-repensando-o-clean-code-com-ia.jpg
-image_alt: "Uma pessoa e um robô consertam juntos uma cadeira colorida com encaixes imperfeitos mas firme, em uma oficina ensolarada."
+image: "/assets/images/content/editorial-3d/blog-2026-12-09-codigo-humano-tambem-tem-problemas-repensando-o-clean-code-com-ia.jpg"
+image_alt: "Duas peças de cerâmica e metal, uma com marcas de reparo, sustentam uma mesma superfície verde."
 ---
 
 Tobi soltou uma frase curta e direta: "Human Slop is everywhere and can trivially be improved on by any opus level model." Tradução livre: muito do discurso anti‑IA superestima a qualidade do código humano fora de alguns repositórios bons; código "sloppy" tá por toda parte e modelos avançados conseguem melhorar isso facilmente.
