@@ -5,8 +5,8 @@ date: "2027-01-14T00:00:00-03:00"
 category: Engenharia
 tags: [ia, arquitetura, contexto, guardrails, produto, vibe-coding]
 description: "Como uma camada de contexto compartilhada pode sustentar aplicações criadas por usuários e sistemas centrais mantidos por devs, a partir da proposta de Rod Johnson."
-image: /assets/images/content/cartoon/blog-2027-01-14-vibe-coding-e-camadas-de-contexto.jpg
-image_alt: "Numa oficina colorida, duas pessoas montam um pequeno painel e uma máquina maior sobre a mesma bancada."
+image: "/assets/images/content/editorial-3d/blog-2027-01-14-vibe-coding-e-camadas-de-contexto.jpg"
+image_alt: "Estruturas pequenas e diferentes compartilham uma base translúcida com encaixes e conexões comuns."
 ---
 
 O Rod Johnson, criador do Spring, escreveu um texto legal, *The Personal Software Platform: Making User-Owned Applications Safe* (em tradução livre, *A plataforma de software pessoal: tornando seguros os aplicativos que pertencem ao usuário*).

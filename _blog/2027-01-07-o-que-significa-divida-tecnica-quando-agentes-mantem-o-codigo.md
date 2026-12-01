@@ -5,8 +5,8 @@ date: "2027-01-07T00:00:00-03:00"
 category: Engenharia
 tags: [ia, qualidade, refatoracao, agentes, divida-tecnica, manutencao]
 description: "A provocação de Jorge Manrubia sobre repensar dívida técnica e métricas de complexidade quando agentes escrevem e mantêm software."
-image: /assets/images/content/cartoon/blog-2027-01-07-o-que-significa-divida-tecnica-quando-agentes-mantem-o-codigo.jpg
-image_alt: "Uma engenheira e um robô exploram uma casa de brinquedo com escadas sinuosas, descobrindo um caminho funcional entre cômodos coloridos."
+image: "/assets/images/content/editorial-3d/blog-2027-01-07-o-que-significa-divida-tecnica-quando-agentes-mantem-o-codigo.jpg"
+image_alt: "Uma peça em espiral parece regular por fora, mas revela encaixes densos em seu interior."
 ---
 
 O Jorge Manrubia, Principal Engineer na 37Signals, perguntou o que todos querem saber:

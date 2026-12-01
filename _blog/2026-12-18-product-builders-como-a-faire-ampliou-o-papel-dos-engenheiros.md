@@ -5,8 +5,8 @@ date: "2026-12-18T00:00:00-03:00"
 category: Engenharia
 tags: [ia, produto, carreira, entrega, julgamento, product-builders]
 description: "Como a Faire distribuiu responsabilidades de design de produto entre engenheiros, PMs e especialistas para reduzir gargalos com IA."
-image: /assets/images/content/cartoon/blog-2026-12-18-product-builders-como-a-faire-ampliou-o-papel-dos-engenheiros.jpg
-image_alt: "Uma engenheira de avental monta uma casa de brinquedo conversando com uma cliente e uma designer ao redor de uma mesa redonda."
+image: "/assets/images/content/editorial-3d/blog-2026-12-18-product-builders-como-a-faire-ampliou-o-papel-dos-engenheiros.jpg"
+image_alt: "Três profissionais ajustam partes diferentes de uma peça azul, de lados distintos de um estúdio aberto."
 ---
 
 O Thuan Pham blogou sobre como a Faire transformou os seus engenheiros em "product builders". Esse, aliás, é um termo que tem crescido no mercado e eu tenho usado aqui e ali também.

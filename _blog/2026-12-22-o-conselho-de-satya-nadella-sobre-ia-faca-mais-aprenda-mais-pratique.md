@@ -5,8 +5,8 @@ date: "2026-12-22T00:00:00-03:00"
 category: Engenharia
 tags: [ia, adocao, educacao]
 description: "O conselho de Satya Nadella no podcast do Pragmatic Engineer para quem está tentando entender IA: aprender com mais prática."
-image: /assets/images/content/cartoon/blog-2026-12-22-o-conselho-de-satya-nadella-sobre-ia-faca-mais-aprenda-mais-pratique.jpg
-image_alt: "Uma adulta aprende a modelar uma tigela de barro com as mãos, acompanhada por um pequeno robô curioso numa oficina luminosa."
+image: "/assets/images/content/editorial-3d/blog-2026-12-22-o-conselho-de-satya-nadella-sobre-ia-faca-mais-aprenda-mais-pratique.jpg"
+image_alt: "Mãos montam uma pequena estrutura de luz ao lado de tentativas feitas com acabamentos diferentes."
 ---
 
 Ouvi recentemente o podcast do Pragmatic Engineer com o Satya Nadella. Totalmente recomendado.

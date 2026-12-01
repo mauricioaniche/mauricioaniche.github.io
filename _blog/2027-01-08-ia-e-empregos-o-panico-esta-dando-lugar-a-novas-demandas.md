@@ -5,8 +5,8 @@ date: "2027-01-08T00:00:00-03:00"
 category: Engenharia
 tags: [ia, carreira, adocao, mercado-de-trabalho]
 description: "Uma leitura do post da a16z sobre sinais do mercado de trabalho e a demanda por profissionais capazes de transformar IA em produto e operação."
-image: /assets/images/content/cartoon/blog-2027-01-08-ia-e-empregos-o-panico-esta-dando-lugar-a-novas-demandas.jpg
-image_alt: "Pessoas de diferentes profissões e um pequeno robô constroem juntos uma praça alegre com bancos, plantas e luminárias."
+image: "/assets/images/content/editorial-3d/blog-2027-01-08-ia-e-empregos-o-panico-esta-dando-lugar-a-novas-demandas.jpg"
+image_alt: "Três profissionais montam e testam partes diferentes de um equipamento verde em uma oficina."
 ---
 
 Vi um post da a16z que resume bem um movimento que eu também tenho visto: o medo sobre o "apocalipse de empregos por IA" está dando uma desacelerada.

@@ -5,8 +5,8 @@ date: "2026-12-15T00:00:00-03:00"
 category: Engenharia
 tags: [ia, adocao, lideranca, produtividade]
 description: "A reflexão de Karri Saarinen sobre ambição e experimentação no uso de agentes, aplicada também à prática individual de desenvolvimento."
-image: /assets/images/content/cartoon/blog-2026-12-15-a-coragem-de-usar-ia-faz-diferenca.jpg
-image_alt: "Uma pessoa e um robô dão um primeiro salto confiante em pedras sobre um riacho raso de um parque colorido."
+image: "/assets/images/content/editorial-3d/blog-2026-12-15-a-coragem-de-usar-ia-faz-diferenca.jpg"
+image_alt: "Uma pessoa avança por uma passarela luminosa acima de uma cidade compacta ao amanhecer."
 ---
 
 Li um post do Karri Saarinen, CEO da Linear, onde ele diz que, na verdade, não existe nenhuma ferramenta mágica ou modelo mágico ou forma de trabalho mágica nessas empresas que estão se beneficiando fortemente de IA.

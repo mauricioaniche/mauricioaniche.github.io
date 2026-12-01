@@ -5,8 +5,8 @@ date: "2026-12-14T00:00:00-03:00"
 category: Engenharia
 tags: [ia, produto, qualidade]
 description: "Uma inversão do sentimento de rejeição a apps feitas por IA: diante de uma aplicação ruim, pensar que a IA poderia ter feito melhor."
-image: /assets/images/content/cartoon/blog-2026-12-14-essa-app-seria-melhor-se-tivesse-sido-feita-por-ia.jpg
-image_alt: "Uma pessoa divertida compara um carrinho de brinquedo com rodas tortas a um carrinho caprichado que um pequeno robô acaba de montar numa bancada."
+image: "/assets/images/content/editorial-3d/blog-2026-12-14-essa-app-seria-melhor-se-tivesse-sido-feita-por-ia.jpg"
+image_alt: "Uma mão segura uma peça laranja diante de um aparelho com uma peça violeta presa entre as engrenagens."
 ---
 
 Sabe aquele sentimento negativo de "puxa, essa app foi feita por IA"?

@@ -5,8 +5,8 @@ date: "2027-01-11T00:00:00-03:00"
 category: Engenharia
 tags: [ia, seguranca, guardrails, agentes, skills, mcp, analise-estatica]
 description: "O pipeline de segurança do iFood para avaliar skills e a evolução dos controles para MCP, com atenção a permissões e instruções maliciosas."
-image: /assets/images/content/cartoon/blog-2027-01-11-skills-e-mcp-tambem-fazem-parte-da-cadeia-de-suprimentos-de-software.jpg
-image_alt: "Uma inspetora e um robô conferem caixas de ferramentas numa entrada de oficina, usando uma lupa e um portão de segurança acolhedor."
+image: "/assets/images/content/editorial-3d/blog-2027-01-11-skills-e-mcp-tambem-fazem-parte-da-cadeia-de-suprimentos-de-software.jpg"
+image_alt: "Uma cápsula fosca passa por uma bandeja de inspeção, com outras peças ainda do lado de fora."
 ---
 
 Você tem o mesmo cuidado ao instalar uma skill ou um MCP server em um agente de IA que tem ao adicionar uma dependência ao seu software?

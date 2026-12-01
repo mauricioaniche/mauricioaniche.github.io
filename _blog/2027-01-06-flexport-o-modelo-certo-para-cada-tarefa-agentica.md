@@ -5,8 +5,8 @@ date: "2027-01-06T00:00:00-03:00"
 category: Engenharia
 tags: [ia, modelos, custos, avaliacoes, roteamento-de-modelos, arquitetura]
 description: "Evals com interações reais ajudaram a Flexport a definir um roteamento simples entre modelos e reduzir custos com perdas limitadas de qualidade."
-image: /assets/images/content/cartoon/blog-2027-01-06-flexport-o-modelo-certo-para-cada-tarefa-agentica.jpg
-image_alt: "Num porto de brinquedo uma pessoa escolhe barcos de tamanhos diferentes para transportar pequenas cargas adequadas a cada embarcação."
+image: "/assets/images/content/editorial-3d/blog-2027-01-06-flexport-o-modelo-certo-para-cada-tarefa-agentica.jpg"
+image_alt: "Dois veículos transportam cargas diferentes por caminhos separados, vistos de cima em uma paisagem rochosa."
 ---
 
 Será que precisamos mesmo utilizar os modelos de IA mais poderosos para todas as tarefas dos nossos sistemas agênticos?

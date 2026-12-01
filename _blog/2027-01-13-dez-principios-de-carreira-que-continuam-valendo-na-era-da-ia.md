@@ -5,8 +5,8 @@ date: "2027-01-13T00:00:00-03:00"
 category: Engenharia
 tags: [ia, carreira, julgamento, lideranca]
 description: "Revisitando os princípios de Dan Heller para crescer em engenharia de software e gerar impacto além da implementação de código."
-image: /assets/images/content/cartoon/blog-2027-01-13-dez-principios-de-carreira-que-continuam-valendo-na-era-da-ia.jpg
-image_alt: "Um grupo de engenheiros adultos monta uma ponte de corda num parque, colaborando com ferramentas e apoiando uma pessoa que atravessa."
+image: "/assets/images/content/editorial-3d/blog-2027-01-13-dez-principios-de-carreira-que-continuam-valendo-na-era-da-ia.jpg"
+image_alt: "Uma pessoa percorre uma rampa de terracota que conecta diferentes espaços de convivência e trabalho."
 ---
 
 O que diferencia um engenheiro de software júnior de um sênior? Certamente não é apenas a capacidade de escrever código melhor.
